@@ -1,0 +1,76 @@
+magic
+tech scmos
+timestamp 1794668913
+<< checkpaint >>
+rect -43 114 165 165
+rect -55 -13 165 114
+rect -55 -26 157 -13
+rect -35 -51 157 -26
+rect -33 -63 157 -51
+<< nwell >>
+rect 24 54 98 98
+<< ntransistor >>
+rect 50 16 52 26
+<< ptransistor >>
+rect 50 62 52 82
+<< ndiffusion >>
+rect 32 24 50 26
+rect 32 18 38 24
+rect 42 18 50 24
+rect 32 16 50 18
+rect 52 24 70 26
+rect 52 18 60 24
+rect 64 18 70 24
+rect 52 16 70 18
+<< pdiffusion >>
+rect 32 75 50 82
+rect 32 69 38 75
+rect 42 69 50 75
+rect 32 62 50 69
+rect 52 75 70 82
+rect 52 69 60 75
+rect 64 69 70 75
+rect 52 62 70 69
+<< ndcontact >>
+rect 38 18 42 24
+rect 60 18 64 24
+<< pdcontact >>
+rect 38 69 42 75
+rect 60 69 64 75
+<< psubstratepcontact >>
+rect 82 18 88 24
+<< nsubstratencontact >>
+rect 82 69 88 75
+<< polysilicon >>
+rect 50 82 52 90
+rect 50 49 52 62
+rect 47 47 55 49
+rect 47 41 49 47
+rect 53 41 55 47
+rect 47 39 55 41
+rect 50 26 52 39
+rect 50 10 52 16
+<< polycontact >>
+rect 49 41 53 47
+<< metal1 >>
+rect 34 86 90 92
+rect 38 75 42 86
+rect 82 75 88 86
+rect 64 69 66 74
+rect 12 41 49 47
+rect 60 24 66 69
+rect 64 20 66 24
+rect 38 10 42 18
+rect 82 10 88 18
+rect 34 4 90 10
+<< labels >>
+rlabel metal1 34 86 90 92 0 VDD
+port 1 nsew power default
+rlabel metal1 34 4 90 10 0 GND
+port 2 nsew ground default
+rlabel metal1 42 4 48 10 0 Gnd!
+rlabel metal1 12 41 20 47 0 IN
+port 3 nsew signal default
+rlabel metal1 62 40 66 48 0 OUT
+port 4 nsew signal default
+<< end >>

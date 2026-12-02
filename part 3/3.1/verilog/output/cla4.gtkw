@@ -1,0 +1,33 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Wed Dec  2 12:15:20 2026
+[*]
+[dumpfile] "/mnt/c/Users/Abhinav/OneDrive/Desktop/vlsi proj/part 3/3.1/verilog/output/tb_cla4.vcd"
+[dumpfile_mtime] "Sat Nov 14 10:29:09 2026"
+[dumpfile_size] 33923
+[savefile] "/mnt/c/Users/Abhinav/OneDrive/Desktop/vlsi proj/part 3/3.1/verilog/output/cla4.gtkw"
+[timestart] 0
+[size] 2560 1469
+[pos] -1 -1
+*-15.572783 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 459
+@22
+tb_cla4.A[3:0]
+tb_cla4.B[3:0]
+@28
+tb_cla4.Cin
+tb_cla4.Cout
+@22
+tb_cla4.Sum[3:0]
+@420
+tb_cla4.a_i
+tb_cla4.b_i
+tb_cla4.cin_i
+tb_cla4.errors
+@22
+tb_cla4.expected[4:0]
+[pattern_trace] 1
+[pattern_trace] 0

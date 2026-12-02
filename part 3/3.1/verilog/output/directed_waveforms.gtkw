@@ -1,0 +1,43 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Wed Dec  2 12:16:46 2026
+[*]
+[dumpfile] "/mnt/c/Users/Abhinav/OneDrive/Desktop/vlsi proj/part 3/3.1/verilog/output/directed_waveforms.vcd"
+[dumpfile_mtime] "Tue Dec  1 11:14:20 2026"
+[dumpfile_size] 5332
+[savefile] "/mnt/c/Users/Abhinav/OneDrive/Desktop/vlsi proj/part 3/3.1/verilog/output/directed_waveforms.gtkw"
+[timestart] 0
+[size] 2560 1469
+[pos] -27 -24
+*-11.311335 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 459
+@22
+tb_directed.a4[3:0]
+tb_directed.a8[7:0]
+tb_directed.b4[3:0]
+tb_directed.b8[7:0]
+@28
+tb_directed.cin4
+tb_directed.cin8
+tb_directed.clk
+tb_directed.cout4
+tb_directed.cout8
+@420
+tb_directed.f
+@28
+tb_directed.mode8
+@22
+tb_directed.ra4[3:0]
+tb_directed.rb4[3:0]
+@28
+tb_directed.rcin4
+tb_directed.rcout4
+@22
+tb_directed.rsum4[3:0]
+tb_directed.sum4[3:0]
+tb_directed.sum8[7:0]
+[pattern_trace] 1
+[pattern_trace] 0

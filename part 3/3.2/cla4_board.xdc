@@ -1,0 +1,21 @@
+# Boolean Board: 4-bit CLA demonstration
+# A = SW3..SW0, B = SW7..SW4, Cin = SW8
+# Sum = LED3..LED0, Cout = LED4
+set_property CFGBVS VCCO [current_design]
+set_property CONFIG_VOLTAGE 3.3 [current_design]
+set_property PACKAGE_PIN V2 [get_ports {sw[0]}]
+set_property PACKAGE_PIN U2 [get_ports {sw[1]}]
+set_property PACKAGE_PIN U1 [get_ports {sw[2]}]
+set_property PACKAGE_PIN T2 [get_ports {sw[3]}]
+set_property PACKAGE_PIN T1 [get_ports {sw[4]}]
+set_property PACKAGE_PIN R2 [get_ports {sw[5]}]
+set_property PACKAGE_PIN R1 [get_ports {sw[6]}]
+set_property PACKAGE_PIN P2 [get_ports {sw[7]}]
+set_property PACKAGE_PIN P1 [get_ports {sw[8]}]
+set_property PACKAGE_PIN G1 [get_ports {led[0]}]
+set_property PACKAGE_PIN G2 [get_ports {led[1]}]
+set_property PACKAGE_PIN F1 [get_ports {led[2]}]
+set_property PACKAGE_PIN F2 [get_ports {led[3]}]
+set_property PACKAGE_PIN E1 [get_ports {led[4]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {sw[*]}]
+set_property IOSTANDARD LVCMOS33 [get_ports {led[*]}]

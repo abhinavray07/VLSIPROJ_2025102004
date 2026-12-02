@@ -1,0 +1,17 @@
+* NGSPICE file created from inverter.ext - technology: scmos
+
+.option scale=0.09u
+
+.subckt inverter VDD GND IN OUT
+M1000 OUT IN GND GND CMOSN w=10 l=2
++  ad=180 pd=56 as=180 ps=56
+M1001 OUT IN VDD VDD CMOSP w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+C0 IN OUT 0.04fF
+C1 VDD IN 0.18fF
+C2 GND IN 0.02fF
+C3 VDD OUT 0.03fF
+C4 OUT 0 0.11fF
+C5 IN 0 0.43fF
+C6 VDD 0 2.58fF
+.ends

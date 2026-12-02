@@ -1,0 +1,116 @@
+magic
+tech scmos
+timestamp 1796187378
+<< m2contact >>
+rect 61 41 67 47
+rect 401 43 407 49
+rect 59 86 65 92
+rect 337 115 343 121
+rect 59 4 65 10
+rect 337 4 343 10
+rect 13 41 19 47
+rect 353 43 359 49
+rect 568 51 574 57
+rect 59 86 65 92
+rect 59 4 65 10
+<< m3contact >>
+rect 61 41 67 47
+rect 401 43 407 49
+rect 59 86 65 92
+rect 337 115 343 121
+rect 59 4 65 10
+rect 337 4 343 10
+rect 25 41 31 47
+rect 365 43 371 49
+rect 580 51 586 57
+rect 47 86 53 92
+rect 71 4 77 10
+<< metal3 >>
+rect 60 40 104 48
+rect 400 42 444 50
+rect 96 176 444 184
+rect 58 85 134 93
+rect 336 114 474 122
+rect 126 216 474 224
+rect 58 3 164 11
+rect 336 3 504 11
+rect 156 -44 504 -36
+rect 24 40 44 48
+rect 364 42 384 50
+rect 579 50 599 58
+rect 34 85 54 93
+rect 70 3 90 11
+<< m4contact >>
+rect 97 41 103 47
+rect 437 43 443 49
+rect 97 177 103 183
+rect 437 177 443 183
+rect 127 86 133 92
+rect 467 115 473 121
+rect 127 217 133 223
+rect 467 217 473 223
+rect 157 4 163 10
+rect 497 4 503 10
+rect 157 -43 163 -37
+rect 497 -43 503 -37
+rect 37 41 43 47
+rect 377 43 383 49
+rect 592 51 598 57
+rect 35 86 41 92
+rect 83 4 89 10
+<< metal4 >>
+rect 96 44 104 184
+rect 436 46 444 184
+rect 126 89 134 224
+rect 466 118 474 224
+rect 156 -40 164 11
+rect 496 -40 504 11
+rect 36 40 56 48
+rect 376 42 396 50
+rect 591 50 611 58
+rect 22 85 42 93
+rect 82 3 102 11
+<< metal1 >>
+rect 12 40 20 48
+rect 354 44 358 48
+rect 567 50 575 58
+rect 58 85 66 93
+rect 58 3 66 11
+<< metal2 >>
+rect 12 40 32 48
+rect 352 42 372 50
+rect 567 50 587 58
+rect 46 85 66 93
+rect 58 3 78 11
+<< m5contact >>
+rect 49 41 55 47
+rect 389 43 395 49
+rect 604 51 610 57
+rect 23 86 29 92
+rect 95 4 101 10
+<< metal5 >>
+rect 48 40 68 48
+rect 388 42 408 50
+rect 603 50 623 58
+rect 10 85 30 93
+rect 94 3 114 11
+use inverter MODE_INV
+timestamp 1794668913
+transform 1 0 0 0 1 0
+box 12 4 98 98
+use and2 CARRY_AND
+timestamp 1794674572
+transform 1 0 300 0 1 0
+box 0 0 278 124
+<< labels >>
+rlabel metal5 62 42 66 46 0 MODE
+port 1 nsew signal default
+rlabel metal5 402 44 406 48 0 LOW_COUT
+port 2 nsew signal default
+rlabel metal5 617 52 621 56 0 CIN_HIGH
+port 3 nsew signal default
+rlabel metal5 12 87 16 91 0 VDD
+port 4 nsew signal default
+rlabel metal5 108 5 112 9 0 GND
+port 5 nsew signal default
+<< end >>

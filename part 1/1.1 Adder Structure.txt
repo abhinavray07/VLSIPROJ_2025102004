@@ -1,0 +1,79 @@
+1.1 Proposed Structure for the 4-Bit Carry Lookahead Adder
+
+The proposed design is a synchronous, registered 4-bit Carry Lookahead Adder
+(CLA). It accepts two 4-bit operands, A[3:0] and B[3:0], together with an
+input carry Cin. The outputs are a 4-bit sum, Sum[3:0], and an output carry,
+Cout.
+
+The datapath is divided into three main stages:
+
+1. Input register stage
+2. Combinational CLA stage
+3. Output register stage
+
+The input register stage contains nine D flip-flops: four for A[3:0], four
+for B[3:0], and one for Cin. These flip-flops capture the input operands and
+the input carry on a rising edge of the common clock. The registered inputs
+remain stable while the combinational CLA performs the addition.
+
+The combinational CLA stage contains four logical blocks:
+
+- Propagate generation
+- Generate generation
+- Carry lookahead generation
+- Sum generation
+
+For each bit position i, the propagate and generate signals are defined as:
+
+    p_i = a_i XOR b_i
+    g_i = a_i AND b_i
+
+The initial carry is c0 = Cin. The carry lookahead network uses the fully
+expanded equations:
+
+    c1 = g0 + p0 c0
+
+    c2 = g1 + p1 g0 + p1 p0 c0
+
+    c3 = g2 + p2 g1 + p2 p1 g0 + p2 p1 p0 c0
+
+    c4 = g3 + p3 g2 + p3 p2 g1 + p3 p2 p1 g0
+         + p3 p2 p1 p0 c0
+
+The final carry output is Cout = c4. The sum bits are generated using:
+
+    S0 = p0 XOR c0
+    S1 = p1 XOR c1
+    S2 = p2 XOR c2
+    S3 = p3 XOR c3
+
+The use of expanded carry equations reduces the serial carry dependency of a
+ripple-carry adder. However, the implemented CMOS circuit still has finite
+propagation delay because the carry equations pass through multiple logic
+levels and transistor networks.
+
+The output register stage contains five D flip-flops: four for Sum[3:0] and
+one for Cout. These flip-flops capture the combinational result on the next
+rising edge of the clock. Therefore, the proposed circuit has a one-clock-
+cycle input-to-output latency:
+
+    Input registers -> Combinational CLA -> Output registers
+
+All registers use a common clock. The design does not include a reset in the
+current baseline because reset is not required by the given specification.
+
+The CLA is implemented using static complementary CMOS logic. XOR gates are
+used for propagate and sum generation, AND logic is used for generate and
+carry product terms, and OR logic combines the carry terms. The modular
+organization allows each block to be simulated and sized independently in
+NGSPICE before being integrated and laid out in MAGIC.
+
+The output sum bits are intended to drive the specified inverter loads with
+Wp = 20 lambda, Wn = 10 lambda, and channel length L = 2 lambda, where
+lambda = 0.09 micrometers. The complete registered structure is therefore
+intended to provide a synchronous, modular, and reusable 4-bit CLA that can
+later serve as the building block for the SIMD-reconfigurable 8-bit adder.
+
+Part 1.6 implements and verifies this registered architecture in NGSPICE.
+The registered carry input supports both Cin values in the simulation. Tie
+Cin low for the top-level interface shown in Figure 1(i).

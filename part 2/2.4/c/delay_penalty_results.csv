@@ -1,0 +1,3 @@
+circuit,tpd_ps,s7_before_V,s7_after_V,cout_before_V,cout_after_V
+baseline_direct,1254.306,1.8,9.42532e-05,2.450866e-08,1.79993
+simd_mode0,1815.0,1.8,0.0001234006,2.451538e-08,1.799912

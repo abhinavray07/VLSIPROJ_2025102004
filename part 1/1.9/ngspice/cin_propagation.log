@@ -1,0 +1,41 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * abhinav ray 2025102004 - 1.9 extracted cla - cin propagation
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Operating point simulation skipped by 'uic',
+  now using transient initial conditions.
+
+No. of Data Rows : 2816
+
+  Measurements for Transient Analysis
+
+tp_sum0_fall        =  1.679283e-10 targ=  1.282977e-08 trig=  1.266184e-08
+tp_sum1_fall        =  5.837100e-10 targ=  1.324555e-08 trig=  1.266184e-08
+tp_sum2_fall        =  6.253328e-10 targ=  1.328717e-08 trig=  1.266184e-08
+tp_sum3_fall        =  6.428861e-10 targ=  1.330473e-08 trig=  1.266184e-08
+tp_c4_rise          =  4.654082e-10 targ=  1.312725e-08 trig=  1.266184e-08
+tp_sum0_rise        =  3.703382e-10 targ=  2.790574e-08 trig=  2.753540e-08
+tp_sum1_rise        =  8.030076e-10 targ=  2.833841e-08 trig=  2.753540e-08
+tp_sum2_rise        =  8.421348e-10 targ=  2.837754e-08 trig=  2.753540e-08
+tp_sum3_rise        =  8.556869e-10 targ=  2.839109e-08 trig=  2.753540e-08
+tp_c4_fall          =  4.875947e-10 targ=  2.802300e-08 trig=  2.753540e-08
+
+ngspice-45.2 done

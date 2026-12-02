@@ -1,0 +1,34 @@
+* SPICE3 file created from and2.ext - technology: scmos
+
+.option scale=0.09u
+
+.subckt and2 VDD GND A B Y
+
+M1000 Y a_42_20# GND GND CMOSN w=10 l=2
++  ad=180 pd=56 as=360 ps=112
+M1001 Y a_42_20# VDD VDD CMOSP w=20 l=2
++  ad=360 pd=76 as=1080 ps=228
+M1002 a_62_20# A a_42_20# GND CMOSN w=10 l=2
++  ad=360 pd=112 as=180 ps=56
+M1003 GND B a_62_20# GND CMOSN w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1004 a_42_20# A VDD VDD CMOSP w=20 l=2
++  ad=720 pd=152 as=0 ps=0
+M1005 a_42_20# B VDD VDD CMOSP w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 Y VDD 0.05fF
+C1 Y a_42_20# 0.04fF
+C2 a_62_20# B 0.32fF
+C3 B VDD 0.13fF
+C4 VDD A 0.13fF
+C5 a_42_20# B 0.01fF
+C6 a_42_20# VDD 1.11fF
+C7 a_42_20# A 0.01fF
+C8 GND 0 0.99fF
+C9 a_62_20# GND 0.17fF
+C10 Y GND 0.38fF
+C11 a_42_20# GND 0.03fF
+C12 B GND 0.42fF
+C13 A GND 0.22fF
+C14 VDD GND 13.02fF
+.ends and2

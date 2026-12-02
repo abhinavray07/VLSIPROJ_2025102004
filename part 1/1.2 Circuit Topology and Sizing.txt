@@ -1,0 +1,252 @@
+1.2 Design Details: Topology and Sizing of the D Flip-Flop and Adder Modules
+
+Technology and common design assumptions
+
+The circuits use the supplied 180 nm CMOS model. The supply voltage is
+VDD = 1.8 V and the NMOS and PMOS channel lengths are equal. The channel
+length used in the transistor-level NGSPICE designs is:
+
+    L_n = L_p = 0.18 micrometers = 2 lambda
+
+The layout technology uses lambda = 0.09 micrometers and the supplied MAGIC
+technology file SCN6M_DEEP.09.tech27.
+
+Unless otherwise stated, the baseline inverter sizing is:
+
+    NMOS: Wn = 0.90 micrometers = 10 lambda
+    PMOS: Wp = 1.80 micrometers = 20 lambda
+    Channel length: L = 0.18 micrometers = 2 lambda
+
+The PMOS width is twice the NMOS width to compensate for the lower mobility
+of holes and to obtain approximately balanced rising and falling behavior.
+
+
+1. D-flip-flop
+
+The D-flip-flop is a positive-edge-triggered static CMOS master-slave DFF.
+It is implemented using two level-sensitive transmission-gate latches:
+
+    D -> master latch -> slave latch -> Q
+
+The master latch is transparent when CLK is low. The slave latch is
+transparent when CLK is high. Consequently, the data stored by the master is
+transferred to Q on the rising edge of the clock.
+
+The DFF contains the following transistor groups:
+
+1. Complementary clock inverter
+   - Generates CLK_BAR from CLK.
+   - Uses one NMOS and one PMOS.
+   - NMOS: Wn = 0.90 micrometers, L = 0.18 micrometers.
+   - PMOS: Wp = 1.80 micrometers, L = 0.18 micrometers.
+
+2. Master input transmission gate
+   - Passes D to the internal master node when the master is transparent.
+   - Uses parallel NMOS and PMOS devices controlled by complementary clock
+     signals.
+   - NMOS: Wn = 0.90 micrometers, L = 0.18 micrometers.
+   - PMOS: Wp = 1.80 micrometers, L = 0.18 micrometers.
+
+3. Master storage inverter pair
+   - Two cascaded static CMOS inverters and a clock-controlled feedback
+     transmission gate store the master value.
+   - Internal inverter devices use:
+     - NMOS: Wn = 0.90 micrometers, L = 0.18 micrometers.
+     - PMOS: Wp = 1.80 micrometers, L = 0.18 micrometers.
+
+4. Master feedback transmission gate
+   - Disconnects or feeds back the storage node according to the clock phase.
+   - Uses the same 0.90/1.80 micrometers NMOS/PMOS sizing.
+
+5. Slave input transmission gate
+   - Transfers the master value to the slave storage node during the high
+     clock phase.
+   - Uses the same complementary transmission-gate topology and sizing.
+
+6. Slave storage inverter pair and output driver
+   - The slave latch uses two cascaded static CMOS inverters and a
+     clock-controlled feedback transmission gate.
+   - The slave storage and output devices are upsized to drive the output
+     load more strongly:
+     - NMOS: Wn = 1.80 micrometers, L = 0.18 micrometers.
+     - PMOS: Wp = 3.60 micrometers, L = 0.18 micrometers.
+
+The DFF output is loaded with a 10 fF capacitor in the NGSPICE timing decks.
+The DFF topology supports full-swing static CMOS storage and avoids the
+logic-level degradation that would occur with a single NMOS pass transistor.
+
+
+2. Inverter module
+
+The inverter is a complementary static CMOS inverter consisting of:
+
+    - One PMOS pull-up transistor from VDD to the output.
+    - One NMOS pull-down transistor from the output to GND.
+
+Sizing:
+
+    NMOS: Wn = 0.90 micrometers, L = 0.18 micrometers
+    PMOS: Wp = 1.80 micrometers, L = 0.18 micrometers
+
+The inverter is used as a basic cell, as the second stage of the AND module,
+and as the output load specified by the assignment. Each CLA sum output drives
+an inverter with Wp = 20 lambda and Wn = 10 lambda, which corresponds to the
+same 1.80 micrometers PMOS and 0.90 micrometers NMOS sizing.
+
+
+3. AND2 generate module
+
+The generate function is:
+
+    G = A AND B
+
+The AND2 module is implemented as a static CMOS NAND2 followed by an inverter.
+
+NAND2 topology:
+
+    - Two PMOS devices in parallel in the pull-up network.
+    - Two NMOS devices in series in the pull-down network.
+
+The NAND output is inverted to produce the AND output.
+
+Sizing used in the baseline AND2 deck:
+
+    NAND2 NMOS devices: Wn = 0.90 micrometers, L = 0.18 micrometers
+    NAND2 PMOS devices: Wp = 1.80 micrometers, L = 0.18 micrometers
+    Output inverter NMOS: Wn = 0.90 micrometers, L = 0.18 micrometers
+    Output inverter PMOS: Wp = 1.80 micrometers, L = 0.18 micrometers
+
+The series NMOS devices implement the A AND B pull-down condition at the
+NAND node. The parallel PMOS devices provide the complementary pull-up
+network.
+
+
+4. XOR2 propagate and sum module
+
+The propagate and sum functions use a static CMOS XOR:
+
+    P = A XOR B
+    S = P XOR C
+
+The XOR2 cell is a full-swing complementary CMOS implementation. It includes:
+
+1. Two input inverters
+   - Generate A_BAR and B_BAR.
+   - Each inverter uses one 0.90/0.18 micrometers NMOS and one
+     1.80/0.18 micrometers PMOS.
+
+2. Complementary XOR pull-up network
+   - Implements the logic condition A_BAR B + A B_BAR.
+   - Uses two series PMOS branches in parallel.
+
+3. Complementary XOR pull-down network
+   - Implements the complementary condition A B + A_BAR B_BAR.
+   - Uses two series NMOS branches in parallel.
+
+The XOR core devices use the selected baseline width:
+
+    XOR core NMOS devices: W = 1.80 micrometers, L = 0.18 micrometers
+    XOR core PMOS devices: W = 1.80 micrometers, L = 0.18 micrometers
+
+The input inverter devices remain:
+
+    Input inverter NMOS: Wn = 0.90 micrometers, L = 0.18 micrometers
+    Input inverter PMOS: Wp = 1.80 micrometers, L = 0.18 micrometers
+
+Four XOR2 instances are used in the sum generator:
+
+    S0 = P0 XOR C0
+    S1 = P1 XOR C1
+    S2 = P2 XOR C2
+    S3 = P3 XOR C3
+
+
+5. OR2 carry-combination module
+
+The carry network combines generate terms and propagate product terms using
+OR operations. The OR2 cell is implemented using De Morgan's law:
+
+    A OR B = NOT(NOT(A) AND NOT(B))
+
+The cell contains:
+
+    - Two input inverters to generate A_BAR and B_BAR.
+    - One NAND2 stage to produce the OR output.
+
+In the carry-generator deck, these inverter and NAND2 devices use the
+carry-network sizing Wn = 1.80 micrometers and Wp = 3.60 micrometers,
+with L = 0.18 micrometers. This implementation gives a static full-swing OR
+function without requiring a separate custom NOR polarity arrangement.
+
+
+6. Propagate/generate module
+
+For every bit position, the P/G module contains one XOR2 and one AND2:
+
+    P_i = A_i XOR B_i
+    G_i = A_i AND B_i
+
+There are four P/G slices in the 4-bit CLA. The XOR2 uses the topology and
+sizing described above. The AND2 uses a NAND2 followed by an inverter.
+
+
+7. Carry lookahead module
+
+The carry lookahead module implements the fully expanded equations:
+
+    C1 = G0 + P0 Cin
+
+    C2 = G1 + P1 G0 + P1 P0 Cin
+
+    C3 = G2 + P2 G1 + P2 P1 G0 + P2 P1 P0 Cin
+
+    C4 = G3 + P3 G2 + P3 P2 G1 + P3 P2 P1 G0
+         + P3 P2 P1 P0 Cin
+
+The product terms are implemented using AND2 modules. The product terms are
+then combined using cascaded OR2 modules. This creates a modular static CMOS
+network and makes the internal carry terms available for measurement.
+
+The selected carry-network sizing is:
+
+    Carry NMOS baseline width: Wn = 1.80 micrometers
+    Carry PMOS baseline width: Wp = 3.60 micrometers
+    Channel length: L = 0.18 micrometers
+
+The larger carry devices improve the drive capability of the multi-level
+carry network. The carry outputs are loaded with 10 fF capacitors in the
+block-level NGSPICE measurements.
+
+
+8. Complete 4-bit CLA module
+
+The complete combinational CLA contains:
+
+    - Four P/G slices.
+    - The expanded carry lookahead network for C1-C4.
+    - Four XOR2 sum stages.
+    - Four assignment-specified output inverter loads on S0-S3.
+
+The selected integrated sizing is:
+
+    XOR core width: 1.80 micrometers
+    Carry NMOS width: 1.80 micrometers
+    Carry PMOS width: 3.60 micrometers
+    All channel lengths: 0.18 micrometers
+
+The complete registered adder additionally requires nine input DFFs and five
+output DFFs. The input DFFs capture A[3:0], B[3:0], and Cin. The output DFFs
+capture S[3:0] and Cout.
+
+
+9. Sizing selection and loading
+
+The NGSPICE decks include width sweeps for the carry and sum logic. The
+selected design point balances delay and power rather than selecting the
+widest devices. Wider transistors reduce resistance and delay but increase
+gate and diffusion capacitance and therefore increase dynamic power.
+
+The selected sizing was verified again after MAGIC extraction. The complete
+post-layout results document the expected parasitic increase in delay and
+power; no further width adjustment was required for the submitted test
+conditions.

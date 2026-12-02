@@ -1,0 +1,100 @@
+magic
+tech scmos
+timestamp 1796106921
+use dff_static  LAUNCH_A0
+timestamp 1796106921
+transform 1 0 596 0 1 195
+box 4 5 1357 172
+use dff_static  LAUNCH_A1
+timestamp 1796106921
+transform 1 0 3396 0 1 195
+box 4 5 1357 172
+use dff_static  LAUNCH_A2
+timestamp 1796106921
+transform 1 0 6196 0 1 195
+box 4 5 1357 172
+use dff_static  LAUNCH_A3
+timestamp 1796106921
+transform 1 0 8996 0 1 195
+box 4 5 1357 172
+use dff_static  LAUNCH_Cin
+timestamp 1796106921
+transform 1 0 11796 0 1 195
+box 4 5 1357 172
+use dff_static  LAUNCH_B0
+timestamp 1796106921
+transform 1 0 596 0 1 595
+box 4 5 1357 172
+use dff_static  LAUNCH_B1
+timestamp 1796106921
+transform 1 0 3396 0 1 595
+box 4 5 1357 172
+use dff_static  LAUNCH_B2
+timestamp 1796106921
+transform 1 0 6196 0 1 595
+box 4 5 1357 172
+use dff_static  LAUNCH_B3
+timestamp 1796106921
+transform 1 0 8996 0 1 595
+box 4 5 1357 172
+use pg_generator  PG0
+timestamp 1796106921
+transform 1 0 596 0 1 1045
+box 4 5 1357 186
+use pg_generator  PG1
+timestamp 1796106921
+transform 1 0 3396 0 1 1045
+box 4 5 1357 186
+use pg_generator  PG2
+timestamp 1796106921
+transform 1 0 6196 0 1 1045
+box 4 5 1357 186
+use pg_generator  PG3
+timestamp 1796106921
+transform 1 0 8996 0 1 1045
+box 4 5 1357 186
+use carry_generator  CARRY_GENERATOR
+timestamp 1796106921
+transform 1 0 321 0 1 1545
+box -3 5 13361 284
+use sum_generator  SUM_GENERATOR
+timestamp 1796106921
+transform 1 0 5181 0 1 2095
+box 4 5 3633 186
+use dff_static  CAPTURE_S0
+timestamp 1796106921
+transform 1 0 596 0 1 2545
+box 4 5 1357 172
+use dff_static  CAPTURE_S1
+timestamp 1796106921
+transform 1 0 3396 0 1 2545
+box 4 5 1357 172
+use dff_static  CAPTURE_S2
+timestamp 1796106921
+transform 1 0 6196 0 1 2545
+box 4 5 1357 172
+use dff_static  CAPTURE_S3
+timestamp 1796106921
+transform 1 0 8996 0 1 2545
+box 4 5 1357 172
+use dff_static  CAPTURE_Cout
+timestamp 1796106921
+transform 1 0 11796 0 1 2545
+box 4 5 1357 172
+use inverter  LOAD_S0
+timestamp 1796106921
+transform 1 0 1221 0 1 2896
+box 12 4 98 98
+use inverter  LOAD_S1
+timestamp 1796106921
+transform 1 0 4021 0 1 2896
+box 12 4 98 98
+use inverter  LOAD_S2
+timestamp 1796106921
+transform 1 0 6821 0 1 2896
+box 12 4 98 98
+use inverter  LOAD_S3
+timestamp 1796106921
+transform 1 0 9621 0 1 2896
+box 12 4 98 98
+<< end >>

@@ -1,0 +1,4 @@
+circuit,delay_path,power_mW,delay_ps,edp_J_s,edp_1e_minus21_J_s
+baseline_direct,Cin→S7,1.83724,1254.306,2.890499454E-21,2.890499454
+simd_mode0,Cin→S7,1.910099,1815.0,6.292295878E-21,6.292295878
+simd_mode1,mode-1 worst observed: B4→S4,0.762928,1574.048,1.890251093E-21,1.890251093

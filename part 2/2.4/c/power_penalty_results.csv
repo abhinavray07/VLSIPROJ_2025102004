@@ -1,0 +1,4 @@
+circuit,mode,frequency_MHz,period_ns,cycles,avg_source_current_A,power_mW,energy_10_cycles_pJ
+baseline_direct,baseline,377.179579,2.651257,10,-0.001020689,1.83724,48.68334
+simd_mode0,0,377.179579,2.651257,10,-0.001061166,1.910099,50.61312
+simd_mode1,1,377.179579,2.651257,10,-0.0004238487,0.762928,20.20284
