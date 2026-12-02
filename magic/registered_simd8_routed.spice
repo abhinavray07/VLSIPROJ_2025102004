@@ -1,0 +1,169 @@
+* SPICE3 file created from registered_simd8_routed.ext - technology: scmos
+
+.option scale=0.09u
+
+.subckt registered_simd8_routed a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin
++ simd_mode clk s0 s1 s2 s3 s4 s5 s6 s7 cout vdd gnd
+C0 LAUNCH_B2/CLK_BAR gnd 4.00fF
+C1 gnd c1 4.25fF
+C2 gnd p7 4.46fF
+C3 CAPTURE_COUT/CLK_BAR gnd 3.95fF
+C4 rb3 gnd 4.00fF
+C5 p3 vdd 2.90fF
+C6 g0 p3 3.14fF
+C7 p1 gnd 7.36fF
+C8 LAUNCH_A4/CLK_BAR gnd 4.00fF
+C9 p4 gnd 5.72fF
+C10 CAPTURE_S0/CLK_BAR gnd 4.00fF
+C11 CARRY_HIGH/T30 vdd 4.40fF
+C12 rb6 gnd 3.85fF
+C13 LAUNCH_A7/CLK_BAR gnd 3.88fF
+C14 p5 p4 6.68fF
+C15 c3 gnd 3.03fF
+C16 g5 vdd 3.55fF
+C17 g3 gnd 2.81fF
+C18 g2 g3 2.94fF
+C19 gnd CAPTURE_S1/CLK_BAR 4.00fF
+C20 LAUNCH_CIN/CLK_BAR gnd 3.99fF
+C21 vdd rcin 6.78fF
+C22 ra0 gnd 4.11fF
+C23 g4 p7 3.14fF
+C24 p2 vdd 3.53fF
+C25 gnd CAPTURE_S3/CLK_BAR 3.96fF
+C26 c7 gnd 2.98fF
+C27 p0 gnd 5.94fF
+C28 p6 vdd 3.34fF
+C29 LAUNCH_B4/CLK_BAR gnd 4.00fF
+C30 cin_high gnd 8.26fF
+C31 LAUNCH_B0/CLK_BAR gnd 4.00fF
+C32 rb5 gnd 3.92fF
+C33 gnd CAPTURE_S2/CLK_BAR 4.00fF
+C34 ra6 gnd 3.95fF
+C35 gnd CARRY_LOW/T20 2.36fF
+C36 p2 p3 3.56fF
+C37 LAUNCH_A3/CLK_BAR gnd 3.92fF
+C38 LAUNCH_B7/CLK_BAR gnd 3.91fF
+C39 g2 gnd 2.54fF
+C40 g6 gnd 2.20fF
+C41 clk gnd 144.08fF
+C42 vdd p7 2.73fF
+C43 c6 gnd 2.96fF
+C44 cin_high g7 4.71fF
+C45 gnd CAPTURE_S7/CLK_BAR 3.91fF
+C46 p1 vdd 4.12fF
+C47 c5 gnd 3.68fF
+C48 p5 gnd 7.16fF
+C49 p4 vdd 3.82fF
+C50 LAUNCH_A1/CLK_BAR gnd 3.96fF
+C51 ra2 gnd 3.92fF
+C52 rb1 gnd 3.94fF
+C53 gnd g7 2.53fF
+C54 LAUNCH_B3/CLK_BAR gnd 3.96fF
+C55 LAUNCH_MODE/CLK_BAR gnd 3.93fF
+C56 g6 g7 2.94fF
+C57 ra5 gnd 3.89fF
+C58 g1 gnd 3.19fF
+C59 g1 g2 3.89fF
+C60 g4 gnd 4.25fF
+C61 LAUNCH_B6/CLK_BAR gnd 4.00fF
+C62 p0 vdd 3.88fF
+C63 cin_high vdd 7.94fF
+C64 rb2 gnd 3.89fF
+C65 gnd c2 3.01fF
+C66 gnd CAPTURE_S5/CLK_BAR 4.00fF
+C67 p6 p7 3.56fF
+C68 LAUNCH_A0/CLK_BAR gnd 4.00fF
+C69 p1 p2 5.11fF
+C70 CARRY_HIGH/T20 gnd 2.25fF
+C71 vdd gnd 28.23fF
+C72 ra4 gnd 4.20fF
+C73 g2 vdd 6.38fF
+C74 g0 gnd 4.60fF
+C75 g6 vdd 6.02fF
+C76 clk vdd 17.71fF
+C77 LAUNCH_B5/CLK_BAR gnd 4.00fF
+C78 LAUNCH_A6/CLK_BAR gnd 3.96fF
+C79 g3 rcin 4.68fF
+C80 p5 vdd 3.93fF
+C81 p3 gnd 4.61fF
+C82 ra7 gnd 3.87fF
+C83 vdd CARRY_LOW/T30 4.31fF
+C84 rb4 gnd 4.16fF
+C85 g1 vdd 3.73fF
+C86 rb0 gnd 4.01fF
+C87 g0 g1 4.78fF
+C88 g5 gnd 2.93fF
+C89 g4 vdd 3.33fF
+C90 gnd CAPTURE_S4/CLK_BAR 4.00fF
+C91 g5 g6 3.89fF
+C92 LAUNCH_A2/CLK_BAR gnd 3.96fF
+C93 LAUNCH_B1/CLK_BAR gnd 4.00fF
+C94 ra3 gnd 3.88fF
+C95 gnd rcin 9.51fF
+C96 rb7 gnd 4.00fF
+C97 p2 gnd 5.46fF
+C98 LAUNCH_A5/CLK_BAR gnd 3.96fF
+C99 p6 gnd 5.10fF
+C100 p0 p1 6.68fF
+C101 ra1 gnd 3.90fF
+C102 g0 vdd 3.55fF
+C103 p5 p6 5.11fF
+C104 gnd CAPTURE_S6/CLK_BAR 4.00fF
+C105 g5 g4 4.78fF
+XCAPTURE_S1 vdd gnd sum1 clk s1 dff_static
+XPG7 vdd gnd ra7 rb7 p7 g7 pg_generator
+XCAPTURE_S2 vdd gnd sum2 clk s2 dff_static
+XCARRY_LOW vdd gnd p0 p1 p2 p3 g0 g1 g2 g3 rcin c1 c2 c3 cout_low carry_generator
+XCAPTURE_S4 vdd gnd sum4 clk s4 dff_static
+XCAPTURE_S3 vdd gnd sum3 clk s3 dff_static
+XCAPTURE_S5 vdd gnd sum5 clk s5 dff_static
+XCAPTURE_S6 vdd gnd sum6 clk s6 dff_static
+XCAPTURE_S7 vdd gnd sum7 clk s7 dff_static
+XCARRY_HIGH vdd gnd p4 p5 p6 p7 g4 g5 g6 g7 cin_high c5 c6 c7 cout_high carry_generator
+XLAUNCH_CIN vdd gnd cin clk rcin dff_static
+XCAPTURE_COUT vdd gnd cout_high clk cout dff_static
+XSUM_LOW vdd gnd p0 p1 p2 p3 rcin c1 c2 c3 sum0 sum1 sum2 sum3 sum_generator
+XLOAD_S0 vdd gnd s0 load0 inverter
+XLOAD_S1 vdd gnd s1 load1 inverter
+XLOAD_S2 vdd gnd s2 load2 inverter
+XLOAD_S3 vdd gnd s3 load3 inverter
+XLOAD_S4 vdd gnd s4 load4 inverter
+XMODE_INV vdd gnd mode_reg mode_bar inverter
+XLOAD_S5 vdd gnd s5 load5 inverter
+XCARRY_AND vdd gnd cout_low mode_bar cin_high and2
+XLOAD_S7 vdd gnd s7 load7 inverter
+XLOAD_S6 vdd gnd s6 load6 inverter
+XSUM_HIGH vdd gnd p4 p5 p6 p7 cin_high c5 c6 c7 sum4 sum5 sum6 sum7 sum_generator
+XLAUNCH_MODE vdd gnd simd_mode clk mode_reg dff_static
+XLAUNCH_B1 vdd gnd b1 clk rb1 dff_static
+XLAUNCH_B0 vdd gnd b0 clk rb0 dff_static
+XLAUNCH_A0 vdd gnd a0 clk ra0 dff_static
+XLAUNCH_B2 vdd gnd b2 clk rb2 dff_static
+XLAUNCH_A1 vdd gnd a1 clk ra1 dff_static
+XPG0 vdd gnd ra0 rb0 p0 g0 pg_generator
+XLAUNCH_B3 vdd gnd b3 clk rb3 dff_static
+XLAUNCH_A2 vdd gnd a2 clk ra2 dff_static
+XLAUNCH_B4 vdd gnd b4 clk rb4 dff_static
+XPG1 vdd gnd ra1 rb1 p1 g1 pg_generator
+XLAUNCH_A3 vdd gnd a3 clk ra3 dff_static
+XLAUNCH_B5 vdd gnd b5 clk rb5 dff_static
+XLAUNCH_A4 vdd gnd a4 clk ra4 dff_static
+XPG2 vdd gnd ra2 rb2 p2 g2 pg_generator
+XLOAD_COUT vdd gnd cout load_cout inverter
+XLAUNCH_B6 vdd gnd b6 clk rb6 dff_static
+XLAUNCH_A5 vdd gnd a5 clk ra5 dff_static
+XPG3 vdd gnd ra3 rb3 p3 g3 pg_generator
+XPG5 vdd gnd ra5 rb5 p5 g5 pg_generator
+XPG4 vdd gnd ra4 rb4 p4 g4 pg_generator
+XLAUNCH_B7 vdd gnd b7 clk rb7 dff_static
+XLAUNCH_A6 vdd gnd a6 clk ra6 dff_static
+XCAPTURE_S0 vdd gnd sum0 clk s0 dff_static
+XPG6 vdd gnd ra6 rb6 p6 g6 pg_generator
+XLAUNCH_A7 vdd gnd a7 clk ra7 dff_static
+C106 gnd 0 3.98fF
+C107 vdd 0 42.54fF
+C108 CARRY_HIGH/T30 0 2.11fF **FLOATING
+C109 CARRY_HIGH/T40 0 2.94fF **FLOATING
+C110 CARRY_LOW/T30 0 2.11fF **FLOATING
+C111 CARRY_LOW/T40 0 2.94fF **FLOATING
+.ends

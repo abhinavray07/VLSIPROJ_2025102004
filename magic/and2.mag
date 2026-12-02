@@ -1,0 +1,121 @@
+magic
+tech scmos
+timestamp 1796229332
+<< nwell >>
+rect -6 59 104 107
+<< pwell >>
+rect -6 -8 104 59
+<< ntransistor >>
+rect 23 12 25 22
+rect 43 12 45 22
+rect 77 12 79 22
+<< ptransistor >>
+rect 23 66 25 86
+rect 43 66 45 86
+rect 77 66 79 86
+<< ndiffusion >>
+rect 10 20 23 22
+rect 10 14 11 20
+rect 17 14 23 20
+rect 10 12 23 14
+rect 25 12 43 22
+rect 45 20 77 22
+rect 45 14 57 20
+rect 63 14 77 20
+rect 45 12 77 14
+rect 79 20 97 22
+rect 79 14 89 20
+rect 95 14 97 20
+rect 79 12 97 14
+<< pdiffusion >>
+rect 10 84 23 86
+rect 10 78 11 84
+rect 17 78 23 84
+rect 10 66 23 78
+rect 25 74 43 86
+rect 25 68 31 74
+rect 37 68 43 74
+rect 25 66 43 68
+rect 45 84 77 86
+rect 45 78 57 84
+rect 63 78 77 84
+rect 45 66 77 78
+rect 79 74 97 86
+rect 79 68 89 74
+rect 95 68 97 74
+rect 79 66 97 68
+<< ndcontact >>
+rect 11 14 17 20
+rect 57 14 63 20
+rect 89 14 95 20
+<< pdcontact >>
+rect 11 78 17 84
+rect 31 68 37 74
+rect 57 78 63 84
+rect 89 68 95 74
+<< psubstratepdiff >>
+rect -1 3 7 4
+rect -1 -3 0 3
+rect 6 -3 7 3
+rect -1 -4 7 -3
+<< nsubstratendiff >>
+rect -1 101 7 102
+rect -1 95 0 101
+rect 6 95 7 101
+rect -1 94 7 95
+<< psubstratepcontact >>
+rect 0 -3 6 3
+<< nsubstratencontact >>
+rect 0 95 6 101
+<< polysilicon >>
+rect 23 86 25 90
+rect 43 86 45 90
+rect 77 86 79 90
+rect 23 35 25 66
+rect 43 35 45 66
+rect 77 49 79 66
+rect 23 22 25 29
+rect 43 22 45 29
+rect 77 22 79 43
+rect 23 8 25 12
+rect 43 8 45 12
+rect 77 8 79 12
+<< polycontact >>
+rect 75 43 81 49
+rect 21 29 27 35
+rect 41 29 47 35
+<< metal1 >>
+rect -6 101 104 102
+rect -6 95 0 101
+rect 6 95 104 101
+rect -6 94 104 95
+rect 11 84 17 94
+rect 57 84 63 94
+rect 31 49 37 68
+rect 11 43 75 49
+rect 89 45 95 68
+rect 11 20 17 43
+rect 89 39 104 45
+rect 20 29 21 35
+rect 27 29 28 35
+rect 40 29 41 35
+rect 47 29 48 35
+rect 89 20 95 39
+rect 57 4 63 14
+rect -6 3 104 4
+rect -6 -3 0 3
+rect 6 -3 104 3
+rect -6 -4 104 -3
+<< labels >>
+rlabel metal1 46 94 58 102 0 VDD
+port 1 ew power bidirectional
+rlabel metal1 46 -4 58 4 0 GND
+port 2 ew ground bidirectional
+rlabel metal1 20 29 28 35 0 A
+port 3 s signal input
+rlabel metal1 40 29 48 35 0 B
+port 4 s signal input
+rlabel metal1 97 39 104 45 0 Y
+port 5 e signal output
+rlabel metal1 57 46 57 46 0 N1
+<< end >>

@@ -1,0 +1,106 @@
+* SPICE3 file created from sum_generator.ext - technology: scmos
+
+.option scale=0.09u
+
+.subckt sum_generator VDD GND P0 P1 P2 P3 C0 C1 C2 C3 S0 S1 S2 S3
+M1000 GND P2 a_11_160# GND nfet w=10 l=2
++  ad=3200 pd=816 as=140 ps=48
+M1001 GND P3 a_223_160# GND nfet w=10 l=2
++  ad=0 pd=0 as=140 ps=48
+M1002 GND a_53_12# a_133_12# GND nfet w=20 l=2
++  ad=0 pd=0 as=360 ps=76
+M1003 S0 P0 a_93_12# GND nfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1004 a_305_12# C1 GND GND nfet w=20 l=2
++  ad=360 pd=76 as=0 ps=0
+M1005 a_345_12# a_223_12# S1 GND nfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1006 a_305_228# a_265_160# VDD VDD pfet w=20 l=2
++  ad=360 pd=76 as=4160 ps=896
+M1007 a_53_160# C2 GND GND nfet w=10 l=2
++  ad=140 pd=48 as=0 ps=0
+M1008 S3 P3 a_305_160# GND nfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1009 a_265_160# C3 GND GND nfet w=10 l=2
++  ad=140 pd=48 as=0 ps=0
+M1010 VDD C0 a_133_80# VDD pfet w=20 l=2
++  ad=0 pd=0 as=360 ps=76
+M1011 S0 P0 a_93_80# VDD pfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1012 a_345_80# a_223_12# S1 VDD pfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1013 GND P0 a_11_12# GND nfet w=10 l=2
++  ad=0 pd=0 as=140 ps=48
+M1014 GND a_53_160# a_133_160# GND nfet w=20 l=2
++  ad=0 pd=0 as=360 ps=76
+M1015 a_305_80# a_265_12# VDD VDD pfet w=20 l=2
++  ad=360 pd=76 as=0 ps=0
+M1016 a_133_228# a_11_160# S2 VDD pfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1017 VDD P0 a_11_12# VDD pfet w=20 l=2
++  ad=0 pd=0 as=280 ps=68
+M1018 GND P1 a_223_12# GND nfet w=10 l=2
++  ad=0 pd=0 as=140 ps=48
+M1019 a_93_228# a_53_160# VDD VDD pfet w=20 l=2
++  ad=360 pd=76 as=0 ps=0
+M1020 VDD C3 a_345_228# VDD pfet w=20 l=2
++  ad=0 pd=0 as=360 ps=76
+M1021 S2 P2 a_93_160# GND nfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1022 VDD P2 a_11_160# VDD pfet w=20 l=2
++  ad=0 pd=0 as=280 ps=68
+M1023 VDD P1 a_223_12# VDD pfet w=20 l=2
++  ad=0 pd=0 as=280 ps=68
+M1024 VDD P3 a_223_160# VDD pfet w=20 l=2
++  ad=0 pd=0 as=280 ps=68
+M1025 S3 P3 a_305_228# VDD pfet w=20 l=2
++  ad=360 pd=76 as=0 ps=0
+M1026 a_345_160# a_223_160# S3 GND nfet w=20 l=2
++  ad=360 pd=76 as=0 ps=0
+M1027 a_133_12# a_11_12# S0 GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1028 GND a_265_12# a_345_12# GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1029 a_53_160# C2 VDD VDD pfet w=20 l=2
++  ad=280 pd=68 as=0 ps=0
+M1030 S1 P1 a_305_12# GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1031 a_265_160# C3 VDD VDD pfet w=20 l=2
++  ad=280 pd=68 as=0 ps=0
+M1032 VDD C2 a_133_228# VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1033 VDD C1 a_345_80# VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1034 a_93_12# C0 GND GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1035 a_133_80# a_11_12# S0 VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1036 S1 P1 a_305_80# VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1037 a_53_12# C0 GND GND nfet w=10 l=2
++  ad=140 pd=48 as=0 ps=0
+M1038 a_305_160# C3 GND GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1039 a_133_160# a_11_160# S2 GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1040 a_53_12# C0 VDD VDD pfet w=20 l=2
++  ad=280 pd=68 as=0 ps=0
+M1041 a_93_80# a_53_12# VDD VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1042 S2 P2 a_93_228# VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1043 a_265_12# C1 GND GND nfet w=10 l=2
++  ad=140 pd=48 as=0 ps=0
+M1044 GND a_265_160# a_345_160# GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1045 a_345_228# a_223_160# S3 VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1046 a_93_160# C2 GND GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1047 a_265_12# C1 VDD VDD pfet w=20 l=2
++  ad=280 pd=68 as=0 ps=0
+C0 GND C2 2.30fF
+C1 GND C0 2.30fF
+C2 GND C3 2.33fF
+C3 GND C1 2.33fF
+.ends

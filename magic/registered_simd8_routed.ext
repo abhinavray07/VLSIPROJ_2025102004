@@ -1,0 +1,4787 @@
+timestamp 1796233955
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use dff_static LAUNCH_A0 1 0 84 0 1 96
+use dff_static LAUNCH_B0 1 0 84 0 1 315
+use dff_static LAUNCH_B1 1 0 440 0 1 315
+use dff_static LAUNCH_A1 1 0 440 0 1 96
+use dff_static LAUNCH_A2 1 0 796 0 1 96
+use dff_static LAUNCH_B2 1 0 796 0 1 315
+use dff_static LAUNCH_A3 1 0 1152 0 1 96
+use dff_static LAUNCH_B3 1 0 1152 0 1 315
+use pg_generator PG0 1 0 84 0 1 557
+use pg_generator PG1 1 0 440 0 1 557
+use pg_generator PG2 1 0 796 0 1 557
+use pg_generator PG3 1 0 1152 0 1 557
+use dff_static LAUNCH_CIN 1 0 545 0 1 840
+use sum_generator SUM_LOW 1 0 875 0 1 857
+use carry_generator CARRY_LOW 1 0 92 0 1 810
+use dff_static LAUNCH_A4 1 0 1804 0 1 96
+use dff_static LAUNCH_B4 1 0 1804 0 1 315
+use dff_static LAUNCH_A5 1 0 2160 0 1 96
+use dff_static LAUNCH_B5 1 0 2160 0 1 315
+use dff_static LAUNCH_A6 1 0 2516 0 1 96
+use dff_static LAUNCH_B6 1 0 2516 0 1 315
+use dff_static LAUNCH_A7 1 0 2872 0 1 96
+use dff_static LAUNCH_B7 1 0 2872 0 1 315
+use pg_generator PG4 1 0 1804 0 1 557
+use pg_generator PG5 1 0 2160 0 1 557
+use pg_generator PG6 1 0 2516 0 1 557
+use pg_generator PG7 1 0 2872 0 1 557
+use sum_generator SUM_HIGH 1 0 2595 0 1 857
+use carry_generator CARRY_HIGH 1 0 1812 0 1 810
+use dff_static CAPTURE_S0 1 0 84 0 1 1845
+use dff_static LAUNCH_MODE 1 0 1233 0 1 1174
+use dff_static CAPTURE_S1 1 0 440 0 1 1845
+use dff_static CAPTURE_S2 1 0 796 0 1 1845
+use dff_static CAPTURE_S3 1 0 1152 0 1 1845
+use and2 CARRY_AND 1 0 1371 0 1 1355
+use inverter MODE_INV 1 0 1279 0 1 1355
+use dff_static CAPTURE_COUT 1 0 2953 0 1 1174
+use dff_static CAPTURE_S7 1 0 2872 0 1 1845
+use dff_static CAPTURE_S4 1 0 1804 0 1 1845
+use dff_static CAPTURE_S6 1 0 2516 0 1 1845
+use dff_static CAPTURE_S5 1 0 2160 0 1 1845
+use inverter LOAD_COUT 1 0 3157 0 1 1355
+use inverter LOAD_S0 1 0 309 0 1 2050
+use inverter LOAD_S1 1 0 665 0 1 2050
+use inverter LOAD_S3 1 0 1377 0 1 2050
+use inverter LOAD_S2 1 0 1021 0 1 2050
+use inverter LOAD_S4 1 0 2029 0 1 2050
+use inverter LOAD_S6 1 0 2741 0 1 2050
+use inverter LOAD_S5 1 0 2385 0 1 2050
+use inverter LOAD_S7 1 0 3097 0 1 2050
+port "clk" 19 49 15 59 25 m4
+port "a7" 8 2931 16 2939 24 m4
+port "a6" 7 2575 16 2583 24 m4
+port "a5" 6 2219 16 2227 24 m4
+port "a4" 5 1808 16 1816 24 m4
+port "a3" 4 1211 16 1219 24 m4
+port "a2" 3 855 16 863 24 m4
+port "a1" 2 499 16 507 24 m4
+port "a0" 1 88 16 96 24 m4
+port "b7" 16 2911 16 2919 24 m4
+port "b6" 15 2555 16 2563 24 m4
+port "b5" 14 2199 16 2207 24 m4
+port "b4" 13 1928 16 1936 24 m4
+port "b3" 12 1191 16 1199 24 m4
+port "b2" 11 835 16 843 24 m4
+port "b1" 10 479 16 487 24 m4
+port "b0" 9 208 16 216 24 m4
+port "cin" 17 604 16 612 24 m4
+port "simd_mode" 18 1292 16 1300 24 m4
+port "cout" 28 3254 2161 3262 2169 m4
+port "gnd" 30 28 14 40 26 m4
+port "s7" 27 3211 2161 3219 2169 m4
+port "s6" 26 2738 2161 2746 2169 m4
+port "s5" 25 2411 2161 2419 2169 m4
+port "s4" 24 2123 2161 2131 2169 m4
+port "s3" 23 1534 2161 1542 2169 m4
+port "s2" 22 1018 2161 1026 2169 m4
+port "s1" 21 691 2161 699 2169 m4
+port "s0" 20 403 2161 411 2169 m4
+port "vdd" 29 8 14 20 26 m4
+node "clk" 166 60870.8 49 15 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 972 648 4368 1780 36492 9574 89848 22622 0 0
+node "m1_2795_92#" 1 346.81 2795 92 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2439_92#" 1 346.81 2439 92 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2083_92#" 1 346.81 2083 92 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_1075_92#" 1 346.81 1075 92 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_719_92#" 1 346.81 719 92 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_363_92#" 1 346.81 363 92 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "a7" 2 301.684 2931 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 676 236 0 0 0 0
+node "a6" 2 301.684 2575 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 676 236 0 0 0 0
+node "a5" 2 301.684 2219 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 676 236 0 0 0 0
+node "a4" 2 339.967 1808 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 306 114 676 236 0 0 0 0
+node "a3" 2 301.684 1211 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 676 236 0 0 0 0
+node "a2" 2 301.684 855 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 676 236 0 0 0 0
+node "a1" 2 301.684 499 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 676 236 0 0 0 0
+node "a0" 2 339.967 88 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 306 114 676 236 0 0 0 0
+node "ra7" 10 2137.91 3146 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 192 88 2556 876 1830 622 0 0
+node "ra6" 10 2009.45 2790 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 294 122 2556 876 1608 548 0 0
+node "ra5" 10 2111.25 2434 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 192 88 2556 876 1830 622 0 0
+node "ra4" 12 2399.51 2078 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 630 234 2556 876 2268 768 0 0
+node "ra3" 10 2232.45 1426 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 300 124 2556 876 1938 658 0 0
+node "ra2" 10 2009.45 1070 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 294 122 2556 876 1608 548 0 0
+node "ra1" 10 2084.08 714 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 192 88 2556 876 1830 622 0 0
+node "ra0" 10 1507.55 358 196 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 1128 400 2556 876 774 270 0 0
+node "m1_2795_230#" 1 346.81 2795 230 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2439_230#" 1 346.81 2439 230 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2083_230#" 1 346.81 2083 230 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_1075_230#" 1 346.81 1075 230 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_719_230#" 1 346.81 719 230 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_363_230#" 1 346.81 363 230 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2795_311#" 1 346.81 2795 311 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2439_311#" 1 346.81 2439 311 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2083_311#" 1 346.81 2083 311 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_1075_311#" 1 346.81 1075 311 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_719_311#" 1 346.81 719 311 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_363_311#" 1 346.81 363 311 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "b7" 4 544.95 2911 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 1990 674 0 0 0 0
+node "b6" 4 544.95 2555 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 1990 674 0 0 0 0
+node "b5" 4 544.95 2199 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 1990 674 0 0 0 0
+node "b4" 5 596.052 1928 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 486 174 1990 674 0 0 0 0
+node "b3" 4 544.95 1191 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 1990 674 0 0 0 0
+node "b2" 4 544.95 835 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 1990 674 0 0 0 0
+node "b1" 4 544.95 479 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 1990 674 0 0 0 0
+node "b0" 5 596.052 208 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 486 174 1990 674 0 0 0 0
+node "rb7" 7 1078.93 3146 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 1344 472 1182 418 438 158 0 0
+node "rb6" 8 2077.07 2790 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 408 160 1182 418 2046 694 0 0
+node "rb5" 7 1724.71 2434 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 216 96 1182 418 1566 534 0 0
+node "rb4" 10 2284.01 2078 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 774 282 1182 418 2412 816 0 0
+node "rb3" 8 1279.78 1426 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 1626 566 1182 418 636 224 0 0
+node "rb2" 8 2077.07 1070 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 408 160 1182 418 2046 694 0 0
+node "rb1" 7 1697.53 714 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 216 96 1182 418 1566 534 0 0
+node "rb0" 7 1310.53 358 415 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 1272 448 1182 418 774 270 0 0
+node "m1_2795_449#" 1 346.81 2795 449 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2439_449#" 1 346.81 2439 449 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2083_449#" 1 346.81 2083 449 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_1075_449#" 1 346.81 1075 449 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_719_449#" 1 346.81 719 449 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_363_449#" 1 346.81 363 449 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2814_553#" 1 260.717 2814 553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_2458_553#" 1 260.717 2458 553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_2102_553#" 1 260.717 2102 553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_1094_553#" 1 260.717 1094 553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_738_553#" 1 260.717 738 553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_382_553#" 1 260.717 382 553 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "g7" 19 6084.05 3165 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 198 90 1398 490 7470 2502 0 0
+node "g6" 15 4773.33 2809 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 234 102 1278 450 5694 1910 0 0
+node "g5" 11 3201.36 2453 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 132 68 1278 450 3528 1188 0 0
+node "g4" 7 1671.57 2097 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 162 78 1278 450 1494 510 0 0
+node "g3" 20 6354.86 1445 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 342 138 1398 490 7866 2634 0 0
+node "g2" 15 4746.16 1089 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 234 102 1278 450 5694 1910 0 0
+node "g1" 11 3174.19 733 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 132 68 1278 450 3528 1188 0 0
+node "g0" 7 1671.57 377 596 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 162 78 1278 450 1494 510 0 0
+node "p7" 23 6428.02 3042 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 828 312 2700 936 7338 2458 0 0
+node "p6" 18 4794.62 2686 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 300 136 2982 1030 5142 1726 0 0
+node "p5" 18 5196.27 2330 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 228 112 2166 758 5910 1982 0 0
+node "p4" 16 4324.35 1974 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 228 112 2238 782 4710 1582 0 0
+node "p3" 26 7070.88 1322 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 1572 560 2700 936 8082 2706 0 0
+node "p2" 18 4767.45 966 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 300 136 2982 1030 5142 1726 0 0
+node "p1" 18 5169.1 610 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 228 112 2166 758 5910 1982 0 0
+node "p0" 16 4302.65 254 639 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 258 122 2238 782 4710 1582 0 0
+node "m1_2814_667#" 1 260.717 2814 667 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_2458_667#" 1 260.717 2458 667 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_2102_667#" 1 260.717 2102 667 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_1094_667#" 1 260.717 1094 667 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_738_667#" 1 260.717 738 667 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "m1_382_667#" 1 260.717 382 667 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 432 124 0 0 0 0 0 0 0 0 0 0
+node "cin" 10 1125.56 604 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 5140 1724 0 0 0 0
+node "c5" 9 3041.72 2177 901 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 192 88 198 90 3666 1234 0 0
+node "c1" 9 2987.37 457 901 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 192 88 198 90 3666 1234 0 0
+node "rcin" 15 4066.39 819 940 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 108 72 828 312 1392 500 4422 1486 0 0
+node "c6" 7 1062.8 2529 1103 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 336 136 2070 714 546 194 0 0
+node "c2" 7 1058.3 809 1103 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 336 136 2070 714 546 194 0 0
+node "simd_mode" 14 1479.13 1292 16 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 36 24 96 44 7144 2392 0 0 0 0
+node "c7" 7 903.361 2881 1329 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 666 246 2484 840 36 24 0 0
+node "c3" 7 896.696 1161 1329 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 72 48 666 246 2484 840 36 24 0 0
+node "load_cout" 0 35.4204 3199 1386 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "cout" 14 1488.81 3254 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 858 310 5386 1806 36 24 0 0
+node "mode_bar" 2 1353.91 1321 1386 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 132 68 654 230 0 0 0 0 0 0 0 0
+node "mode_reg" 8 868.762 1274 1386 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 2538 870 708 248 36 24 0 0
+node "cin_high" 27 6229.49 1470 1394 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 156 64 108 72 1284 464 5166 1758 6276 2104 0 0
+node "cout_high" 9 1119.92 3003 1198 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 1458 510 2358 810 150 62 0 0
+node "cout_low" 6 729.049 1392 1374 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 132 68 72 48 918 330 1266 434 36 24 0 0
+node "m1_2795_1841#" 1 346.81 2795 1841 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2439_1841#" 1 346.81 2439 1841 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2083_1841#" 1 346.81 2083 1841 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_1075_1841#" 1 346.81 1075 1841 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_719_1841#" 1 346.81 719 1841 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_363_1841#" 1 346.81 363 1841 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "sum7" 23 4064.41 2922 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 2838 970 4764 1612 3132 1056 0 0
+node "sum6" 13 1849.33 2566 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 576 216 4764 1612 726 254 0 0
+node "sum5" 22 4983.46 2210 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 444 172 5652 1908 4746 1594 0 0
+node "sum4" 24 5167.88 1854 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 798 290 5652 1908 4896 1644 0 0
+node "sum3" 23 4178.89 1202 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 2970 1014 4764 1612 3264 1100 0 0
+node "sum2" 13 1849.33 846 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 576 216 4764 1612 726 254 0 0
+node "sum1" 24 5301.72 490 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 786 286 5652 1908 5088 1708 0 0
+node "sum0" 24 5044.22 134 1869 m123c 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 1014 362 5652 1908 4680 1572 0 0
+node "m1_2795_1979#" 1 346.81 2795 1979 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2439_1979#" 1 346.81 2439 1979 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2083_1979#" 1 346.81 2083 1979 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_1075_1979#" 1 346.81 1075 1979 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_719_1979#" 1 346.81 719 1979 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_363_1979#" 1 346.81 363 1979 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 584 162 0 0 0 0 0 0 0 0 0 0
+node "m1_2788_2046#" 3 1398.05 2788 2046 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_2432_2046#" 3 1398.05 2432 2046 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_2076_2046#" 3 1398.05 2076 2046 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_1068_2046#" 3 1398.05 1068 2046 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_712_2046#" 3 1398.05 712 2046 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_356_2046#" 3 1398.05 356 2046 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "gnd" 93 145852 28 14 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 936 624 1080 720 5652 2244 106416 18672 279000 56220 0 0
+node "load7" 0 35.4204 3139 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s7" 6 803.619 3211 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 1188 420 1360 464 36 24 0 0
+node "load6" 0 35.4204 2783 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s6" 6 795.784 2738 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 438 170 1840 636 114 50 0 0
+node "load5" 0 35.4204 2427 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s5" 6 817.042 2411 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 264 112 1840 636 168 68 0 0
+node "load4" 0 35.4204 2071 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s4" 7 1215.17 2123 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 408 160 1840 636 696 244 0 0
+node "load3" 0 35.4204 1419 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s3" 8 897.686 1534 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 1704 592 1360 464 36 24 0 0
+node "load2" 0 35.4204 1063 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s2" 6 795.784 1018 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 438 170 1840 636 114 50 0 0
+node "load1" 0 35.4204 707 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s1" 6 817.042 691 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 264 112 1840 636 168 68 0 0
+node "load0" 0 35.4204 351 2081 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 24 0 0 0 0 0 0 0 0 0 0
+node "s0" 7 1215.17 403 2161 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72 48 72 48 408 160 1840 636 696 244 0 0
+node "m1_2788_2124#" 3 1398.05 2788 2124 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_2432_2124#" 3 1398.05 2432 2124 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_2076_2124#" 3 1398.05 2076 2124 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_1068_2124#" 3 1398.05 1068 2124 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_712_2124#" 3 1398.05 712 2124 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "m1_356_2124#" 3 1398.05 356 2124 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2440 626 0 0 0 0 0 0 0 0 0 0
+node "vdd" 90 147165 8 14 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 936 624 1080 720 4344 1808 106416 18672 283020 57024 0 0
+cap "a2" "clk" 151.243
+cap "gnd" "cin_high" 569.884
+cap "gnd" "cin" 872.37
+cap "b1" "vdd" 348.948
+cap "clk" "b5" 151.243
+cap "b0" "clk" 302.486
+cap "g1" "vdd" 174.474
+cap "mode_bar" "mode_reg" 1045.44
+cap "vdd" "sum7" 19.68
+cap "vdd" "a4" 174.474
+cap "sum0" "p3" 128.012
+cap "g1" "p0" 128.012
+cap "cout_low" "cin_high" 128.012
+cap "b7" "vdd" 348.948
+cap "g1" "g2" 453.09
+cap "b6" "clk" 151.243
+cap "vdd" "p0" 174.474
+cap "gnd" "rb6" 174.474
+cap "g7" "vdd" 174.474
+cap "s3" "load3" 42.9624
+cap "gnd" "b2" 523.422
+cap "vdd" "g2" 174.474
+cap "vdd" "ra0" 348.948
+cap "p6" "c5" 128.012
+cap "rb3" "vdd" 174.474
+cap "sum0" "sum2" 128.012
+cap "g4" "m1_2102_667#" 16.5752
+cap "p0" "g2" 128.012
+cap "gnd" "sum0" 697.896
+cap "g6" "p6" 128.012
+cap "g3" "p3" 313.742
+cap "gnd" "a5" 348.948
+cap "m1_2814_553#" "ra7" 16.5752
+cap "gnd" "s2" 348.948
+cap "vdd" "b4" 496.64
+cap "g3" "p1" 128.012
+cap "rcin" "p0" 309.845
+cap "m1_363_449#" "ra0" 16.5752
+cap "clk" "sum2" 151.243
+cap "sum1" "sum0" 378.81
+cap "c7" "clk" 151.243
+cap "rb1" "vdd" 174.474
+cap "gnd" "clk" 5923.78
+cap "ra4" "m1_2083_230#" 16.5752
+cap "gnd" "ra6" 348.948
+cap "p2" "g0" 275.278
+cap "c6" "p6" 516.815
+cap "p7" "g5" 128.012
+cap "gnd" "mode_reg" 540.55
+cap "gnd" "ra1" 348.948
+cap "load_cout" "cout" 42.9624
+cap "p7" "p4" 128.012
+cap "s6" "vdd" 348.948
+cap "vdd" "s7" 348.948
+cap "p7" "p5" 128.012
+cap "g5" "p4" 128.012
+cap "cout_high" "cout" 386.203
+cap "vdd" "s3" 348.948
+cap "g6" "vdd" 174.474
+cap "ra5" "vdd" 348.948
+cap "gnd" "a2" 348.948
+cap "cout_low" "mode_reg" 365.282
+cap "g5" "p5" 128.012
+cap "ra4" "clk" 453.73
+cap "cin_high" "p6" 128.012
+cap "vdd" "a1" 174.474
+cap "s4" "gnd" 348.948
+cap "gnd" "b0" 779.447
+cap "p5" "p4" 905.315
+cap "gnd" "b5" 523.422
+cap "clk" "a0" 151.243
+cap "sum1" "mode_reg" 128.012
+cap "g6" "g7" 27.36
+cap "c1" "p0" 128.012
+cap "m1_2083_1979#" "s4" 16.5752
+cap "vdd" "simd_mode" 697.896
+cap "vdd" "rb4" 569.884
+cap "c7" "p7" 29.97
+cap "s2" "m1_712_2046#" 16.5752
+cap "clk" "sum5" 19.68
+cap "vdd" "ra3" 348.948
+cap "clk" "ra2" 151.243
+cap "cout" "sum7" 128.012
+cap "cout_low" "mode_bar" 244.89
+cap "gnd" "b6" 523.422
+cap "vdd" "a6" 174.474
+cap "p1" "p3" 128.012
+cap "rb3" "simd_mode" 128.012
+cap "cout" "vdd" 348.948
+cap "rb3" "ra3" 274.832
+cap "mode_bar" "sum1" 33.7608
+cap "clk" "b3" 151.243
+cap "rb0" "vdd" 174.474
+cap "ra4" "m1_2083_311#" 16.5752
+cap "p2" "g1" 128.012
+cap "s0" "m1_356_2124#" 16.5752
+cap "gnd" "rb2" 174.474
+cap "p7" "g4" 171.362
+cap "vdd" "c3" 174.474
+cap "c1" "rcin" 256.025
+cap "cin" "g1" 128.012
+cap "rb0" "ra0" 899.615
+cap "load7" "s7" 42.9624
+cap "p2" "vdd" 174.474
+cap "cin_high" "vdd" 1467.23
+cap "g4" "g5" 233.94
+cap "p2" "p0" 348.182
+cap "m1_2439_311#" "ra5" 16.5752
+cap "g4" "p4" 128.012
+cap "cin" "vdd" 697.896
+cap "gnd" "rb5" 174.474
+cap "p2" "g2" 128.012
+cap "cin" "p0" 128.012
+cap "g7" "cin_high" 167.672
+cap "g4" "p5" 128.012
+cap "gnd" "sum2" 697.896
+cap "rb0" "m1_363_449#" 16.5752
+cap "c7" "gnd" 174.474
+cap "gnd" "a7" 348.948
+cap "cin" "g2" 128.012
+cap "sum3" "simd_mode" 128.012
+cap "rb2" "m1_738_553#" 16.5752
+cap "clk" "sum6" 151.243
+cap "m1_382_553#" "ra1" 16.5752
+cap "rb6" "vdd" 174.474
+cap "p2" "rcin" 256.025
+cap "clk" "sum4" 151.243
+cap "vdd" "b2" 348.948
+cap "gnd" "s1" 348.948
+cap "rb2" "ra2" 410.705
+cap "vdd" "sum0" 523.422
+cap "sum1" "sum2" 211.502
+cap "cin" "rcin" 128.012
+cap "ra4" "m1_2083_449#" 16.5752
+cap "a3" "clk" 151.243
+cap "rb2" "m1_1075_449#" 16.5752
+cap "gnd" "sum1" 348.948
+cap "m1_719_449#" "ra1" 16.5752
+cap "gnd" "s5" 348.948
+cap "gnd" "ra4" 569.884
+cap "b1" "clk" 302.486
+cap "s4" "m1_2076_2124#" 16.5752
+cap "cin" "rb1" 128.012
+cap "gnd" "a0" 348.948
+cap "m1_719_230#" "ra1" 16.5752
+cap "vdd" "a5" 174.474
+cap "cin_high" "sum3" 128.012
+cap "ra3" "simd_mode" 128.012
+cap "s2" "vdd" 348.948
+cap "gnd" "sum5" 523.422
+cap "g0" "p3" 171.362
+cap "gnd" "ra2" 348.948
+cap "p7" "p6" 171.362
+cap "g0" "m1_382_667#" 16.5752
+cap "m1_363_1979#" "s0" 16.5752
+cap "vdd" "ra6" 348.948
+cap "clk" "vdd" 4854.56
+cap "g6" "m1_2814_667#" 16.5752
+cap "gnd" "rb7" 174.474
+cap "mode_reg" "vdd" 395.41
+cap "g5" "p6" 128.012
+cap "vdd" "ra1" 348.948
+cap "c1" "p2" 128.012
+cap "g0" "p1" 128.012
+cap "g3" "vdd" 174.474
+cap "gnd" "b3" 523.422
+cap "clk" "ra0" 151.243
+cap "s0" "m1_356_2046#" 16.5752
+cap "g3" "p0" 128.012
+cap "p7" "sum4" 128.012
+cap "p6" "p4" 348.182
+cap "p6" "p5" 820.502
+cap "g3" "g2" 27.36
+cap "a2" "vdd" 174.474
+cap "s4" "vdd" 348.948
+cap "vdd" "b5" 348.948
+cap "b0" "vdd" 496.64
+cap "m1_738_553#" "ra2" 16.5752
+cap "m1_363_230#" "ra0" 16.5752
+cap "clk" "b4" 151.243
+cap "gnd" "ra7" 348.948
+cap "p7" "vdd" 174.474
+cap "g3" "rcin" 167.672
+cap "b6" "vdd" 348.948
+cap "g5" "vdd" 174.474
+cap "gnd" "sum6" 523.422
+cap "rb1" "ra1" 157.982
+cap "p7" "g7" 128.012
+cap "cin" "p2" 128.012
+cap "g1" "p3" 128.012
+cap "vdd" "p4" 174.474
+cap "gnd" "sum4" 543.102
+cap "m1_2432_2046#" "s6" 16.5752
+cap "mode_reg" "sum3" 227.604
+cap "rb2" "vdd" 174.474
+cap "vdd" "p5" 174.474
+cap "g4" "p6" 275.278
+cap "gnd" "a3" 348.948
+cap "g1" "p1" 128.012
+cap "s0" "gnd" 348.948
+cap "vdd" "p3" 174.474
+cap "g7" "p4" 128.012
+cap "ra5" "clk" 151.243
+cap "p0" "p3" 128.012
+cap "gnd" "b1" 523.422
+cap "g7" "p5" 128.012
+cap "clk" "a1" 151.243
+cap "vdd" "p1" 174.474
+cap "g2" "p3" 1110.23
+cap "p0" "p1" 905.315
+cap "p0" "c2" 255.317
+cap "vdd" "rb5" 174.474
+cap "gnd" "a4" 348.948
+cap "gnd" "sum7" 174.474
+cap "ra5" "m1_2102_553#" 16.5752
+cap "clk" "simd_mode" 151.243
+cap "vdd" "sum2" 523.422
+cap "clk" "rb4" 302.486
+cap "p1" "g2" 128.012
+cap "c7" "vdd" 174.474
+cap "vdd" "a7" 174.474
+cap "gnd" "b7" 523.422
+cap "gnd" "vdd" 11312.3
+cap "g3" "simd_mode" 128.012
+cap "rb7" "ra7" 157.982
+cap "sum6" "sum5" 211.502
+cap "gnd" "ra0" 368.628
+cap "cout_high" "sum5" 128.012
+cap "ra5" "m1_2439_449#" 16.5752
+cap "p7" "c5" 128.012
+cap "gnd" "rb3" 174.474
+cap "sum4" "sum5" 378.81
+cap "ra5" "m1_2439_230#" 16.5752
+cap "m1_2458_553#" "rb6" 16.5752
+cap "vdd" "s1" 348.948
+cap "g4" "vdd" 174.474
+cap "p7" "g6" 1110.23
+cap "clk" "c3" 128.012
+cap "g5" "m1_2458_667#" 16.5752
+cap "rcin" "c2" 143.336
+cap "p4" "c5" 128.012
+cap "sum1" "vdd" 194.154
+cap "clk" "cin_high" 151.243
+cap "ra4" "vdd" 882.118
+cap "vdd" "s5" 348.948
+cap "g6" "g5" 453.09
+cap "m1_2795_449#" "rb6" 16.5752
+cap "p2" "g3" 128.012
+cap "cin" "clk" 453.73
+cap "vdd" "a0" 174.474
+cap "p5" "c5" 29.97
+cap "cin_high" "mode_reg" 145.14
+cap "gnd" "rcin" 174.474
+cap "g6" "p4" 128.012
+cap "gnd" "b4" 779.447
+cap "sum7" "sum5" 128.012
+cap "cin" "g3" 128.012
+cap "cin" "ra1" 128.012
+cap "g6" "p5" 128.012
+cap "gnd" "rb1" 174.474
+cap "vdd" "sum5" 348.948
+cap "vdd" "ra2" 348.948
+cap "sum2" "sum3" 50.37
+cap "c1" "p3" 128.012
+cap "m1_2458_553#" "ra6" 16.5752
+cap "rb7" "vdd" 174.474
+cap "gnd" "sum3" 174.474
+cap "gnd" "s6" 348.948
+cap "vdd" "b3" 348.948
+cap "rb6" "ra6" 410.705
+cap "gnd" "c5" 240.12
+cap "g1" "g0" 233.94
+cap "m1_719_311#" "ra1" 16.5752
+cap "gnd" "s7" 174.474
+cap "clk" "b2" 302.486
+cap "p3" "simd_mode" 128.012
+cap "ra5" "rb5" 157.982
+cap "c6" "p4" 255.317
+cap "c1" "p1" 29.97
+cap "clk" "sum0" 151.243
+cap "gnd" "s3" 174.474
+cap "sum6" "sum4" 128.012
+cap "gnd" "ra5" 348.948
+cap "m1_1094_553#" "ra3" 16.5752
+cap "g0" "vdd" 174.474
+cap "cout_low" "sum3" 128.012
+cap "gnd" "a1" 348.948
+cap "g0" "p0" 128.012
+cap "c1" "gnd" 240.12
+cap "sum1" "sum3" 128.012
+cap "s4" "m1_2076_2046#" 16.5752
+cap "m1_2083_449#" "rb4" 16.5752
+cap "g1" "m1_738_667#" 16.5752
+cap "load_cout" "sum7" 4.67
+cap "gnd" "simd_mode" 872.37
+cap "gnd" "rb4" 395.41
+cap "cin_high" "p4" 181.832
+cap "c3" "p3" 29.97
+cap "gnd" "ra3" 348.948
+cap "m1_1094_667#" "g2" 16.5752
+cap "vdd" "ra7" 348.948
+cap "p2" "p3" 171.362
+cap "sum6" "sum7" 50.37
+cap "gnd" "a6" 348.948
+cap "clk" "ra6" 151.243
+cap "vdd" "p6" 174.474
+cap "cout_high" "sum7" 128.012
+cap "cin" "p3" 128.012
+cap "gnd" "cout" 348.948
+cap "sum6" "vdd" 348.948
+cap "clk" "ra1" 151.243
+cap "p2" "p1" 820.502
+cap "gnd" "rb0" 174.474
+cap "p2" "c2" 516.815
+cap "g7" "p6" 128.012
+cap "vdd" "sum4" 348.948
+cap "cin" "p1" 227.604
+cap "gnd" "c3" 174.474
+cap "m1_363_311#" "ra0" 16.5752
+cap "s0" "vdd" 348.948
+cap "sum1" "simd_mode" 128.012
+cap "ra4" "rb4" 829.672
+cap "a3" "vdd" 174.474
+subcap "clk" -60520.8
+subcap "a0" -270.717
+subcap "gnd" -145296
+subcap "vdd" -146714
+cap "LAUNCH_A0/GND" "a0" 43.2692
+cap "LAUNCH_A0/CLK" "gnd" 11.08
+cap "LAUNCH_A0/GND" "gnd" 130.801
+subcap "b0" -598.996
+cap "LAUNCH_A0/D" "gnd" 47.2482
+cap "LAUNCH_A0/GND" "LAUNCH_A0/GND" -18.036
+cap "LAUNCH_A0/CLK_BAR" "gnd" 32.96
+cap "LAUNCH_A0/M" "gnd" 6.867
+cap "LAUNCH_A0/GND" "gnd" 248.61
+cap "LAUNCH_A0/GND" "gnd" 94.23
+cap "LAUNCH_A0/M_BAR" "gnd" 47.2482
+cap "LAUNCH_A0/M_IN" "gnd" 32.96
+cap "LAUNCH_A0/CLK" "gnd" -21.32
+cap "LAUNCH_A0/CLK_BAR" "gnd" 51.8262
+cap "LAUNCH_A0/M_BAR" "gnd" 32.96
+cap "LAUNCH_A0/M_IN" "gnd" 47.2482
+subcap "b0" -511.428
+cap "LAUNCH_A0/S_IN" "gnd" 47.2482
+cap "LAUNCH_A0/GND" "b0" 8.3468
+cap "LAUNCH_A0/M_IN" "gnd" 46.4512
+cap "LAUNCH_A0/CLK" "gnd" 15.71
+cap "LAUNCH_A0/Q_BAR" "gnd" 27.468
+cap "LAUNCH_A0/CLK" "gnd" 32.96
+cap "LAUNCH_A0/GND" "gnd" 282.522
+cap "LAUNCH_A0/GND" "b0" 12.12
+cap "LAUNCH_A0/S_IN" "gnd" 32.96
+cap "LAUNCH_A0/M" "b0" 11.4384
+cap "LAUNCH_A0/GND" "gnd" 171.592
+cap "LAUNCH_A0/M" "gnd" 25.5184
+subcap "m1_363_92#" -279.804
+cap "gnd" "LAUNCH_A0/Q_BAR" 32.96
+cap "LAUNCH_A0/GND" "gnd" 121.114
+cap "LAUNCH_A0/S_IN" "gnd" 49.5372
+cap "LAUNCH_A0/Q" "gnd" 52.647
+cap "LAUNCH_A0/CLK_BAR" "gnd" 32.96
+subcap "a1" -250.205
+subcap "b1" -460.325
+cap "LAUNCH_A1/GND" "LAUNCH_A1/D" 28.3112
+cap "LAUNCH_A1/D" "LAUNCH_A1/CLK_BAR" 7.7
+cap "b1" "LAUNCH_A1/CLK_BAR" 2.7
+cap "LAUNCH_A1/M_IN" "LAUNCH_A1/D" 3.234
+cap "gnd" "LAUNCH_A1/CLK_BAR" 49.5372
+cap "LAUNCH_A1/GND" "b1" 32.3012
+cap "LAUNCH_A1/GND" "gnd" 264.459
+cap "LAUNCH_A1/D" "gnd" 42.6702
+cap "LAUNCH_A1/M_IN" "gnd" 4.578
+cap "LAUNCH_A1/CLK" "gnd" 32.96
+subcap "a1" -306.771
+subcap "cin" -1078.92
+cap "gnd" "LAUNCH_A1/M" 82.0154
+cap "LAUNCH_A1/M_BAR" "gnd" 47.2482
+cap "gnd" "LAUNCH_A1/M_IN" 32.96
+cap "cin" "LAUNCH_A1/GND" 6.8866
+cap "gnd" "LAUNCH_A1/GND" 234.5
+cap "gnd" "LAUNCH_A1/M_IN" 44.9592
+cap "LAUNCH_A1/M_BAR" "gnd" 32.96
+cap "cin" "LAUNCH_A1/M" 4.6992
+cap "gnd" "LAUNCH_A1/GND" 94.23
+cap "gnd" "LAUNCH_A1/CLK" 32.96
+cap "cin" "LAUNCH_A1/GND" 4.977
+cap "gnd" "LAUNCH_A1/M_IN" 0.8322
+subcap "cin" -1076.75
+cap "LAUNCH_A1/CLK" "gnd" 32.96
+cap "LAUNCH_A1/S_IN" "gnd" 47.2482
+cap "LAUNCH_A1/S_IN" "gnd" 32.96
+cap "LAUNCH_A1/GND" "cin" -3.5474
+cap "LAUNCH_A1/Q_BAR" "gnd" 32.96
+cap "LAUNCH_A1/M" "cin" 1.602
+cap "gnd" "LAUNCH_A1/Q_BAR" 27.468
+cap "LAUNCH_A1/CLK_BAR" "gnd" 32.96
+cap "LAUNCH_A1/Q" "gnd" 52.647
+cap "LAUNCH_A1/M" "gnd" -28.104
+cap "LAUNCH_A1/S_IN" "gnd" 30.6938
+cap "LAUNCH_A1/GND" "gnd" 319.246
+cap "gnd" "LAUNCH_A1/S_IN" -48.1166
+cap "gnd" "LAUNCH_A1/GND" 120.585
+subcap "a2" -250.205
+subcap "b2" -460.325
+cap "LAUNCH_A2/M_IN" "gnd" 42.6702
+cap "LAUNCH_A2/M_BAR" "gnd" 47.2482
+cap "LAUNCH_A2/GND" "gnd" 252.656
+cap "LAUNCH_A2/CLK" "gnd" 32.96
+cap "LAUNCH_A2/D" "LAUNCH_A2/M_IN" 3.234
+cap "LAUNCH_A2/CLK_BAR" "gnd" 49.5372
+cap "LAUNCH_A2/GND" "LAUNCH_A2/D" 28.3112
+cap "LAUNCH_A2/GND" "b2" 32.3012
+cap "LAUNCH_A2/D" "LAUNCH_A2/CLK_BAR" 7.7
+cap "LAUNCH_A2/D" "gnd" 42.6702
+cap "LAUNCH_A2/CLK_BAR" "b2" 2.7
+cap "gnd" "LAUNCH_A2/M_IN" 32.96
+cap "LAUNCH_A2/S_IN" "gnd" 32.96
+cap "gnd" "LAUNCH_A2/M_BAR" 32.96
+cap "gnd" "LAUNCH_A2/M_IN" 44.9592
+cap "LAUNCH_A2/GND" "gnd" 247.645
+cap "LAUNCH_A2/CLK" "gnd" 32.96
+cap "LAUNCH_A2/GND" "gnd" -12.081
+cap "LAUNCH_A2/S_IN" "gnd" 47.2482
+cap "LAUNCH_A2/M" "gnd" 110.519
+cap "LAUNCH_A2/Q_BAR" "gnd" 27.468
+cap "LAUNCH_A2/CLK" "gnd" 32.96
+subcap "m1_1075_92#" -276.971
+cap "gnd" "LAUNCH_A2/CLK_BAR" 32.96
+cap "LAUNCH_A2/Q" "gnd" 52.647
+cap "LAUNCH_A2/GND" "gnd" 216.76
+cap "LAUNCH_A2/Q_BAR" "gnd" 32.96
+cap "LAUNCH_A2/S_IN" "gnd" 49.5372
+subcap "a3" -346.98
+subcap "b3" -460.325
+cap "LAUNCH_A3/CLK_BAR" "b3" 2.7
+cap "LAUNCH_A3/D" "gnd" 33.5142
+cap "LAUNCH_A3/GND" "b3" 32.3012
+cap "gnd" "LAUNCH_A3/CLK" 32.96
+cap "gnd" "LAUNCH_A3/CLK_BAR" 49.5372
+cap "gnd" "LAUNCH_A3/GND" 249.309
+subcap "a3" -221.703
+subcap "simd_mode" -1394.51
+cap "LAUNCH_A3/GND" "LAUNCH_A3/M_BAR" 32.96
+cap "LAUNCH_A3/GND" "LAUNCH_A3/M_IN" 20.1602
+cap "LAUNCH_A3/GND" "LAUNCH_A3/M_IN" 32.96
+cap "LAUNCH_A3/GND" "LAUNCH_A3/GND" 149.409
+cap "LAUNCH_A3/GND" "LAUNCH_A3/M_IN" 42.6702
+cap "LAUNCH_A3/D" "LAUNCH_A3/CLK_BAR" 7.7
+cap "LAUNCH_A3/GND" "simd_mode" 16.5752
+cap "LAUNCH_A3/M_IN" "simd_mode" 11.841
+cap "simd_mode" "LAUNCH_A3/GND" 12.12
+cap "LAUNCH_A3/D" "LAUNCH_A3/GND" -47.9788
+cap "LAUNCH_A3/GND" "LAUNCH_A3/M" 51.8262
+cap "LAUNCH_A3/D" "LAUNCH_A3/GND" 11.736
+cap "LAUNCH_A3/CLK" "LAUNCH_A3/GND" 32.96
+cap "LAUNCH_A3/D" "LAUNCH_A3/M_IN" 3.234
+cap "LAUNCH_A3/M_BAR" "LAUNCH_A3/GND" 50.2322
+cap "gnd" "LAUNCH_A3/CLK_BAR" 11.08
+cap "LAUNCH_A3/S_IN" "gnd" 32.96
+cap "gnd" "LAUNCH_A3/Q_BAR" 27.468
+cap "LAUNCH_A3/S_IN" "gnd" 47.2482
+cap "LAUNCH_A3/GND" "gnd" 223.695
+cap "LAUNCH_A3/Q" "gnd" 52.647
+cap "LAUNCH_A3/M" "gnd" 21.4332
+cap "LAUNCH_A3/Q_BAR" "gnd" 32.96
+cap "LAUNCH_A3/CLK" "gnd" 32.96
+cap "gnd" "LAUNCH_A3/GND" 103.386
+cap "gnd" "LAUNCH_A3/S_IN" 49.5372
+cap "gnd" "LAUNCH_A3/CLK_BAR" -19.52
+cap "LAUNCH_A3/GND" "gnd" 64.62
+subcap "a4" -337.468
+cap "gnd" "LAUNCH_A4/GND" 47.9
+subcap "a4" -311.638
+cap "LAUNCH_A4/D" "LAUNCH_A4/GND" 43.2692
+cap "LAUNCH_A4/CLK_BAR" "gnd" 32.96
+cap "gnd" "LAUNCH_A4/M_IN" 47.2482
+cap "gnd" "LAUNCH_A4/M_IN" 32.96
+cap "LAUNCH_A4/CLK" "gnd" 32.96
+cap "gnd" "LAUNCH_A4/GND" 303.548
+cap "LAUNCH_A4/D" "gnd" 47.2482
+cap "gnd" "LAUNCH_A4/M_BAR" 47.2482
+cap "LAUNCH_A4/CLK_BAR" "gnd" 51.8262
+subcap "b4" -511.428
+cap "LAUNCH_A4/GND" "b4" 8.3468
+cap "LAUNCH_A4/GND" "LAUNCH_A4/GND" 137.398
+cap "LAUNCH_A4/GND" "LAUNCH_A4/CLK" 32.96
+cap "LAUNCH_A4/M" "b4" 11.4384
+cap "LAUNCH_A4/GND" "b4" 12.12
+cap "LAUNCH_A4/GND" "LAUNCH_A4/S_IN" 47.2482
+cap "LAUNCH_A4/GND" "LAUNCH_A4/CLK" 15.71
+cap "LAUNCH_A4/GND" "LAUNCH_A4/Q_BAR" 22.89
+cap "LAUNCH_A4/GND" "LAUNCH_A4/M_BAR" 32.96
+cap "LAUNCH_A4/GND" "LAUNCH_A4/M_IN" 46.4512
+cap "LAUNCH_A4/GND" "LAUNCH_A4/M" 88.2754
+subcap "m1_2083_92#" -276.971
+cap "LAUNCH_A4/Q_BAR" "gnd" 32.96
+cap "LAUNCH_A4/CLK_BAR" "gnd" 32.96
+cap "LAUNCH_A4/GND" "gnd" 282.856
+cap "LAUNCH_A4/Q" "gnd" 52.647
+cap "LAUNCH_A4/Q_BAR" "gnd" -14.052
+cap "LAUNCH_A4/S_IN" "gnd" 32.96
+cap "LAUNCH_A4/S_IN" "gnd" 49.5372
+subcap "b5" -460.325
+cap "gnd" "LAUNCH_A5/CLK_BAR" 49.5372
+cap "b5" "LAUNCH_A5/CLK_BAR" 2.7
+cap "LAUNCH_A5/CLK" "gnd" 32.96
+cap "LAUNCH_A5/GND" "gnd" 229.109
+cap "b5" "LAUNCH_A5/GND" 32.3012
+subcap "a5" -250.205
+subcap "b5" -557.132
+cap "LAUNCH_A5/M_BAR" "gnd" 47.2482
+cap "LAUNCH_A5/D" "LAUNCH_A5/CLK_BAR" 7.7
+cap "LAUNCH_A5/M" "gnd" 47.2482
+cap "LAUNCH_A5/GND" "gnd" 227.445
+cap "LAUNCH_A5/GND" "gnd" 94.23
+cap "LAUNCH_A5/M_IN" "gnd" 32.96
+cap "LAUNCH_A5/D" "LAUNCH_A5/GND" 11.736
+cap "LAUNCH_A5/M_IN" "gnd" 35.8032
+cap "LAUNCH_A5/D" "LAUNCH_A5/GND" 16.5752
+cap "LAUNCH_A5/D" "gnd" 42.6702
+cap "LAUNCH_A5/M_BAR" "gnd" 32.96
+cap "LAUNCH_A5/M_IN" "gnd" 42.6702
+cap "LAUNCH_A5/D" "LAUNCH_A5/M_IN" 3.234
+cap "LAUNCH_A5/GND" "gnd" 103.386
+cap "gnd" "LAUNCH_A5/GND" 223.435
+cap "LAUNCH_A5/M_IN" "gnd" -28.104
+cap "gnd" "LAUNCH_A5/CLK" 32.96
+cap "gnd" "LAUNCH_A5/S_IN" 47.2482
+cap "LAUNCH_A5/CLK" "gnd" 32.96
+cap "LAUNCH_A5/Q_BAR" "gnd" 27.468
+cap "LAUNCH_A5/Q_BAR" "gnd" 32.96
+cap "LAUNCH_A5/M" "gnd" 63.2712
+cap "gnd" "LAUNCH_A5/S_IN" 32.96
+cap "LAUNCH_A5/Q" "gnd" 36.624
+subcap "m1_2439_92#" -31.3284
+cap "LAUNCH_A5/S_IN" "gnd" 49.5372
+cap "LAUNCH_A5/CLK_BAR" "gnd" 32.96
+cap "gnd" "LAUNCH_A5/GND" 84.56
+cap "gnd" "LAUNCH_A5/Q" -2.607
+subcap "a6" -250.205
+subcap "b6" -460.325
+cap "LAUNCH_A6/CLK" "gnd" 32.96
+cap "gnd" "LAUNCH_A6/M_BAR" 25.3915
+cap "LAUNCH_A6/M_IN" "LAUNCH_A6/D" 3.234
+cap "LAUNCH_A6/GND" "LAUNCH_A6/D" 28.3112
+cap "LAUNCH_A6/GND" "b6" 32.3012
+cap "LAUNCH_A6/CLK_BAR" "b6" 2.7
+cap "LAUNCH_A6/M_IN" "gnd" 42.6702
+cap "gnd" "LAUNCH_A6/D" 42.6702
+cap "LAUNCH_A6/GND" "gnd" 340.914
+cap "LAUNCH_A6/CLK_BAR" "gnd" 49.5372
+cap "LAUNCH_A6/CLK_BAR" "LAUNCH_A6/D" 7.7
+cap "gnd" "LAUNCH_A6/M_BAR" -45.1033
+cap "gnd" "LAUNCH_A6/GND" 94.23
+cap "gnd" "LAUNCH_A6/M_BAR" 32.96
+cap "gnd" "LAUNCH_A6/M" 110.519
+cap "gnd" "LAUNCH_A6/M_IN" 32.96
+cap "gnd" "LAUNCH_A6/GND" 227.965
+cap "gnd" "LAUNCH_A6/S_IN" 47.2482
+cap "gnd" "LAUNCH_A6/CLK" 32.96
+cap "gnd" "LAUNCH_A6/M_IN" 44.9592
+cap "gnd" "LAUNCH_A6/CLK" 32.96
+subcap "m1_2795_92#" -276.971
+cap "LAUNCH_A6/Q_BAR" "gnd" 32.96
+cap "LAUNCH_A6/S_IN" "gnd" 49.5372
+cap "LAUNCH_A6/CLK_BAR" "gnd" 32.96
+cap "LAUNCH_A6/S_IN" "gnd" 32.96
+cap "LAUNCH_A6/Q" "gnd" 52.647
+cap "LAUNCH_A6/Q_BAR" "gnd" 27.468
+cap "LAUNCH_A6/GND" "gnd" 317.686
+cap "LAUNCH_A7/CLK_BAR" "gnd" 26.8401
+cap "gnd" "LAUNCH_A7/GND" 209.429
+cap "gnd" "LAUNCH_A7/CLK" 32.96
+subcap "a7" -250.205
+subcap "b7" -460.325
+cap "LAUNCH_A7/D" "LAUNCH_A7/GND" 59.2454
+cap "LAUNCH_A7/GND" "b7" 16.5752
+cap "LAUNCH_A7/GND" "LAUNCH_A7/GND" 147.664
+cap "LAUNCH_A7/GND" "LAUNCH_A7/D" 11.736
+cap "LAUNCH_A7/GND" "LAUNCH_A7/M" 47.2482
+cap "LAUNCH_A7/GND" "b7" 15.726
+cap "LAUNCH_A7/CLK_BAR" "LAUNCH_A7/GND" -62.8929
+cap "LAUNCH_A7/M_BAR" "LAUNCH_A7/GND" 32.96
+cap "LAUNCH_A7/M_IN" "LAUNCH_A7/GND" 42.6702
+cap "LAUNCH_A7/D" "LAUNCH_A7/CLK_BAR" 7.7
+cap "LAUNCH_A7/D" "LAUNCH_A7/M_IN" 3.234
+cap "LAUNCH_A7/CLK_BAR" "b7" 2.7
+cap "LAUNCH_A7/M_IN" "LAUNCH_A7/GND" 32.96
+cap "LAUNCH_A7/M_BAR" "LAUNCH_A7/GND" 50.2322
+cap "gnd" "LAUNCH_A7/CLK" 32.96
+cap "LAUNCH_A7/GND" "gnd" 103.386
+cap "LAUNCH_A7/S_IN" "gnd" 47.2482
+cap "LAUNCH_A7/S_IN" "gnd" 32.96
+cap "LAUNCH_A7/M" "gnd" 63.2712
+cap "LAUNCH_A7/Q_BAR" "gnd" 27.468
+cap "LAUNCH_A7/Q_BAR" "gnd" 32.96
+cap "LAUNCH_A7/Q" "gnd" 9.156
+cap "LAUNCH_A7/GND" "gnd" 230.23
+cap "LAUNCH_A7/M_IN" "gnd" 44.9592
+cap "LAUNCH_A7/CLK" "gnd" 32.96
+cap "gnd" "LAUNCH_A7/GND" 114.86
+cap "gnd" "LAUNCH_A7/CLK_BAR" 32.96
+cap "gnd" "LAUNCH_A7/Q" 24.861
+cap "gnd" "LAUNCH_A7/S_IN" 49.5372
+cap "a0" "LAUNCH_A0/GND" 25.934
+cap "LAUNCH_A0/GND" "clk" 62.91
+cap "LAUNCH_A0/CLK" "LAUNCH_A0/GND" 7.392
+cap "a0" "LAUNCH_A0/GND" 3.302
+cap "a0" "LAUNCH_A0/CLK" 2.05
+cap "LAUNCH_A0/VDD" "clk" 67.44
+cap "LAUNCH_A0/CLK" "clk" 29.4105
+cap "LAUNCH_A0/CLK_BAR" "clk" 58.1616
+cap "clk" "LAUNCH_A0/M_BAR" 41.1216
+cap "LAUNCH_A0/CLK" "LAUNCH_A0/D" -0.038
+cap "LAUNCH_A0/D" "LAUNCH_A0/CLK" 12.528
+cap "clk" "LAUNCH_A0/VDD" 52.69
+cap "LAUNCH_A0/M_IN" "clk" 360.736
+cap "LAUNCH_A0/CLK" "clk" 69.1319
+cap "LAUNCH_A0/GND" "LAUNCH_A0/D" 78.819
+cap "clk" "LAUNCH_A0/D" 58.1616
+cap "LAUNCH_A0/CLK_BAR" "LAUNCH_A0/D" 81.8424
+cap "clk" "LAUNCH_A0/GND" 116.63
+cap "LAUNCH_A0/VDD" "b0" 11.471
+cap "LAUNCH_A0/S_IN" "clk" 292.818
+cap "b0" "LAUNCH_A0/M" 147.075
+cap "b0" "LAUNCH_A0/CLK_BAR" 81.8424
+cap "clk" "LAUNCH_A0/CLK_BAR" 179.883
+cap "clk" "LAUNCH_A0/GND" 95.855
+cap "LAUNCH_A0/CLK" "b0" 81.8424
+cap "LAUNCH_A0/Q_BAR" "clk" 26.4816
+cap "LAUNCH_A0/CLK_BAR" "b0" 81.8424
+cap "LAUNCH_A0/GND" "b0" 15.081
+cap "clk" "LAUNCH_A0/M_IN" 88.3836
+cap "b0" "LAUNCH_A0/CLK" 81.8424
+cap "LAUNCH_A0/VDD" "clk" 42.72
+cap "LAUNCH_A0/M_IN" "b0" 81.8424
+cap "clk" "LAUNCH_A0/M" 70.7832
+subcap "ra0" -1472.64
+cap "LAUNCH_A0/Q" "LAUNCH_A0/VDD" 65.874
+cap "clk" "LAUNCH_A0/S_IN" 245.119
+cap "clk" "LAUNCH_A0/VDD" 7
+cap "LAUNCH_A0/Q_BAR" "clk" 14.64
+cap "clk" "LAUNCH_A0/GND" 65.89
+cap "LAUNCH_A0/CLK" "clk" 33.3414
+cap "LAUNCH_A0/Q" "clk" 26.4816
+cap "LAUNCH_A1/CLK" "LAUNCH_A1/VDD" 124.146
+cap "b1" "LAUNCH_A1/CLK_BAR" 174.485
+cap "b1" "LAUNCH_A1/GND" 36.744
+cap "b1" "LAUNCH_A1/VDD" 30.2
+cap "LAUNCH_A1/CLK" "LAUNCH_A1/D" 70.6896
+cap "LAUNCH_A1/CLK" "LAUNCH_A1/CLK_BAR" 58.1616
+cap "LAUNCH_A1/CLK" "b1" 163.685
+cap "LAUNCH_A1/CLK_BAR" "LAUNCH_A1/D" 61.6092
+cap "LAUNCH_A1/CLK" "LAUNCH_A1/GND" 101.616
+cap "LAUNCH_A1/M_IN" "LAUNCH_A1/D" 2.156
+cap "LAUNCH_A1/GND" "LAUNCH_A1/D" 74.734
+cap "clk" "LAUNCH_A1/M_BAR" 41.1216
+cap "clk" "LAUNCH_A1/GND" 106.66
+cap "clk" "LAUNCH_A1/M" 60.8832
+cap "clk" "LAUNCH_A1/M_IN" 524.207
+cap "clk" "LAUNCH_A1/VDD" 15.54
+cap "cin" "LAUNCH_A1/CLK" 31.2012
+cap "LAUNCH_A1/CLK" "cin" 31.2012
+cap "cin" "LAUNCH_A1/CLK_BAR" 31.2012
+cap "cin" "LAUNCH_A1/CLK_BAR" 31.2012
+cap "cin" "LAUNCH_A1/GND" 0.549
+cap "cin" "LAUNCH_A1/M" 112.89
+cap "cin" "LAUNCH_A1/VDD" 4.351
+cap "clk" "LAUNCH_A1/CLK_BAR" 89.9414
+subcap "ra1" -2104.78
+cap "clk" "LAUNCH_A1/Q_BAR" 41.1216
+cap "clk" "LAUNCH_A1/VDD" 3.89
+cap "LAUNCH_A1/CLK_BAR" "cin" 2.0412
+cap "clk" "LAUNCH_A1/CLK_BAR" 89.9414
+cap "clk" "LAUNCH_A1/CLK" 33.3414
+cap "clk" "LAUNCH_A1/Q" 26.4816
+cap "clk" "LAUNCH_A1/S_IN" 525.59
+cap "clk" "LAUNCH_A1/GND" 106.335
+cap "LAUNCH_A1/M" "cin" 9.657
+cap "cin" "LAUNCH_A1/CLK" 2.0412
+cap "cin" "LAUNCH_A1/VDD" 8.007
+cap "cin" "LAUNCH_A1/CLK_BAR" 2.0412
+cap "cin" "LAUNCH_A1/CLK" 2.0412
+cap "cin" "LAUNCH_A1/GND" 16.087
+subcap "ra1" -2031.14
+cap "LAUNCH_A2/CLK" "LAUNCH_A2/GND" 40.343
+cap "LAUNCH_A1/VDD" "LAUNCH_A1/Q" 65.874
+cap "LAUNCH_A2/CLK" "LAUNCH_A2/VDD" 45.966
+cap "LAUNCH_A2/CLK" "LAUNCH_A1/S_IN" -103.394
+cap "LAUNCH_A2/CLK" "LAUNCH_A1/GND" -11.63
+cap "LAUNCH_A2/CLK" "LAUNCH_A1/VDD" -11.63
+cap "clk" "LAUNCH_A2/CLK" 175.042
+cap "LAUNCH_A2/GND" "b2" 36.744
+cap "b2" "LAUNCH_A2/VDD" 30.2
+cap "LAUNCH_A2/GND" "LAUNCH_A2/D" 74.734
+cap "b2" "LAUNCH_A2/CLK_BAR" 174.485
+cap "LAUNCH_A2/D" "LAUNCH_A2/CLK_BAR" 61.6092
+cap "clk" "LAUNCH_A2/M_BAR" 26.4816
+cap "LAUNCH_A2/M_IN" "LAUNCH_A2/D" 2.156
+cap "LAUNCH_A2/CLK" "b2" 81.8424
+cap "LAUNCH_A2/GND" "clk" 100.97
+cap "LAUNCH_A2/CLK" "LAUNCH_A2/D" 12.528
+cap "clk" "LAUNCH_A2/VDD" 64.21
+cap "LAUNCH_A2/GND" "LAUNCH_A2/CLK" 47.442
+cap "clk" "LAUNCH_A2/D" 58.1616
+cap "clk" "LAUNCH_A2/CLK_BAR" 58.1616
+cap "b2" "LAUNCH_A2/CLK" 81.8424
+cap "clk" "LAUNCH_A2/M_IN" 298.042
+cap "clk" "LAUNCH_A2/M_BAR" 14.64
+cap "clk" "LAUNCH_A2/M" 84.6432
+cap "clk" "LAUNCH_A2/Q_BAR" 26.4816
+cap "LAUNCH_A2/GND" "clk" 95.855
+cap "clk" "LAUNCH_A2/M_IN" 182.425
+cap "clk" "LAUNCH_A2/VDD" 42.72
+cap "clk" "LAUNCH_A2/S_IN" 230.124
+cap "clk" "LAUNCH_A2/CLK_BAR" 179.883
+subcap "ra2" -2003.44
+cap "clk" "LAUNCH_A2/CLK" 33.3414
+cap "LAUNCH_A2/Q" "LAUNCH_A2/CLK" 0.928
+cap "clk" "LAUNCH_A2/GND" 93.07
+cap "clk" "LAUNCH_A2/S_IN" 329.683
+cap "LAUNCH_A2/S_IN" "LAUNCH_A2/Q" 6.93
+cap "clk" "LAUNCH_A2/VDD" 7
+cap "LAUNCH_A2/VDD" "LAUNCH_A2/Q" 72.826
+cap "clk" "LAUNCH_A2/Q" 26.4816
+cap "clk" "LAUNCH_A2/Q_BAR" 14.64
+cap "LAUNCH_A3/CLK" "LAUNCH_A3/D" 12.528
+cap "LAUNCH_A3/VDD" "b3" 30.2
+cap "b3" "LAUNCH_A3/GND" 36.744
+cap "LAUNCH_A3/VDD" "LAUNCH_A3/CLK" 35.606
+cap "b3" "LAUNCH_A3/CLK" 163.685
+cap "LAUNCH_A3/CLK" "LAUNCH_A3/GND" 30.676
+cap "LAUNCH_A3/CLK_BAR" "b3" 174.485
+cap "LAUNCH_A3/D" "LAUNCH_A3/GND" 64.026
+cap "simd_mode" "LAUNCH_A3/VDD" 13.372
+cap "LAUNCH_A3/M_IN" "LAUNCH_A3/D" 2.156
+cap "LAUNCH_A3/GND" "LAUNCH_A3/D" 10.708
+cap "simd_mode" "LAUNCH_A3/M_IN" 157.163
+cap "simd_mode" "LAUNCH_A3/GND" 11.452
+cap "simd_mode" "LAUNCH_A3/CLK" 81.8424
+cap "simd_mode" "LAUNCH_A3/CLK_BAR" 81.8424
+cap "simd_mode" "LAUNCH_A3/CLK" 81.8424
+cap "LAUNCH_A3/D" "LAUNCH_A3/CLK_BAR" 61.6092
+cap "simd_mode" "LAUNCH_A3/CLK_BAR" 81.8424
+cap "simd_mode" "LAUNCH_A3/M" 81.8424
+subcap "ra3" -2197.17
+cap "LAUNCH_A3/Q" "LAUNCH_A3/VDD" 65.874
+cap "LAUNCH_A4/GND" "clk" 23.3
+cap "clk" "LAUNCH_A4/VDD" 23.3
+cap "LAUNCH_A4/GND" "LAUNCH_A4/CLK" 3.234
+cap "clk" "LAUNCH_A4/CLK_BAR" 58.1616
+cap "clk" "LAUNCH_A4/CLK" 175.042
+cap "clk" "LAUNCH_A4/M_IN" 256.246
+cap "LAUNCH_A4/GND" "LAUNCH_A4/CLK" 2.079
+cap "LAUNCH_A4/GND" "clk" 115.47
+cap "LAUNCH_A4/CLK_BAR" "LAUNCH_A4/D" 81.8424
+cap "LAUNCH_A4/CLK" "LAUNCH_A4/D" 17.092
+cap "clk" "LAUNCH_A4/D" 58.1616
+cap "clk" "LAUNCH_A4/M_BAR" 26.4816
+cap "clk" "LAUNCH_A4/VDD" 96.83
+cap "LAUNCH_A4/GND" "LAUNCH_A4/D" 3.302
+cap "LAUNCH_A4/GND" "LAUNCH_A4/D" 106.832
+cap "b4" "LAUNCH_A4/CLK" 81.8424
+cap "b4" "LAUNCH_A4/CLK" 81.8424
+cap "b4" "LAUNCH_A4/M_IN" 81.8424
+cap "clk" "LAUNCH_A4/M_BAR" 14.64
+cap "clk" "LAUNCH_A4/CLK_BAR" 179.883
+cap "LAUNCH_A4/GND" "clk" 104.915
+cap "LAUNCH_A4/S_IN" "clk" 158.246
+cap "b4" "LAUNCH_A4/M" 147.075
+cap "b4" "LAUNCH_A4/VDD" 11.471
+cap "LAUNCH_A4/M_IN" "clk" 214.744
+cap "b4" "LAUNCH_A4/CLK_BAR" 81.8424
+cap "LAUNCH_A4/Q_BAR" "clk" 26.4816
+cap "b4" "LAUNCH_A4/GND" 15.081
+cap "LAUNCH_A4/CLK_BAR" "b4" 81.8424
+cap "LAUNCH_A4/M" "clk" 70.7832
+cap "LAUNCH_A4/VDD" "clk" 42.72
+subcap "ra4" -2364.61
+cap "LAUNCH_A4/Q" "LAUNCH_A4/VDD" 65.874
+cap "clk" "LAUNCH_A4/S_IN" 401.56
+cap "LAUNCH_A4/Q" "clk" 26.4816
+cap "LAUNCH_A4/Q_BAR" "clk" 14.64
+cap "clk" "LAUNCH_A4/GND" 97.6
+cap "clk" "LAUNCH_A4/CLK" 33.3414
+cap "clk" "LAUNCH_A4/VDD" 7
+cap "LAUNCH_A5/CLK_BAR" "b5" 174.485
+cap "LAUNCH_A5/GND" "LAUNCH_A5/CLK" 82.976
+cap "LAUNCH_A5/VDD" "LAUNCH_A5/CLK" 96.966
+cap "LAUNCH_A5/GND" "b5" 36.744
+cap "LAUNCH_A5/VDD" "b5" 30.2
+cap "b5" "LAUNCH_A5/CLK" 163.685
+cap "LAUNCH_A5/CLK_BAR" "LAUNCH_A5/CLK" 58.1616
+cap "LAUNCH_A5/VDD" "clk" 17.87
+cap "LAUNCH_A5/CLK" "clk" 89.9414
+cap "clk" "LAUNCH_A5/M" 26.4816
+cap "LAUNCH_A5/D" "LAUNCH_A5/CLK_BAR" 61.6092
+cap "LAUNCH_A5/GND" "clk" 108.99
+cap "LAUNCH_A5/D" "LAUNCH_A5/CLK" 12.528
+cap "LAUNCH_A5/M_IN" "clk" 524.207
+cap "LAUNCH_A5/GND" "LAUNCH_A5/D" 74.734
+cap "LAUNCH_A5/D" "LAUNCH_A5/M_IN" 2.156
+cap "LAUNCH_A5/D" "clk" 58.1616
+cap "clk" "LAUNCH_A5/M_BAR" 41.1216
+cap "clk" "LAUNCH_A5/GND" 109.315
+cap "clk" "LAUNCH_A5/S_IN" 418.206
+cap "clk" "LAUNCH_A5/CLK_BAR" 179.883
+cap "clk" "LAUNCH_A5/M" 58.1616
+cap "clk" "LAUNCH_A5/Q" 26.4816
+cap "clk" "LAUNCH_A5/VDD" 38.06
+cap "clk" "LAUNCH_A5/Q_BAR" 41.1216
+subcap "ra5" -2108.33
+cap "LAUNCH_A5/GND" "clk" 11.02
+cap "clk" "LAUNCH_A5/VDD" -11.63
+cap "clk" "LAUNCH_A5/S_IN" 75.9906
+cap "LAUNCH_A5/Q" "LAUNCH_A5/VDD" 65.874
+cap "clk" "LAUNCH_A5/CLK" 33.3414
+cap "LAUNCH_A6/CLK" "LAUNCH_A6/M_BAR" 12.168
+cap "LAUNCH_A6/CLK" "LAUNCH_A6/D" 70.6896
+cap "LAUNCH_A6/CLK" "b6" 163.685
+cap "LAUNCH_A6/CLK_BAR" "LAUNCH_A6/CLK" 58.1616
+cap "LAUNCH_A6/CLK_BAR" "LAUNCH_A6/D" 61.6092
+cap "LAUNCH_A6/CLK_BAR" "b6" 174.485
+cap "LAUNCH_A6/CLK" "LAUNCH_A6/M_IN" 163.471
+cap "LAUNCH_A6/VDD" "LAUNCH_A6/CLK" 128.806
+cap "LAUNCH_A6/M_IN" "LAUNCH_A6/D" 2.156
+cap "LAUNCH_A6/CLK" "LAUNCH_A6/GND" 131.191
+cap "LAUNCH_A6/VDD" "b6" 30.2
+cap "LAUNCH_A6/D" "LAUNCH_A6/GND" 74.734
+cap "b6" "LAUNCH_A6/GND" 36.744
+cap "clk" "LAUNCH_A6/GND" 107.18
+cap "LAUNCH_A6/S_IN" "clk" 95.5521
+cap "LAUNCH_A6/M" "clk" 84.6432
+cap "clk" "LAUNCH_A6/CLK_BAR" 179.883
+cap "LAUNCH_A6/M_BAR" "clk" -4.7064
+cap "clk" "LAUNCH_A6/VDD" 42.72
+cap "clk" "LAUNCH_A6/M_IN" 316.996
+subcap "ra6" -2003.44
+cap "clk" "LAUNCH_A6/VDD" 7
+cap "clk" "LAUNCH_A6/CLK" 33.3414
+cap "LAUNCH_A6/S_IN" "LAUNCH_A6/Q" 6.93
+cap "clk" "LAUNCH_A6/Q" 26.4816
+cap "LAUNCH_A6/VDD" "LAUNCH_A6/Q" 72.826
+cap "clk" "LAUNCH_A6/S_IN" 464.254
+cap "LAUNCH_A6/CLK" "LAUNCH_A6/Q" 0.928
+cap "LAUNCH_A6/Q_BAR" "clk" 41.1216
+cap "clk" "LAUNCH_A6/GND" 111.19
+cap "LAUNCH_A7/VDD" "LAUNCH_A7/CLK" 35.606
+cap "LAUNCH_A7/GND" "LAUNCH_A7/CLK" 30.676
+cap "b7" "LAUNCH_A7/VDD" 30.2
+cap "b7" "LAUNCH_A7/CLK_BAR" 174.485
+cap "b7" "LAUNCH_A7/GND" 36.744
+cap "LAUNCH_A7/CLK" "b7" 81.8424
+cap "b7" "LAUNCH_A7/CLK" 81.8424
+cap "LAUNCH_A7/D" "LAUNCH_A7/CLK_BAR" 61.6092
+cap "LAUNCH_A7/CLK" "LAUNCH_A7/D" 12.528
+cap "LAUNCH_A7/D" "LAUNCH_A7/GND" 74.734
+cap "LAUNCH_A7/M_IN" "LAUNCH_A7/D" 2.156
+subcap "ra7" -2103.01
+cap "LAUNCH_A7/VDD" "LAUNCH_A7/Q" 65.874
+cap "vdd" "LAUNCH_A0/VDD" 69.9
+cap "LAUNCH_A0/VDD" "LAUNCH_A0/VDD" -18.036
+cap "LAUNCH_A0/VDD" "vdd" 214.37
+cap "LAUNCH_B0/GND" "LAUNCH_B0/GND" -66.111
+cap "LAUNCH_B0/GND" "gnd" 162.609
+cap "b0" "LAUNCH_B0/GND" 4.04
+cap "vdd" "LAUNCH_A0/VDD" 106.945
+cap "b0" "LAUNCH_A0/VDD" 8.3468
+cap "b0" "LAUNCH_B0/GND" 6.9754
+cap "LAUNCH_A0/VDD" "vdd" 170.751
+cap "b0" "LAUNCH_A0/VDD" 21.21
+cap "gnd" "LAUNCH_B0/GND" 5.082
+subcap "m1_363_311#" -388.459
+cap "ra0" "LAUNCH_B0/GND" -2.802
+cap "LAUNCH_A0/VDD" "vdd" 114.18
+cap "b1" "LAUNCH_A1/VDD" 37.7852
+cap "LAUNCH_B1/GND" "b1" 10.9562
+cap "vdd" "LAUNCH_A1/VDD" 158.44
+cap "cin" "LAUNCH_B1/GND" 3.4581
+cap "LAUNCH_A1/VDD" "vdd" 207.38
+cap "cin" "LAUNCH_A1/VDD" 9.522
+cap "cin" "LAUNCH_A1/VDD" 6.8866
+cap "cin" "LAUNCH_B1/GND" 0.937
+cap "cin" "LAUNCH_B1/GND" -6.8129
+cap "LAUNCH_A1/VDD" "cin" 0.9976
+cap "LAUNCH_A1/VDD" "vdd" 207.38
+subcap "m1_719_311#" -322.184
+cap "LAUNCH_A1/VDD" "vdd" 53.6
+cap "LAUNCH_B1/GND" "ra1" -2.802
+cap "LAUNCH_A2/VDD" "vdd" 200.39
+cap "LAUNCH_A2/VDD" "b2" 37.7852
+cap "LAUNCH_B2/GND" "b2" 10.9562
+cap "LAUNCH_A2/VDD" "vdd" 214.37
+subcap "m1_1075_311#" -416.258
+cap "LAUNCH_B2/GND" "ra2" 10.9562
+cap "LAUNCH_A2/Q" "ra2" 3.61
+cap "LAUNCH_A2/VDD" "ra2" 34.1752
+cap "LAUNCH_A2/VDD" "vdd" 128.16
+cap "LAUNCH_A3/VDD" "vdd" 130.48
+cap "LAUNCH_A3/VDD" "b3" 37.7852
+cap "LAUNCH_B3/GND" "b3" 10.9562
+cap "LAUNCH_A3/VDD" "simd_mode" 21.21
+cap "simd_mode" "LAUNCH_B3/GND" 4.04
+cap "LAUNCH_B3/GND" "simd_mode" 6.9162
+cap "LAUNCH_B3/GND" "LAUNCH_B3/GND" -68.19
+cap "LAUNCH_A3/VDD" "simd_mode" 16.5752
+cap "LAUNCH_A3/VDD" "LAUNCH_A3/VDD" 154.794
+cap "LAUNCH_A3/VDD" "vdd" 214.37
+cap "LAUNCH_A3/VDD" "vdd" 39.62
+cap "LAUNCH_A4/VDD" "vdd" 23.3
+cap "LAUNCH_A4/VDD" "vdd" 214.37
+cap "LAUNCH_A4/VDD" "b4" 8.3468
+cap "LAUNCH_A4/VDD" "LAUNCH_A4/VDD" 136.557
+cap "b4" "LAUNCH_B4/GND" 4.04
+cap "LAUNCH_B4/GND" "LAUNCH_B4/GND" -104.442
+cap "LAUNCH_B4/GND" "b4" 4.1734
+cap "LAUNCH_A4/VDD" "b4" 21.21
+subcap "m1_2083_311#" -426.367
+cap "LAUNCH_A4/VDD" "vdd" 160.78
+cap "LAUNCH_B4/GND" "ra4" -2.802
+cap "LAUNCH_A5/VDD" "vdd" 111.84
+cap "b5" "LAUNCH_A5/VDD" 37.7852
+cap "b5" "LAUNCH_B5/GND" 10.9562
+cap "vdd" "LAUNCH_A5/VDD" 214.37
+cap "LAUNCH_A5/VDD" "vdd" 214.37
+subcap "m1_2439_311#" -329.558
+cap "ra5" "LAUNCH_B5/GND" -2.802
+cap "LAUNCH_A5/VDD" "vdd" 58.26
+cap "LAUNCH_B6/GND" "b6" 10.9562
+cap "LAUNCH_A6/VDD" "vdd" 214.36
+cap "LAUNCH_A6/VDD" "b6" 37.7852
+cap "LAUNCH_A6/VDD" "vdd" 214.37
+subcap "m1_2795_311#" -441.53
+cap "ra6" "LAUNCH_A6/Q" 3.61
+cap "ra6" "LAUNCH_B6/GND" 10.9562
+cap "LAUNCH_A6/VDD" "vdd" 174.76
+cap "LAUNCH_A6/VDD" "ra6" 34.1752
+cap "vdd" "LAUNCH_A7/VDD" 97.86
+cap "LAUNCH_B7/GND" "LAUNCH_B7/GND" -68.19
+cap "LAUNCH_A7/VDD" "b7" 21.21
+cap "LAUNCH_B7/GND" "b7" 4.04
+cap "LAUNCH_A7/VDD" "LAUNCH_A7/VDD" 154.794
+cap "LAUNCH_A7/VDD" "b7" 16.5752
+cap "LAUNCH_B7/GND" "b7" 6.9162
+cap "vdd" "LAUNCH_A7/VDD" 214.37
+cap "vdd" "LAUNCH_A7/VDD" 86.22
+cap "LAUNCH_B0/CLK" "clk" 29.4105
+cap "LAUNCH_B0/VDD" "clk" 67.44
+cap "gnd" "LAUNCH_B0/GND" 179.389
+cap "clk" "LAUNCH_B0/GND" 62.91
+cap "LAUNCH_B0/CLK" "LAUNCH_B0/GND" 7.392
+cap "gnd" "LAUNCH_B0/CLK" 12.88
+cap "LAUNCH_B0/CLK_BAR" "clk" 58.1616
+cap "LAUNCH_B0/M_BAR" "gnd" 80.2082
+cap "LAUNCH_B0/D" "LAUNCH_B0/CLK_BAR" 64.9632
+cap "LAUNCH_B0/GND" "gnd" 248.61
+cap "LAUNCH_B0/D" "clk" 58.1616
+cap "LAUNCH_B0/M_IN" "gnd" 80.2082
+cap "LAUNCH_B0/CLK" "gnd" -21.32
+cap "LAUNCH_B0/M_BAR" "clk" 41.1216
+cap "LAUNCH_B0/D" "LAUNCH_B0/M_BAR" 495.245
+cap "LAUNCH_B0/GND" "clk" 116.63
+cap "LAUNCH_B0/M" "gnd" 6.867
+cap "LAUNCH_B0/D" "LAUNCH_B0/GND" 90.206
+cap "LAUNCH_B0/GND" "LAUNCH_B0/GND" -72.123
+cap "LAUNCH_B0/M_IN" "clk" 360.736
+cap "LAUNCH_B0/D" "LAUNCH_B0/M_IN" 82.9124
+cap "LAUNCH_B0/CLK" "clk" 69.1319
+cap "LAUNCH_B0/D" "LAUNCH_B0/CLK" 12.528
+cap "LAUNCH_B0/CLK_BAR" "gnd" 84.7862
+cap "LAUNCH_B0/D" "gnd" 47.2482
+cap "LAUNCH_B0/VDD" "clk" 52.69
+cap "LAUNCH_B0/GND" "gnd" 94.23
+cap "LAUNCH_B0/M" "gnd" 25.5184
+cap "LAUNCH_B0/CLK" "gnd" 48.67
+cap "LAUNCH_B0/GND" "b0" 10.301
+cap "LAUNCH_B0/GND" "gnd" 268.077
+cap "gnd" "LAUNCH_B0/Q_BAR" 27.468
+cap "LAUNCH_B0/GND" "clk" 100.385
+cap "LAUNCH_B0/M" "b0" 178.628
+cap "LAUNCH_B0/S_IN" "gnd" 80.2082
+cap "LAUNCH_B0/CLK_BAR" "clk" 179.883
+cap "LAUNCH_B0/GND" "b0" 6.9754
+cap "LAUNCH_B0/M_IN" "gnd" 46.4512
+cap "LAUNCH_B0/M" "clk" 84.6432
+cap "clk" "LAUNCH_B0/Q_BAR" 26.4816
+cap "LAUNCH_B0/S_IN" "clk" 292.818
+cap "LAUNCH_B0/VDD" "clk" 42.72
+cap "LAUNCH_B0/GND" "gnd" 180.919
+cap "LAUNCH_B0/M_IN" "clk" 119.731
+subcap "m1_363_311#" -352.338
+subcap "rb0" -1326.09
+cap "clk" "LAUNCH_B0/Q_BAR" 14.64
+cap "clk" "LAUNCH_B0/GND" 65.89
+cap "gnd" "LAUNCH_B0/CLK_BAR" 32.96
+cap "clk" "LAUNCH_B0/Q" 26.4816
+cap "gnd" "LAUNCH_B0/S_IN" 49.5372
+cap "clk" "LAUNCH_B0/VDD" 7
+cap "gnd" "LAUNCH_B0/Q_BAR" 32.96
+cap "gnd" "LAUNCH_B0/GND" 121.114
+cap "clk" "LAUNCH_B0/CLK" 33.3414
+cap "gnd" "LAUNCH_B0/Q" 52.647
+cap "LAUNCH_B0/GND" "ra0" -2.802
+cap "clk" "LAUNCH_B0/S_IN" 245.119
+cap "gnd" "LAUNCH_B1/M_IN" 9.156
+cap "LAUNCH_B1/CLK" "LAUNCH_B1/D" 70.6896
+cap "gnd" "LAUNCH_B1/CLK" 32.96
+cap "LAUNCH_B1/GND" "LAUNCH_B1/D" 104.393
+cap "gnd" "LAUNCH_B1/GND" 279.089
+cap "LAUNCH_B1/CLK_BAR" "LAUNCH_B1/CLK" 58.1616
+cap "LAUNCH_B1/VDD" "LAUNCH_B1/CLK" 138.126
+cap "gnd" "LAUNCH_B1/D" 47.2482
+cap "LAUNCH_B1/CLK_BAR" "LAUNCH_B1/D" 4.5
+cap "gnd" "LAUNCH_B1/CLK_BAR" 82.4972
+cap "LAUNCH_B1/GND" "LAUNCH_B1/CLK" 115.596
+cap "LAUNCH_B1/CLK_BAR" "cin" 31.2012
+cap "LAUNCH_B1/CLK_BAR" "clk" 89.9414
+cap "LAUNCH_B1/VDD" "cin" -0.699
+cap "LAUNCH_B1/M" "cin" 112.086
+cap "gnd" "LAUNCH_B1/M_IN" 78.7514
+cap "LAUNCH_B1/M_BAR" "clk" 41.1216
+cap "LAUNCH_B1/GND" "cin" 4.8295
+cap "LAUNCH_B1/M" "gnd" 82.0154
+cap "LAUNCH_B1/GND" "gnd" 94.23
+cap "LAUNCH_B1/GND" "cin" 4.589
+cap "LAUNCH_B1/GND" "gnd" 234.5
+cap "LAUNCH_B1/CLK" "cin" 31.2012
+cap "gnd" "LAUNCH_B1/CLK" 32.96
+cap "LAUNCH_B1/VDD" "clk" 15.54
+cap "LAUNCH_B1/M_IN" "clk" 524.207
+cap "LAUNCH_B1/CLK_BAR" "cin" 31.2012
+cap "LAUNCH_B1/M" "clk" 60.8832
+cap "LAUNCH_B1/GND" "clk" 106.66
+cap "LAUNCH_B1/CLK" "cin" 31.2012
+cap "gnd" "LAUNCH_B1/M_BAR" 80.2082
+subcap "rb1" -1705.21
+cap "cin" "LAUNCH_B1/CLK" 2.0412
+cap "cin" "LAUNCH_B1/M" 6.69
+cap "clk" "LAUNCH_B1/Q" 26.4816
+cap "LAUNCH_B1/CLK_BAR" "gnd" 32.96
+cap "clk" "LAUNCH_B1/Q_BAR" 41.1216
+cap "LAUNCH_B1/CLK_BAR" "cin" 2.0412
+cap "gnd" "LAUNCH_B1/S_IN" 110.902
+cap "LAUNCH_B1/CLK_BAR" "clk" 89.9414
+cap "LAUNCH_B1/GND" "clk" 106.335
+cap "LAUNCH_B1/GND" "cin" 13.7485
+cap "cin" "LAUNCH_B1/CLK" 2.0412
+cap "gnd" "LAUNCH_B1/M" -28.104
+cap "gnd" "LAUNCH_B1/Q" 52.647
+cap "gnd" "LAUNCH_B1/Q_BAR" 60.428
+cap "LAUNCH_B1/VDD" "clk" 3.89
+cap "LAUNCH_B1/VDD" "cin" 2.957
+cap "LAUNCH_B1/GND" "gnd" 319.246
+cap "LAUNCH_B1/CLK_BAR" "cin" 2.0412
+cap "gnd" "LAUNCH_B1/CLK" 32.96
+cap "clk" "LAUNCH_B1/S_IN" 525.59
+cap "clk" "LAUNCH_B1/CLK" 33.3414
+subcap "m1_719_311#" -193.79
+subcap "rb1" -1704.86
+cap "ra1" "LAUNCH_B1/GND" -2.802
+cap "gnd" "LAUNCH_B1/GND" 120.585
+cap "LAUNCH_B1/S_IN" "LAUNCH_B2/CLK" -103.394
+cap "LAUNCH_B1/VDD" "LAUNCH_B2/CLK" -11.63
+cap "LAUNCH_B1/GND" "LAUNCH_B2/CLK" 28.713
+cap "LAUNCH_B2/VDD" "LAUNCH_B2/CLK" 45.966
+cap "gnd" "LAUNCH_B1/S_IN" -48.1166
+cap "LAUNCH_B2/D" "gnd" 47.2482
+cap "LAUNCH_B2/CLK_BAR" "gnd" 82.4972
+cap "LAUNCH_B2/D" "clk" 58.1616
+cap "LAUNCH_B2/D" "LAUNCH_B2/CLK_BAR" 4.5
+cap "clk" "LAUNCH_B2/CLK_BAR" 58.1616
+cap "LAUNCH_B2/CLK" "LAUNCH_B2/D" 12.528
+cap "LAUNCH_B2/M_BAR" "gnd" 47.2482
+cap "clk" "LAUNCH_B2/M_BAR" 26.4816
+cap "LAUNCH_B2/GND" "LAUNCH_B2/CLK" 47.442
+cap "LAUNCH_B2/GND" "gnd" 267.286
+cap "gnd" "LAUNCH_B2/M_IN" 80.2082
+cap "LAUNCH_B2/GND" "clk" 114.95
+cap "LAUNCH_B2/GND" "LAUNCH_B2/D" 104.393
+cap "clk" "LAUNCH_B2/M_IN" 298.042
+cap "LAUNCH_B2/VDD" "clk" 78.19
+cap "LAUNCH_B2/CLK" "gnd" 32.96
+cap "clk" "LAUNCH_B2/CLK" 175.042
+cap "gnd" "LAUNCH_B2/Q_BAR" 27.468
+cap "clk" "LAUNCH_B2/S_IN" 230.124
+cap "clk" "LAUNCH_B2/M_BAR" 14.64
+cap "gnd" "LAUNCH_B2/CLK" 65.92
+cap "clk" "LAUNCH_B2/GND" 95.855
+cap "clk" "LAUNCH_B2/M" 84.6432
+cap "clk" "LAUNCH_B2/VDD" 42.72
+cap "clk" "LAUNCH_B2/M_IN" 182.425
+cap "gnd" "LAUNCH_B2/S_IN" 80.2082
+cap "gnd" "LAUNCH_B2/M_BAR" 32.96
+cap "gnd" "LAUNCH_B2/GND" -12.081
+cap "LAUNCH_B2/CLK_BAR" "clk" 179.883
+cap "clk" "LAUNCH_B2/Q_BAR" 26.4816
+cap "gnd" "LAUNCH_B2/GND" 247.645
+cap "gnd" "LAUNCH_B2/M" 110.519
+cap "gnd" "LAUNCH_B2/M_IN" 44.9592
+subcap "m1_1075_311#" -349.81
+subcap "rb2" -2092.63
+cap "clk" "LAUNCH_B2/S_IN" 298.336
+cap "clk" "LAUNCH_B2/GND" 79.48
+cap "ra2" "LAUNCH_B2/Q" 29.986
+cap "ra2" "LAUNCH_B2/VDD" 3.03
+cap "ra2" "LAUNCH_B2/CLK_BAR" 100.454
+cap "ra2" "LAUNCH_B2/CLK" 88.0464
+cap "ra2" "LAUNCH_B2/S_IN" 81.8424
+cap "gnd" "LAUNCH_B2/Q" 38.913
+cap "ra2" "LAUNCH_B2/GND" 50.915
+cap "clk" "LAUNCH_B2/Q" 26.4816
+cap "gnd" "LAUNCH_B2/CLK_BAR" 32.96
+cap "gnd" "LAUNCH_B2/Q_BAR" 32.96
+cap "clk" "LAUNCH_B2/VDD" 7
+cap "clk" "LAUNCH_B2/Q_BAR" 14.64
+cap "LAUNCH_B2/S_IN" "gnd" 49.5372
+cap "clk" "LAUNCH_B2/CLK" 23.8014
+cap "gnd" "LAUNCH_B2/GND" 201.61
+cap "LAUNCH_B3/VDD" "LAUNCH_B3/CLK" 35.606
+cap "gnd" "LAUNCH_B3/GND" 249.309
+cap "gnd" "LAUNCH_B3/CLK" 32.96
+cap "LAUNCH_B3/CLK_BAR" "LAUNCH_B3/D" 4.5
+cap "LAUNCH_B3/GND" "LAUNCH_B3/CLK" 30.676
+cap "gnd" "LAUNCH_B3/D" 33.5142
+cap "LAUNCH_B3/D" "LAUNCH_B3/GND" 104.393
+cap "LAUNCH_B3/D" "LAUNCH_B3/CLK" 12.528
+cap "LAUNCH_B3/CLK_BAR" "gnd" 49.5372
+cap "simd_mode" "LAUNCH_B3/CLK" 81.8424
+cap "LAUNCH_B3/GND" "LAUNCH_B3/GND" 110.039
+cap "simd_mode" "LAUNCH_B3/M" 81.8424
+cap "LAUNCH_B3/M_BAR" "LAUNCH_B3/GND" 83.1922
+cap "LAUNCH_B3/GND" "LAUNCH_B3/D" -59.976
+cap "simd_mode" "LAUNCH_B3/GND" 19.532
+cap "LAUNCH_B3/CLK" "LAUNCH_B3/GND" 32.96
+cap "simd_mode" "LAUNCH_B3/CLK_BAR" 81.8424
+cap "LAUNCH_B3/M_IN" "LAUNCH_B3/GND" 100.368
+cap "simd_mode" "LAUNCH_B3/CLK" 81.8424
+cap "simd_mode" "LAUNCH_B3/M_IN" 155.365
+cap "LAUNCH_B3/CLK_BAR" "LAUNCH_B3/GND" 32.96
+cap "simd_mode" "LAUNCH_B3/CLK_BAR" 81.8424
+cap "LAUNCH_B3/VDD" "simd_mode" 3.272
+cap "LAUNCH_B3/GND" "LAUNCH_B3/M" 51.8262
+cap "simd_mode" "LAUNCH_B3/GND" 9.659
+cap "LAUNCH_B3/GND" "gnd" 103.386
+cap "LAUNCH_B3/GND" "gnd" 223.695
+cap "gnd" "LAUNCH_B3/CLK" 32.96
+cap "LAUNCH_B3/CLK_BAR" "gnd" 11.08
+cap "LAUNCH_B3/Q_BAR" "gnd" 60.428
+cap "LAUNCH_B3/S_IN" "gnd" 80.2082
+cap "gnd" "LAUNCH_B3/M" 21.4332
+cap "LAUNCH_B3/Q" "gnd" 52.647
+subcap "rb3" -1290.29
+cap "gnd" "LAUNCH_B3/CLK_BAR" -19.52
+cap "gnd" "LAUNCH_B3/GND" 64.62
+cap "LAUNCH_B3/S_IN" "gnd" 49.5372
+cap "LAUNCH_B4/GND" "gnd" 47.9
+cap "LAUNCH_B4/VDD" "clk" 23.3
+cap "LAUNCH_B4/GND" "LAUNCH_B4/CLK" 3.234
+cap "LAUNCH_B4/GND" "clk" 23.3
+cap "gnd" "LAUNCH_B4/D" 47.2482
+cap "LAUNCH_B4/CLK" "LAUNCH_B4/D" 12.528
+cap "clk" "LAUNCH_B4/VDD" 96.83
+cap "LAUNCH_B4/D" "LAUNCH_B4/CLK_BAR" 64.9632
+cap "LAUNCH_B4/M_IN" "clk" 256.246
+cap "LAUNCH_B4/GND" "clk" 115.47
+cap "LAUNCH_B4/M_BAR" "LAUNCH_B4/D" 237.443
+cap "LAUNCH_B4/CLK" "gnd" 32.96
+cap "gnd" "LAUNCH_B4/CLK_BAR" 84.7862
+cap "LAUNCH_B4/M_BAR" "gnd" 47.2482
+cap "LAUNCH_B4/M_IN" "LAUNCH_B4/D" 82.9124
+cap "LAUNCH_B4/GND" "LAUNCH_B4/D" 85.392
+cap "clk" "LAUNCH_B4/D" 58.1616
+cap "LAUNCH_B4/M_IN" "gnd" 80.2082
+cap "LAUNCH_B4/GND" "gnd" 352.136
+cap "LAUNCH_B4/CLK" "LAUNCH_B4/GND" 2.079
+cap "LAUNCH_B4/CLK" "clk" 175.042
+cap "clk" "LAUNCH_B4/CLK_BAR" 58.1616
+cap "LAUNCH_B4/M_BAR" "clk" 26.4816
+cap "LAUNCH_B4/GND" "LAUNCH_B4/GND" 65.383
+cap "b4" "LAUNCH_B4/GND" 15.115
+cap "LAUNCH_B4/M_IN" "LAUNCH_B4/GND" 46.4512
+cap "LAUNCH_B4/Q_BAR" "clk" 26.4816
+cap "clk" "LAUNCH_B4/S_IN" 158.246
+cap "LAUNCH_B4/M" "LAUNCH_B4/GND" 88.2754
+cap "LAUNCH_B4/M" "b4" 178.628
+cap "LAUNCH_B4/M_BAR" "clk" 14.64
+cap "clk" "LAUNCH_B4/GND" 109.445
+cap "LAUNCH_B4/M_IN" "clk" 246.091
+cap "b4" "LAUNCH_B4/GND" 4.1734
+cap "LAUNCH_B4/Q_BAR" "LAUNCH_B4/GND" 22.89
+cap "LAUNCH_B4/S_IN" "LAUNCH_B4/GND" 47.2482
+cap "LAUNCH_B4/CLK" "LAUNCH_B4/GND" 48.67
+cap "LAUNCH_B4/M" "clk" 84.6432
+cap "clk" "LAUNCH_B4/CLK_BAR" 179.883
+cap "clk" "LAUNCH_B4/VDD" 42.72
+cap "LAUNCH_B4/M_BAR" "LAUNCH_B4/GND" 32.96
+cap "LAUNCH_B4/M_BAR" "b4" 180.041
+subcap "m1_2083_311#" -354.865
+subcap "rb4" -2299.57
+cap "clk" "LAUNCH_B4/Q" 26.4816
+cap "LAUNCH_B4/GND" "clk" 97.6
+cap "LAUNCH_B4/S_IN" "clk" 401.56
+cap "LAUNCH_B4/CLK_BAR" "gnd" 32.96
+cap "gnd" "LAUNCH_B4/Q" 52.647
+cap "gnd" "LAUNCH_B4/GND" 282.856
+cap "gnd" "LAUNCH_B4/S_IN" 82.4972
+cap "LAUNCH_B4/VDD" "clk" 7
+cap "LAUNCH_B4/CLK" "clk" 33.3414
+cap "LAUNCH_B4/Q_BAR" "clk" 14.64
+cap "LAUNCH_B4/GND" "ra4" -2.802
+cap "gnd" "LAUNCH_B4/Q_BAR" 18.908
+cap "LAUNCH_B5/D" "LAUNCH_B5/CLK_BAR" 4.5
+cap "LAUNCH_B5/CLK" "LAUNCH_B5/CLK_BAR" 58.1616
+cap "LAUNCH_B5/CLK" "gnd" 32.96
+cap "LAUNCH_B5/CLK" "LAUNCH_B5/VDD" 110.946
+cap "gnd" "LAUNCH_B5/GND" 229.109
+cap "gnd" "LAUNCH_B5/CLK_BAR" 49.5372
+cap "LAUNCH_B5/GND" "LAUNCH_B5/D" 38.591
+cap "LAUNCH_B5/CLK" "LAUNCH_B5/GND" 96.956
+cap "LAUNCH_B5/GND" "gnd" 94.23
+cap "clk" "LAUNCH_B5/GND" 108.99
+cap "LAUNCH_B5/M" "gnd" 47.2482
+cap "LAUNCH_B5/D" "clk" 58.1616
+cap "LAUNCH_B5/M_IN" "gnd" 116.011
+cap "LAUNCH_B5/CLK" "clk" 89.9414
+cap "LAUNCH_B5/VDD" "clk" 17.87
+cap "LAUNCH_B5/CLK" "LAUNCH_B5/D" 12.528
+cap "gnd" "LAUNCH_B5/M_BAR" 80.2082
+cap "LAUNCH_B5/D" "LAUNCH_B5/GND" 65.802
+cap "gnd" "LAUNCH_B5/GND" 242.075
+cap "LAUNCH_B5/D" "gnd" 47.2482
+cap "LAUNCH_B5/M" "clk" 26.4816
+cap "gnd" "LAUNCH_B5/CLK_BAR" 32.96
+cap "LAUNCH_B5/M_IN" "clk" 524.207
+cap "clk" "LAUNCH_B5/M_BAR" 41.1216
+cap "LAUNCH_B5/Q" "gnd" 36.624
+cap "LAUNCH_B5/GND" "gnd" 223.435
+cap "LAUNCH_B5/M" "clk" 58.1616
+cap "LAUNCH_B5/CLK_BAR" "clk" 179.883
+cap "LAUNCH_B5/VDD" "clk" 38.06
+cap "LAUNCH_B5/M" "gnd" 63.2712
+cap "LAUNCH_B5/CLK" "gnd" 65.92
+cap "LAUNCH_B5/Q_BAR" "clk" 41.1216
+cap "LAUNCH_B5/S_IN" "clk" 418.206
+cap "LAUNCH_B5/M_IN" "gnd" -28.104
+cap "LAUNCH_B5/Q_BAR" "gnd" 60.428
+cap "LAUNCH_B5/S_IN" "gnd" 80.2082
+cap "LAUNCH_B5/Q" "clk" 26.4816
+cap "LAUNCH_B5/GND" "clk" 109.315
+cap "gnd" "LAUNCH_B5/GND" 103.386
+subcap "m1_2439_311#" -229.102
+subcap "rb5" -1788.23
+cap "LAUNCH_B5/GND" "ra5" -2.802
+cap "LAUNCH_B5/VDD" "clk" -11.63
+cap "LAUNCH_B5/CLK" "clk" 33.3414
+cap "gnd" "LAUNCH_B5/GND" 84.56
+cap "LAUNCH_B5/S_IN" "gnd" 49.5372
+cap "gnd" "LAUNCH_B5/CLK_BAR" 32.96
+cap "gnd" "LAUNCH_B5/Q" -2.607
+cap "LAUNCH_B5/GND" "clk" 11.02
+cap "LAUNCH_B5/S_IN" "clk" 75.9906
+cap "LAUNCH_B6/D" "LAUNCH_B6/GND" 104.393
+cap "LAUNCH_B6/CLK" "LAUNCH_B6/M_IN" 163.471
+cap "gnd" "LAUNCH_B6/GND" 355.544
+cap "LAUNCH_B6/D" "gnd" 47.2482
+cap "LAUNCH_B6/M_BAR" "gnd" 25.3915
+cap "LAUNCH_B6/CLK_BAR" "LAUNCH_B6/D" 4.5
+cap "LAUNCH_B6/CLK" "LAUNCH_B6/VDD" 142.786
+cap "LAUNCH_B6/CLK_BAR" "gnd" 82.4972
+cap "LAUNCH_B6/D" "LAUNCH_B6/CLK" 70.6896
+cap "LAUNCH_B6/CLK" "LAUNCH_B6/GND" 145.171
+cap "LAUNCH_B6/M_BAR" "LAUNCH_B6/CLK" 12.168
+cap "LAUNCH_B6/M_IN" "gnd" 47.2482
+cap "LAUNCH_B6/CLK" "gnd" 32.96
+cap "LAUNCH_B6/CLK_BAR" "LAUNCH_B6/CLK" 58.1616
+cap "LAUNCH_B6/M" "clk" 84.6432
+cap "LAUNCH_B6/M_IN" "clk" 316.996
+cap "LAUNCH_B6/GND" "gnd" 227.965
+cap "LAUNCH_B6/S_IN" "gnd" 47.2482
+cap "LAUNCH_B6/M_BAR" "gnd" -12.1433
+cap "LAUNCH_B6/M" "gnd" 110.519
+cap "LAUNCH_B6/M_IN" "gnd" 77.9192
+cap "LAUNCH_B6/GND" "gnd" 94.23
+cap "LAUNCH_B6/VDD" "clk" 42.72
+cap "LAUNCH_B6/GND" "clk" 107.18
+cap "LAUNCH_B6/S_IN" "clk" 95.5521
+cap "LAUNCH_B6/CLK" "gnd" 65.92
+cap "LAUNCH_B6/CLK_BAR" "clk" 179.883
+cap "LAUNCH_B6/M_BAR" "clk" -4.7064
+subcap "m1_2795_311#" -362.447
+subcap "rb6" -2092.63
+cap "LAUNCH_B6/S_IN" "ra6" 81.8424
+cap "LAUNCH_B6/GND" "gnd" 302.536
+cap "gnd" "LAUNCH_B6/Q" 38.913
+cap "LAUNCH_B6/CLK_BAR" "ra6" 100.454
+cap "gnd" "LAUNCH_B6/S_IN" 82.4972
+cap "gnd" "LAUNCH_B6/Q_BAR" 60.428
+cap "clk" "LAUNCH_B6/CLK" 23.8014
+cap "LAUNCH_B6/GND" "clk" 97.6
+cap "LAUNCH_B6/VDD" "clk" 7
+cap "clk" "LAUNCH_B6/Q" 26.4816
+cap "ra6" "LAUNCH_B6/CLK" 88.0464
+cap "gnd" "LAUNCH_B6/CLK_BAR" 32.96
+cap "LAUNCH_B6/GND" "ra6" 50.915
+cap "LAUNCH_B6/VDD" "ra6" 3.03
+cap "LAUNCH_B6/Q" "ra6" 29.986
+cap "LAUNCH_B6/S_IN" "clk" 432.907
+cap "clk" "LAUNCH_B6/Q_BAR" 41.1216
+cap "LAUNCH_B7/CLK_BAR" "gnd" 26.8401
+cap "gnd" "LAUNCH_B7/GND" 209.429
+cap "gnd" "LAUNCH_B7/CLK" 32.96
+cap "LAUNCH_B7/CLK" "LAUNCH_B7/GND" 30.676
+cap "LAUNCH_B7/CLK" "LAUNCH_B7/VDD" 35.606
+cap "LAUNCH_B7/GND" "LAUNCH_B7/GND" 108.294
+cap "LAUNCH_B7/M_IN" "LAUNCH_B7/GND" 32.96
+cap "LAUNCH_B7/GND" "LAUNCH_B7/M_BAR" 1.13687e-13
+cap "LAUNCH_B7/CLK_BAR" "LAUNCH_B7/GND" -62.8929
+cap "LAUNCH_B7/D" "LAUNCH_B7/CLK" 12.528
+cap "LAUNCH_B7/M_IN" "LAUNCH_B7/GND" 47.2482
+cap "LAUNCH_B7/D" "LAUNCH_B7/GND" 56.9072
+cap "LAUNCH_B7/CLK_BAR" "LAUNCH_B7/GND" 32.96
+cap "LAUNCH_B7/D" "LAUNCH_B7/GND" 94.734
+cap "LAUNCH_B7/CLK_BAR" "LAUNCH_B7/D" 4.5
+cap "LAUNCH_B7/GND" "LAUNCH_B7/M" 47.2482
+cap "LAUNCH_B7/M_BAR" "LAUNCH_B7/GND" 83.1922
+cap "gnd" "LAUNCH_B7/M_IN" 44.9592
+cap "gnd" "LAUNCH_B7/GND" 230.23
+cap "LAUNCH_B7/Q_BAR" "gnd" 60.428
+cap "gnd" "LAUNCH_B7/M" 63.2712
+cap "LAUNCH_B7/CLK" "gnd" 65.92
+cap "LAUNCH_B7/Q" "gnd" 9.156
+cap "gnd" "LAUNCH_B7/S_IN" 80.2082
+cap "LAUNCH_B7/GND" "gnd" 103.386
+subcap "rb7" -1093.69
+cap "LAUNCH_B7/Q" "gnd" 24.861
+cap "LAUNCH_B7/S_IN" "gnd" 49.5372
+cap "LAUNCH_B7/CLK_BAR" "gnd" 32.96
+cap "LAUNCH_B7/GND" "gnd" 114.86
+cap "LAUNCH_B0/VDD" "vdd" 69.9
+cap "LAUNCH_B0/VDD" "vdd" 214.37
+cap "LAUNCH_B0/VDD" "LAUNCH_B0/VDD" -18.036
+cap "vdd" "LAUNCH_B0/VDD" 184.731
+cap "vdd" "LAUNCH_B0/VDD" 106.945
+subcap "rb0" -1298.97
+cap "LAUNCH_B0/VDD" "vdd" 114.18
+cap "LAUNCH_B0/VDD" "LAUNCH_B0/Q" 65.874
+cap "LAUNCH_B1/VDD" "vdd" 172.42
+cap "LAUNCH_B1/VDD" "cin" 6.8866
+cap "cin" "LAUNCH_B1/VDD" 14.572
+cap "LAUNCH_B1/M" "cin" 4.569
+cap "vdd" "LAUNCH_B1/VDD" 207.38
+subcap "rb1" -1710.94
+cap "LAUNCH_B1/S_IN" "LAUNCH_B1/Q" 3.282
+cap "LAUNCH_B1/VDD" "LAUNCH_B1/Q" 22.7018
+cap "cin" "LAUNCH_B1/VDD" 6.0476
+cap "vdd" "LAUNCH_B1/VDD" 198.06
+cap "cin" "LAUNCH_B1/M" 4.569
+subcap "rb1" -1653.1
+cap "vdd" "LAUNCH_B1/VDD" 48.94
+cap "LAUNCH_B1/Q" "LAUNCH_B1/VDD" 65.2484
+cap "LAUNCH_B1/Q" "LAUNCH_B1/S_IN" -0.164
+cap "vdd" "LAUNCH_B2/VDD" 214.37
+cap "vdd" "LAUNCH_B2/VDD" 214.37
+subcap "rb2" -2065.51
+cap "LAUNCH_B2/VDD" "LAUNCH_B2/Q" 65.874
+cap "LAUNCH_B2/Q" "ra2" 24.8204
+cap "LAUNCH_B2/VDD" "vdd" 128.16
+cap "LAUNCH_B2/VDD" "ra2" 40.6652
+cap "LAUNCH_B3/VDD" "vdd" 144.46
+cap "LAUNCH_B3/VDD" "simd_mode" 31.31
+cap "LAUNCH_B3/VDD" "LAUNCH_B3/VDD" 154.794
+cap "LAUNCH_B3/VDD" "simd_mode" 16.5752
+cap "LAUNCH_B3/M_IN" "simd_mode" 11.304
+cap "vdd" "LAUNCH_B3/VDD" 214.37
+subcap "rb3" -1244.51
+cap "LAUNCH_B3/VDD" "vdd" 39.62
+cap "LAUNCH_B3/VDD" "LAUNCH_B3/Q" 65.874
+cap "vdd" "LAUNCH_B4/VDD" 23.3
+cap "LAUNCH_B4/VDD" "vdd" 214.37
+cap "LAUNCH_B4/VDD" "LAUNCH_B4/VDD" 150.537
+subcap "rb4" -2272.45
+cap "LAUNCH_B4/Q" "LAUNCH_B4/VDD" 65.874
+cap "vdd" "LAUNCH_B4/VDD" 160.78
+cap "LAUNCH_B5/VDD" "vdd" 125.82
+cap "LAUNCH_B5/VDD" "vdd" 214.37
+cap "LAUNCH_B5/VDD" "vdd" 214.37
+subcap "rb5" -1689.75
+cap "LAUNCH_B5/S_IN" "LAUNCH_B5/Q" 8.374
+cap "LAUNCH_B5/VDD" "LAUNCH_B5/Q" 114.221
+cap "LAUNCH_B5/VDD" "vdd" 44.28
+cap "vdd" "LAUNCH_B6/VDD" 228.34
+cap "LAUNCH_B6/VDD" "vdd" 214.37
+subcap "rb6" -2065.51
+cap "ra6" "LAUNCH_B6/VDD" 40.6652
+cap "ra6" "LAUNCH_B6/Q" 24.8204
+cap "LAUNCH_B6/VDD" "vdd" 174.76
+cap "LAUNCH_B6/VDD" "LAUNCH_B6/Q" 65.874
+cap "LAUNCH_B7/VDD" "vdd" 97.86
+cap "LAUNCH_B7/VDD" "LAUNCH_B7/VDD" 168.774
+cap "rb7" "LAUNCH_B7/VDD" 9.666
+cap "rb7" "LAUNCH_B7/Q" 4.368
+cap "rb7" "LAUNCH_B7/Q_BAR" 20.164
+cap "rb7" "LAUNCH_B7/VDD" 48.5352
+cap "vdd" "LAUNCH_B7/VDD" 200.39
+subcap "rb7" -1104.16
+cap "LAUNCH_B7/VDD" "LAUNCH_B7/Q" 66.336
+cap "LAUNCH_B7/CLK" "LAUNCH_B7/Q" 0.928
+cap "LAUNCH_B7/VDD" "vdd" 86.22
+cap "LAUNCH_B7/S_IN" "LAUNCH_B7/Q" 6.93
+cap "PG0/GND" "gnd" 114.255
+cap "PG0/A_BAR" "gnd" 44.9592
+cap "PG0/GND" "PG0/A" 12.012
+cap "PG0/A_BAR" "PG0/A" 38.88
+cap "PG0/GND" "PG0/B" 10.626
+cap "PG0/A_BAR" "PG0/B" 38.88
+cap "PG0/B" "PG0/A" -15.66
+cap "PG0/B" "ra0" 19.904
+cap "gnd" "PG0/A_BAR" -34.971
+cap "gnd" "PG0/P" 25.179
+cap "rb0" "PG0/P" 25.92
+cap "PG0/B_BAR" "ra0" 19.44
+cap "gnd" "PG0/GND" 193.038
+cap "gnd" "PG0/B" 65.92
+cap "PG0/B" "rb0" 146.264
+cap "PG0/GND" "ra0" 39.27
+cap "PG0/A" "ra0" 53.696
+cap "gnd" "PG0/B_BAR" 47.2482
+cap "PG0/B_BAR" "rb0" 38.88
+cap "gnd" "PG0/a_93_12#" 41.202
+cap "ra0" "PG0/P" 12.96
+cap "gnd" "PG0/GND" 224.14
+cap "PG0/GND" "rb0" 33.957
+cap "PG0/GND" "PG0/GND" -18.036
+cap "PG0/A" "gnd" 65.92
+cap "PG0/A" "rb0" 1.856
+cap "ra0" "PG0/B" 58.0272
+cap "PG0/A" "ra0" 24.8616
+cap "PG0/a_133_12#" "gnd" 42.317
+cap "PG0/GN" "gnd" 44.9592
+cap "ra0" "PG0/GND" 93.9988
+cap "rb0" "PG0/B" 108.054
+cap "PG0/A" "gnd" 32.96
+cap "ra0" "PG0/A_BAR" 0.928
+cap "rb0" "PG0/GND" 79.0342
+cap "ra0" "PG0/B_BAR" 38.88
+cap "PG0/GND" "gnd" 464.273
+cap "ra0" "PG0/P" -38.88
+cap "rb0" "PG0/A_BAR" 19.904
+cap "gnd" "PG0/A_BAR" 32.96
+cap "PG0/a_221_12#" "gnd" 6.867
+cap "rb0" "PG0/B_BAR" 38.88
+cap "PG0/B_BAR" "gnd" 15.71
+cap "gnd" "PG0/P" -21.237
+cap "rb0" "PG0/P" -38.88
+subcap "m1_382_553#" -184.866
+subcap "g0" -1642.36
+cap "gnd" "PG0/B" 32.96
+cap "gnd" "PG0/G" 56.4042
+cap "gnd" "PG0/GN" 32.96
+cap "gnd" "PG0/GND" 299.211
+cap "PG0/G" "PG0/GND" 65.874
+cap "PG0/a_221_12#" "gnd" 15.705
+cap "PG1/GND" "PG1/A" 3.234
+cap "PG1/A" "PG1/B" -15.66
+cap "PG1/GND" "PG1/B" 54.6382
+cap "PG1/A_BAR" "PG1/B" 98.5242
+cap "PG1/A" "gnd" 32.96
+cap "PG1/GND" "gnd" 299.714
+cap "PG1/A_BAR" "gnd" 32.4782
+cap "PG1/B" "gnd" 32.96
+cap "PG1/B_BAR" "gnd" 47.2482
+cap "cin" "PG1/B" 33.477
+cap "gnd" "PG1/a_133_12#" 41.202
+cap "gnd" "PG1/GND" 145.77
+cap "cin" "PG1/GND" 29.7226
+cap "gnd" "PG1/a_93_12#" 41.202
+cap "gnd" "PG1/A" 32.96
+cap "cin" "PG1/A" 24.0408
+cap "gnd" "PG1/A_BAR" 32.96
+cap "gnd" "PG1/GND" 214.3
+cap "cin" "PG1/GND" 10.048
+cap "gnd" "PG1/P" 41.202
+cap "gnd" "PG1/B_BAR" 32.96
+cap "gnd" "PG1/B" 32.96
+cap "cin" "PG1/GND" 13.5516
+cap "gnd" "PG1/A" 32.96
+cap "PG1/a_221_12#" "gnd" 41.202
+cap "gnd" "PG1/GND" 404.211
+cap "PG1/B" "cin" 27.873
+cap "gnd" "PG1/GN" 44.9592
+cap "PG1/B" "gnd" 32.96
+cap "cin" "PG1/A" -5.1192
+subcap "m1_738_553#" -7.1028
+subcap "g1" -3139.29
+cap "PG1/GN" "gnd" 32.96
+cap "PG1/G" "gnd" 56.4042
+cap "PG1/GND" "gnd" -7.185
+cap "PG1/GND" "gnd" 161.46
+cap "PG2/A" "PG2/B" -15.66
+cap "PG2/A" "PG1/GND" 3.234
+cap "PG1/GND" "PG2/B" 3.234
+cap "PG1/G" "PG1/GND" 65.874
+cap "PG2/A_BAR" "gnd" 2.289
+cap "PG2/A_BAR" "gnd" 7.6992
+cap "gnd" "PG2/B" 65.92
+cap "gnd" "PG2/a_93_12#" 41.202
+cap "gnd" "PG2/GND" 417.438
+cap "PG2/B_BAR" "gnd" 47.2482
+cap "gnd" "PG2/A" 45.84
+cap "gnd" "PG2/GND" 390.829
+cap "gnd" "PG2/a_133_12#" 41.202
+cap "gnd" "PG2/GN" 23.1025
+cap "gnd" "PG2/B_BAR" 32.96
+cap "gnd" "PG2/A" -19.52
+cap "gnd" "PG2/P" 41.202
+cap "gnd" "PG2/A_BAR" 32.96
+subcap "m1_1094_553#" -184.866
+subcap "g2" -4722.91
+cap "PG2/B" "gnd" 32.96
+cap "gnd" "PG2/GN" -45.1033
+cap "gnd" "PG2/A" 32.96
+cap "PG2/G" "gnd" 56.4042
+cap "PG2/GND" "PG2/G" 65.874
+cap "gnd" "PG2/a_221_12#" 41.202
+cap "PG2/GN" "gnd" 32.96
+cap "PG2/GND" "gnd" 328.991
+cap "PG3/B" "gnd" 32.96
+cap "gnd" "PG3/A" 32.96
+cap "PG3/B" "PG3/GND" 22.638
+cap "PG3/A" "PG3/GND" 3.234
+cap "PG3/A_BAR" "gnd" 47.2482
+cap "gnd" "PG3/GND" 286.829
+cap "gnd" "PG3/B_BAR" 6.867
+cap "PG3/B" "PG3/A" -14.732
+cap "PG3/B" "PG3/A_BAR" 38.88
+cap "PG3/B" "simd_mode" 38.88
+cap "rb3" "PG3/B_BAR" 77.76
+cap "rb3" "PG3/P" 38.88
+cap "simd_mode" "PG3/GND" 27.27
+cap "PG3/GND" "simd_mode" 16.5752
+cap "PG3/B" "PG3/GND" 32.96
+cap "rb3" "PG3/A" 0.928
+cap "PG3/GND" "PG3/GND" 161.774
+cap "simd_mode" "PG3/A" 67.5216
+cap "PG3/GND" "PG3/B_BAR" 17.4512
+cap "PG3/a_133_12#" "simd_mode" 25.12
+cap "PG3/GND" "PG3/P" 44.186
+cap "PG3/GND" "PG3/A" 32.96
+cap "PG3/GND" "PG3/a_133_12#" 27.468
+cap "PG3/A_BAR" "rb3" 19.904
+cap "PG3/B" "rb3" 165.24
+cap "rb3" "PG3/GND" 31.647
+cap "PG3/GND" "PG3/a_93_12#" 41.202
+cap "PG3/A_BAR" "PG3/GND" 32.96
+cap "gnd" "PG3/A" 16.48
+cap "rb3" "PG3/GN" 46.94
+cap "PG3/B" "gnd" 32.96
+cap "gnd" "PG3/GN" 33.5142
+cap "gnd" "PG3/a_221_12#" 41.202
+cap "rb3" "PG3/GND" 63.1702
+cap "rb3" "PG3/A" 34.578
+cap "PG3/GND" "gnd" 373.466
+cap "rb3" "PG3/B" 124.675
+subcap "g3" -6331.61
+cap "PG3/GND" "gnd" 80.877
+cap "gnd" "PG3/GN" 32.96
+cap "PG3/GND" "PG3/G" 65.874
+cap "gnd" "PG3/G" 56.4042
+cap "PG4/GND" "gnd" 47.9
+cap "PG4/B" "PG4/GND" 3.234
+cap "PG4/A" "PG4/B" -15.66
+cap "PG4/A" "PG4/GND" 3.234
+cap "PG4/B_BAR" "gnd" 47.2482
+cap "gnd" "PG4/B" 65.92
+cap "gnd" "PG4/a_93_12#" 25.179
+cap "PG4/GND" "PG4/B" 46.98
+cap "PG4/A_BAR" "gnd" 47.2482
+cap "PG4/GND" "gnd" 433.553
+cap "PG4/A" "gnd" 32.96
+cap "PG4/A" "PG4/GND" 46.98
+cap "PG4/a_93_12#" "gnd" -21.237
+cap "gnd" "PG4/A" 32.96
+cap "PG4/A_BAR" "gnd" 32.96
+cap "PG4/a_133_12#" "gnd" 42.317
+cap "gnd" "PG4/P" 41.202
+cap "PG4/GND" "gnd" 676.959
+cap "gnd" "PG4/B_BAR" 15.71
+subcap "m1_2102_553#" -215.538
+subcap "g4" -1668.37
+cap "gnd" "PG4/A" 32.96
+cap "PG4/GN" "gnd" 44.9592
+cap "PG4/GND" "PG4/G" 65.874
+cap "PG4/B" "gnd" 32.96
+cap "PG4/GND" "gnd" 353.721
+cap "gnd" "PG4/a_221_12#" 41.202
+cap "gnd" "PG4/GN" 32.96
+cap "gnd" "PG4/G" 56.4042
+subcap "m1_2102_553#" -52.2816
+cap "PG5/B" "PG5/A" -15.66
+cap "PG5/B" "PG4/GND" 54.6382
+cap "PG5/B" "PG5/A_BAR" 98.5242
+cap "gnd" "PG5/A" 32.96
+cap "gnd" "PG4/GND" 240.602
+cap "gnd" "PG5/A_BAR" 32.4782
+cap "PG5/A" "PG4/GND" 3.234
+cap "gnd" "PG5/GND" 239.29
+cap "PG5/a_133_12#" "gnd" 34.335
+cap "PG5/B" "gnd" 32.96
+cap "gnd" "PG5/B_BAR" 47.2482
+cap "gnd" "PG5/A_BAR" 32.96
+cap "PG5/a_93_12#" "gnd" 41.202
+cap "PG5/P" "gnd" 41.202
+cap "gnd" "PG5/B" 32.96
+cap "PG5/A" "gnd" 32.96
+cap "PG5/GND" "gnd" 54.681
+cap "gnd" "PG5/B" 32.96
+cap "gnd" "PG5/GND" 406.592
+cap "PG5/GN" "gnd" 44.9592
+cap "gnd" "PG5/B_BAR" 32.96
+cap "PG5/a_221_12#" "gnd" 41.202
+cap "PG5/a_133_12#" "gnd" -11.763
+cap "gnd" "PG5/A" 32.96
+subcap "m1_2458_553#" -31.3284
+subcap "g5" -3166.46
+cap "gnd" "PG5/G" 56.4042
+cap "PG5/G" "PG5/GND" 65.874
+cap "gnd" "PG5/GND" 185.848
+cap "gnd" "PG5/GN" 32.96
+cap "PG6/B" "gnd" 45.84
+cap "gnd" "PG6/A" 32.96
+cap "PG6/B" "PG6/GND" 3.234
+cap "gnd" "PG6/A_BAR" 47.2482
+cap "PG6/A" "PG6/GND" 3.234
+cap "gnd" "PG6/B_BAR" 47.2482
+cap "gnd" "PG6/GND" 470.043
+cap "PG6/B" "PG6/A" -15.66
+cap "gnd" "PG6/P" 41.202
+cap "gnd" "PG6/a_133_12#" 41.202
+cap "gnd" "PG6/B" -21.32
+cap "gnd" "PG6/a_93_12#" 41.202
+cap "gnd" "PG6/B_BAR" 32.96
+cap "gnd" "PG6/GND" 358.599
+cap "gnd" "PG6/A" 32.96
+cap "gnd" "PG6/A_BAR" 32.96
+subcap "m1_2814_553#" -257.844
+subcap "g6" -4788.46
+cap "gnd" "PG6/a_221_12#" 41.202
+cap "PG6/A" "gnd" 32.96
+cap "gnd" "PG6/G" 54.1152
+cap "PG6/B" "gnd" 32.96
+cap "PG6/GN" "gnd" 32.96
+cap "gnd" "PG6/GN" 44.9592
+cap "PG6/GND" "gnd" 375.146
+subcap "m1_2814_553#" -5.775
+subcap "g6" -4724.51
+cap "PG7/A_BAR" "gnd" 47.2482
+cap "PG7/B" "PG6/GND" 15.246
+cap "PG6/GND" "PG7/A" 3.234
+cap "PG6/G" "PG6/GND" 65.874
+cap "PG6/GND" "gnd" 182.061
+cap "PG7/B" "PG7/A" -14.732
+cap "PG7/A_BAR" "PG7/B" 38.88
+cap "PG7/A" "gnd" 32.96
+cap "PG6/G" "gnd" -34.971
+cap "PG7/B" "rb7" 146.264
+cap "rb7" "PG7/GND" 32.571
+cap "rb7" "PG7/B_BAR" 38.88
+cap "PG7/GND" "PG7/B" 65.92
+cap "PG7/GND" "PG7/GND" 161.774
+cap "rb7" "PG7/A" 0.928
+cap "PG7/GND" "PG7/B_BAR" 47.2482
+cap "PG7/GND" "PG7/A" 32.96
+cap "rb7" "PG7/A_BAR" 19.904
+cap "PG7/a_133_12#" "PG7/GND" 6.867
+cap "PG7/P" "rb7" 38.88
+cap "PG7/GND" "PG7/A_BAR" 32.96
+cap "PG7/GND" "PG7/a_93_12#" 41.202
+cap "PG7/GND" "PG7/P" 44.186
+cap "PG7/B" "rb7" 36.9036
+cap "PG7/a_221_12#" "gnd" 34.335
+cap "gnd" "PG7/B_BAR" 32.96
+cap "PG7/A" "gnd" 32.96
+cap "PG7/GND" "rb7" 84.1638
+cap "gnd" "PG7/a_133_12#" 15.705
+cap "gnd" "PG7/GN" 44.9592
+cap "PG7/GND" "gnd" 345.821
+cap "PG7/B_BAR" "rb7" 38.88
+subcap "g7" -6078.04
+cap "PG7/G" "PG7/GN" 13.684
+cap "gnd" "PG7/a_221_12#" -11.763
+cap "gnd" "PG7/B" 32.96
+cap "gnd" "PG7/GND" 268.911
+cap "gnd" "PG7/GN" 32.96
+cap "gnd" "PG7/G" 56.4042
+cap "PG7/GND" "PG7/G" 92.068
+cap "PG0/A" "PG0/A_BAR" 38.88
+cap "PG0/GND" "PG0/A" 11.781
+cap "vdd" "PG0/VDD" 69.9
+cap "ra0" "PG0/B_BAR" 19.44
+cap "PG0/VDD" "PG0/VDD" -18.036
+cap "PG0/A" "ra0" 26.848
+cap "PG0/GND" "ra0" 38.577
+cap "ra0" "PG0/P" 12.96
+cap "PG0/B" "ra0" 1.856
+cap "vdd" "PG0/VDD" 214.37
+subcap "p0" -4266.99
+cap "ra0" "PG0/A_BAR" 0.928
+cap "PG0/GND" "ra0" 16.69
+cap "PG0/B" "PG0/P" 5.68434e-14
+cap "PG0/P" "PG0/VDD" 127.869
+cap "PG0/VDD" "vdd" 277.696
+cap "ra0" "PG0/B_BAR" 38.88
+cap "PG0/P" "ra0" -38.88
+cap "ra0" "PG0/A" -16.7292
+cap "PG0/B" "ra0" 13.894
+cap "PG0/VDD" "g0" -8.88178e-16
+cap "PG0/VDD" "vdd" 158.45
+cap "PG1/VDD" "vdd" 172.42
+cap "PG1/GND" "PG1/A" 3.234
+subcap "p1" -5196.22
+cap "PG1/B" "cin" 8.3583
+cap "PG1/VDD" "cin" 4.564
+cap "PG1/VDD" "vdd" 207.38
+cap "cin" "PG1/VDD" 28.3566
+cap "PG1/P" "cin" 6.9162
+cap "cin" "PG1/A" 16.8804
+cap "PG1/GND" "cin" 3.61
+subcap "p1" -5151.03
+cap "PG1/GND" "cin" 3.61
+cap "cin" "PG1/VDD" 8.2136
+cap "PG1/B" "cin" -2.8497
+cap "vdd" "PG1/VDD" 193.4
+cap "PG1/P" "PG1/VDD" 123.429
+cap "PG1/A" "cin" -12.2796
+cap "PG1/P" "cin" -5.6632
+cap "vdd" "PG1/VDD" 97.87
+cap "PG2/A" "PG2/GND" 3.234
+cap "PG2/VDD" "vdd" 214.37
+subcap "p2" -4752.39
+cap "PG2/B" "PG2/P" 5.68434e-14
+cap "PG2/VDD" "PG2/P" 123.429
+cap "vdd" "PG2/VDD" 200.39
+cap "vdd" "PG2/VDD" 186.41
+cap "PG3/GND" "PG3/A" 3.234
+cap "PG3/VDD" "vdd" 144.46
+cap "PG3/VDD" "PG3/VDD" 154.794
+cap "PG3/P" "simd_mode" 13.8324
+cap "PG3/VDD" "simd_mode" 23.23
+cap "PG3/B_BAR" "simd_mode" 81.8424
+cap "PG3/a_133_80#" "simd_mode" 17.584
+cap "PG3/GND" "simd_mode" 7.07
+cap "PG3/A" "simd_mode" 53.2008
+cap "PG3/VDD" "simd_mode" 16.5752
+subcap "p3" -7052.84
+cap "PG3/P" "PG3/B" 4.564
+cap "vdd" "PG3/VDD" 214.37
+cap "PG3/P" "PG3/GN" 76.8924
+cap "PG3/B" "PG3/P" 2.84217e-14
+cap "PG3/P" "PG3/VDD" 122.202
+cap "PG3/P" "PG3/A" 4.564
+cap "PG3/G" "p3" 76.8924
+cap "p3" "PG3/GN" 4.564
+cap "p3" "PG3/VDD" 20.622
+cap "PG3/VDD" "vdd" 83.89
+cap "PG4/VDD" "vdd" 23.3
+cap "PG4/A" "PG4/GND" 3.234
+cap "vdd" "PG4/VDD" 214.37
+cap "PG4/GND" "PG4/A" 46.98
+subcap "p4" -4309.28
+cap "PG4/P" "PG4/B" 5.68434e-14
+cap "vdd" "PG4/VDD" 420.904
+cap "PG4/P" "PG4/VDD" 123.429
+cap "PG4/VDD" "vdd" 205.05
+cap "vdd" "PG4/VDD" 125.82
+cap "PG5/A" "PG5/GND" 3.234
+cap "PG5/VDD" "vdd" 214.37
+subcap "p5" -5169.18
+cap "PG5/P" "PG5/B" 5.68434e-14
+cap "PG5/VDD" "PG5/P" 123.429
+cap "PG5/VDD" "vdd" 200.39
+cap "vdd" "PG5/VDD" 102.53
+cap "PG6/GND" "PG6/A" 3.234
+cap "vdd" "PG6/VDD" 228.34
+subcap "p6" -4779.56
+cap "PG6/P" "PG6/VDD" 123.429
+cap "PG6/P" "PG6/B" 5.68434e-14
+cap "vdd" "PG6/VDD" 200.39
+cap "vdd" "PG6/VDD" 214.37
+cap "PG6/VDD" "vdd" 97.87
+cap "PG7/GND" "PG7/A" 3.234
+cap "PG7/VDD" "PG7/VDD" 168.774
+subcap "p7" -6397.82
+cap "vdd" "PG7/VDD" 200.39
+cap "PG7/P" "PG7/B" 5.68434e-14
+cap "PG7/P" "PG7/VDD" 154.791
+cap "g7" "PG7/VDD" 47.6532
+cap "vdd" "PG7/VDD" 116.51
+cap "g7" "PG7/G" 12.56
+cap "g7" "PG7/GND" 10.68
+cap "g7" "PG7/GN" 45.771
+cap "CARRY_LOW/P1" "CARRY_LOW/P0" -5.22
+cap "CARRY_LOW/G0" "CARRY_LOW/P3" -10.44
+cap "CARRY_LOW/G2" "CARRY_LOW/G1" -10.44
+cap "CARRY_LOW/CIN" "CARRY_LOW/G3" 29.3148
+cap "CARRY_LOW/GND" "CARRY_LOW/G3" 39.5046
+cap "CARRY_LOW/P1" "CARRY_LOW/P0" -5.22
+cap "CARRY_LOW/P2" "CARRY_LOW/P3" -10.44
+cap "CARRY_LOW/P2" "CARRY_LOW/P1" -10.44
+cap "CARRY_LOW/G2" "CARRY_LOW/G3" -10.44
+cap "CARRY_LOW/G0" "CARRY_LOW/G1" -10.44
+cap "g3" "CARRY_LOW/GND" 393.57
+cap "CARRY_LOW/GND" "g3" 375.75
+cap "CARRY_LOW/GND" "g3" 215.622
+cap "CARRY_HIGH/G3" "CARRY_HIGH/G2" -10.44
+cap "CARRY_HIGH/P0" "CARRY_HIGH/P1" -10.44
+cap "CARRY_HIGH/G3" "CARRY_HIGH/GND" -1.7814
+cap "CARRY_HIGH/P3" "CARRY_HIGH/G0" -10.44
+cap "CARRY_HIGH/P2" "CARRY_HIGH/P3" -10.44
+cap "CARRY_HIGH/P1" "CARRY_HIGH/P2" -10.44
+cap "CARRY_HIGH/G1" "CARRY_HIGH/G2" -10.44
+cap "CARRY_HIGH/G1" "CARRY_HIGH/G0" -10.44
+cap "CARRY_HIGH/GND" "CARRY_HIGH/G3" 347.532
+cap "CARRY_HIGH/G3" "CARRY_HIGH/CIN" 29.3148
+cap "g7" "CARRY_HIGH/GND" 375.75
+cap "g7" "CARRY_HIGH/GND" 301.626
+cap "CARRY_LOW/P0" "gnd" 93.312
+cap "CARRY_LOW/GND" "gnd" 93.312
+cap "CARRY_LOW/P0" "gnd" 93.312
+cap "gnd" "CARRY_LOW/GND" 93.312
+cap "gnd" "CARRY_LOW/G1" 93.312
+cap "gnd" "CARRY_LOW/G0" 93.312
+cap "gnd" "CARRY_LOW/P3" 93.312
+cap "gnd" "CARRY_LOW/P2" 93.312
+cap "gnd" "CARRY_LOW/G2" 93.312
+cap "rcin" "CARRY_LOW/CIN" 218.846
+cap "gnd" "CARRY_LOW/P1" 93.312
+cap "gnd" "CARRY_LOW/CIN" 93.312
+cap "gnd" "CARRY_LOW/GND" 19.16
+cap "gnd" "CARRY_LOW/P0" -21.87
+cap "gnd" "CARRY_LOW/G1" 93.312
+cap "gnd" "CARRY_LOW/P2" 93.312
+cap "gnd" "CARRY_LOW/G3" 93.312
+cap "gnd" "CARRY_LOW/G2" 93.312
+cap "gnd" "CARRY_LOW/G0" 93.312
+cap "gnd" "CARRY_LOW/P3" 93.312
+cap "gnd" "CARRY_LOW/P1" 93.312
+cap "CARRY_LOW/GND" "rcin" 18.12
+cap "CARRY_LOW/GND" "gnd" 19.16
+cap "gnd" "CARRY_LOW/CIN" 93.312
+cap "gnd" "CARRY_LOW/P0" -21.87
+cap "gnd" "CARRY_LOW/G3" 93.312
+cap "CARRY_LOW/CIN" "rcin" 29.28
+cap "CARRY_LOW/P0" "gnd" 92.461
+cap "CARRY_LOW/T10" "rcin" 32.046
+cap "rcin" "CARRY_LOW/a_155_12#" 82.404
+cap "CARRY_LOW/a_140_12#" "rcin" 110.887
+cap "gnd" "CARRY_LOW/CIN" 82.134
+cap "CARRY_LOW/a_140_12#" "gnd" 329.026
+cap "gnd" "CARRY_LOW/CIN" 92.461
+cap "rcin" "CARRY_LOW/GND" 270.418
+cap "CARRY_LOW/P0" "rcin" 29.28
+cap "CARRY_LOW/a_140_12#" "gnd" 110.762
+cap "gnd" "CARRY_LOW/GND" 244.82
+cap "CARRY_LOW/P0" "gnd" 82.134
+cap "gnd" "CARRY_LOW/GND" 383.73
+cap "CARRY_LOW/GND" "rcin" 210.538
+cap "CARRY_LOW/GND" "gnd" 338.67
+cap "CARRY_LOW/a_283_12#" "rcin" 86.1852
+cap "CARRY_LOW/a_283_12#" "gnd" 66.762
+cap "CARRY_LOW/T10" "rcin" 29.28
+cap "gnd" "CARRY_LOW/G0" 68.3002
+cap "gnd" "CARRY_LOW/T10" 89.3394
+cap "CARRY_LOW/T10" "gnd" 44
+cap "CARRY_LOW/a_244_12#" "gnd" 385.648
+cap "CARRY_LOW/GND" "gnd" 219.965
+cap "CARRY_LOW/a_283_12#" "gnd" 50.922
+cap "rcin" "CARRY_LOW/T10" 35.1912
+cap "rcin" "CARRY_LOW/G0" 29.28
+cap "gnd" "CARRY_LOW/G0" 44
+cap "CARRY_LOW/C1" "rcin" 72.4512
+cap "CARRY_LOW/a_244_12#" "rcin" 81.6072
+cap "gnd" "CARRY_LOW/T10" 66.762
+cap "CARRY_LOW/T10" "gnd" 68.3002
+cap "CARRY_LOW/C1" "gnd" 54.882
+cap "gnd" "CARRY_LOW/a_244_12#" 66.762
+subcap "c1" -2810.18
+cap "CARRY_LOW/a_283_12#" "gnd" 44
+cap "CARRY_LOW/GND" "gnd" 212.905
+cap "CARRY_LOW/C1" "rcin" -32.682
+cap "gnd" "CARRY_LOW/a_244_12#" -18.424
+cap "CARRY_LOW/C1" "gnd" 57.9438
+cap "rcin" "CARRY_LOW/a_283_12#" 29.28
+cap "CARRY_LOW/a_283_12#" "gnd" 96.6812
+cap "rcin" "CARRY_LOW/a_319_12#" 91.56
+cap "rcin" "CARRY_LOW/GND" 155.698
+cap "CARRY_LOW/C1" "CARRY_LOW/VDD" 89.137
+cap "CARRY_LOW/GND" "gnd" 220.72
+cap "rcin" "CARRY_LOW/a_244_12#" 29.28
+cap "gnd" "CARRY_LOW/a_244_12#" 21.92
+cap "CARRY_LOW/C1" "gnd" 66.762
+cap "gnd" "LAUNCH_CIN/GND" 216.38
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/GND" 76.4736
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/CLK_BAR" 37.8306
+cap "gnd" "LAUNCH_CIN/CLK_BAR" 58.563
+cap "c1" "LAUNCH_CIN/CLK" 78.8412
+cap "LAUNCH_CIN/D" "gnd" 43.002
+cap "gnd" "LAUNCH_CIN/GND" 285.884
+cap "gnd" "LAUNCH_CIN/CLK_BAR" 46.4262
+cap "LAUNCH_CIN/D" "gnd" 42.6702
+cap "LAUNCH_CIN/CLK" "LAUNCH_CIN/GND" 9.649
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/CLK" 12.528
+cap "gnd" "LAUNCH_CIN/CLK" 436.71
+cap "c1" "LAUNCH_CIN/GND" 183.54
+cap "c1" "LAUNCH_CIN/CLK_BAR" 186.288
+cap "LAUNCH_CIN/D" "c1" 33.7212
+cap "gnd" "LAUNCH_CIN/CLK" 32.96
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/M_IN" -3.249
+cap "rcin" "LAUNCH_CIN/GND" 149.49
+cap "LAUNCH_CIN/M" "gnd" 52.056
+cap "LAUNCH_CIN/GND" "LAUNCH_CIN/M_IN" 42.6702
+cap "LAUNCH_CIN/GND" "LAUNCH_CIN/CLK_BAR" -55.8
+cap "LAUNCH_CIN/M" "c1" 40.3416
+cap "gnd" "LAUNCH_CIN/GND" 254.82
+cap "c1" "LAUNCH_CIN/GND" 149.02
+cap "LAUNCH_CIN/GND" "LAUNCH_CIN/GND" 27.624
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/GND" -8.5244
+cap "rcin" "LAUNCH_CIN/GND" 201.075
+cap "gnd" "LAUNCH_CIN/M_BAR" 78.1026
+cap "c1" "LAUNCH_CIN/M_BAR" 55.7212
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/M_IN" 5.39
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/CLK_BAR" 8.7966
+cap "LAUNCH_CIN/GND" "LAUNCH_CIN/M_BAR" 51.8642
+cap "c1" "LAUNCH_CIN/CLK_BAR" 453.77
+cap "gnd" "LAUNCH_CIN/CLK_BAR" -2.259
+cap "LAUNCH_CIN/D" "LAUNCH_CIN/GND" 9.056
+cap "gnd" "LAUNCH_CIN/M_IN" 107.924
+cap "c1" "LAUNCH_CIN/M_IN" 89.4424
+cap "LAUNCH_CIN/CLK" "gnd" 516.101
+cap "gnd" "LAUNCH_CIN/CLK_BAR" 66.762
+cap "LAUNCH_CIN/S_IN" "c1" 55.7212
+cap "c1" "LAUNCH_CIN/Q" 33.7212
+cap "rcin" "LAUNCH_CIN/CLK_BAR" 81.8424
+cap "gnd" "LAUNCH_CIN/CLK" 97.5798
+cap "gnd" "LAUNCH_CIN/GND" 185.247
+cap "LAUNCH_CIN/CLK_BAR" "c1" 416.851
+cap "gnd" "LAUNCH_CIN/Q_BAR" 209.071
+cap "rcin" "LAUNCH_CIN/GND" 280.168
+cap "LAUNCH_CIN/M" "gnd" -43.272
+cap "c1" "LAUNCH_CIN/GND" 152.77
+cap "rcin" "LAUNCH_CIN/CLK" 81.8424
+cap "rcin" "LAUNCH_CIN/Q_BAR" 81.8424
+cap "gnd" "LAUNCH_CIN/S_IN" 103.757
+cap "gnd" "LAUNCH_CIN/Q" 66.762
+cap "c1" "LAUNCH_CIN/Q_BAR" 55.7212
+cap "LAUNCH_CIN/M" "c1" -2.5992
+cap "SUM_LOW/GND" "c2" 188.536
+cap "SUM_LOW/P0" "c2" 177.686
+cap "SUM_LOW/a_11_12#" "SUM_LOW/P0" 3.61
+cap "p2" "SUM_LOW/GND" 39.2022
+cap "p2" "SUM_LOW/P0" 48.0816
+cap "SUM_LOW/a_11_12#" "SUM_LOW/C0" 38.88
+cap "p2" "SUM_LOW/C0" 38.88
+cap "LAUNCH_CIN/GND" "c1" 35.73
+cap "SUM_LOW/GND" "c1" 163.549
+cap "SUM_LOW/P0" "c1" 7.2
+cap "SUM_LOW/GND" "LAUNCH_CIN/GND" -3.816
+cap "LAUNCH_CIN/S_IN" "c1" 49.5612
+cap "SUM_LOW/P0" "SUM_LOW/GND" 69.9932
+cap "LAUNCH_CIN/S_IN" "LAUNCH_CIN/GND" 2.84217e-14
+cap "SUM_LOW/C0" "SUM_LOW/GND" 13.86
+cap "SUM_LOW/a_11_12#" "c2" 23.481
+cap "SUM_LOW/C0" "SUM_LOW/P0" 24.148
+cap "SUM_LOW/GND" "LAUNCH_CIN/S_IN" 121.036
+cap "SUM_LOW/a_11_12#" "p2" 120.179
+cap "SUM_LOW/a_11_12#" "c1" 50.4648
+cap "rcin" "LAUNCH_CIN/GND" 22.14
+cap "c2" "LAUNCH_CIN/GND" 46.871
+cap "SUM_LOW/GND" "p3" 16.5752
+cap "c1" "SUM_LOW/a_11_12#" -1.188
+cap "c1" "SUM_LOW/GND" 275.31
+cap "rcin" "SUM_LOW/a_11_12#" 81.8424
+cap "SUM_LOW/S0" "p3" 32.8354
+cap "rcin" "SUM_LOW/GND" 24.525
+cap "c1" "SUM_LOW/a_53_12#" 25.8012
+cap "SUM_LOW/a_11_12#" "p3" 81.8424
+cap "c2" "SUM_LOW/P0" 21.9672
+cap "p3" "SUM_LOW/GND" 21.506
+cap "rcin" "SUM_LOW/a_53_12#" 27.544
+cap "c1" "SUM_LOW/P0" 7.2
+cap "c1" "SUM_LOW/C0" 24.0408
+cap "rcin" "SUM_LOW/C0" 74.2288
+cap "rcin" "SUM_LOW/GND" 16.5752
+cap "SUM_LOW/GND" "c2" 10.085
+cap "p3" "SUM_LOW/C0" 81.8424
+cap "c1" "SUM_LOW/S0" 2.0412
+cap "SUM_LOW/GND" "SUM_LOW/P1" 69.9932
+cap "SUM_LOW/C1" "SUM_LOW/P1" 66.1824
+cap "SUM_LOW/a_223_12#" "SUM_LOW/P1" 3.61
+cap "SUM_LOW/GND" "SUM_LOW/C1" 302.04
+cap "SUM_LOW/C1" "SUM_LOW/a_11_12#" -31.8348
+cap "SUM_LOW/C1" "SUM_LOW/a_53_12#" 73.5208
+cap "CARRY_HIGH/GND" "gnd" 93.312
+cap "gnd" "CARRY_HIGH/P0" 93.312
+cap "CARRY_HIGH/G3" "gnd" 36.936
+cap "CARRY_HIGH/P1" "gnd" 93.312
+cap "CARRY_HIGH/G2" "gnd" 93.312
+cap "CARRY_HIGH/G1" "gnd" 93.312
+cap "CARRY_HIGH/G0" "gnd" 93.312
+cap "CARRY_HIGH/P3" "gnd" 93.312
+cap "CARRY_HIGH/P2" "gnd" 93.312
+cap "cin_high" "CARRY_HIGH/CIN" 716.04
+cap "gnd" "CARRY_HIGH/G3" 15.066
+cap "gnd" "CARRY_HIGH/CIN" 59.778
+cap "gnd" "CARRY_HIGH/P0" 82.134
+cap "gnd" "CARRY_HIGH/GND" 227.525
+cap "gnd" "CARRY_HIGH/CIN" 82.134
+cap "gnd" "CARRY_HIGH/a_140_12#" 217.274
+cap "CARRY_HIGH/GND" "gnd" 222.47
+cap "CARRY_HIGH/G0" "gnd" 68.3002
+cap "CARRY_HIGH/a_140_12#" "gnd" 76.1125
+cap "CARRY_HIGH/T10" "gnd" 89.3394
+cap "CARRY_HIGH/T10" "gnd" 68.3002
+cap "CARRY_HIGH/a_283_12#" "gnd" 50.922
+cap "CARRY_HIGH/a_244_12#" "gnd" 306.91
+subcap "c5" -2943.27
+cap "CARRY_HIGH/a_283_12#" "gnd" 44
+cap "CARRY_HIGH/VDD" "CARRY_HIGH/C1" 89.137
+cap "CARRY_HIGH/GND" "gnd" 265.485
+cap "CARRY_HIGH/a_244_12#" "gnd" 166.694
+cap "gnd" "CARRY_HIGH/C1" 66.762
+cap "c6" "SUM_HIGH/GND" 133.181
+cap "SUM_HIGH/C0" "SUM_HIGH/GND" 8.316
+cap "SUM_HIGH/P0" "SUM_HIGH/GND" 69.9932
+cap "SUM_HIGH/P0" "c6" 49.4748
+cap "SUM_HIGH/P0" "SUM_HIGH/C0" 23.22
+cap "SUM_HIGH/P0" "SUM_HIGH/a_11_12#" 3.61
+cap "c5" "SUM_HIGH/GND" 130.429
+cap "c5" "SUM_HIGH/C0" 24.0408
+cap "cin_high" "SUM_HIGH/a_11_12#" 38.88
+cap "cin_high" "SUM_HIGH/P0" 49.0096
+cap "c5" "SUM_HIGH/a_53_12#" 25.8012
+cap "SUM_HIGH/GND" "p6" 39.2022
+cap "p6" "SUM_HIGH/P0" 48.0816
+cap "p6" "SUM_HIGH/a_11_12#" 120.179
+cap "cin_high" "SUM_HIGH/C0" 96.816
+cap "SUM_HIGH/GND" "c5" 287.73
+cap "cin_high" "SUM_HIGH/a_53_12#" 3.736
+cap "c5" "SUM_HIGH/a_11_12#" 85.4568
+cap "c5" "SUM_HIGH/P0" 14.4
+cap "SUM_HIGH/GND" "c6" 53.116
+cap "SUM_HIGH/C0" "p6" 38.88
+cap "SUM_HIGH/a_11_12#" "c6" 23.481
+cap "c6" "SUM_HIGH/P0" 130.738
+cap "SUM_HIGH/GND" "cin_high" 16.563
+cap "SUM_HIGH/a_53_12#" "SUM_HIGH/C1" 73.5208
+cap "SUM_HIGH/C1" "SUM_HIGH/P1" -15.66
+cap "SUM_HIGH/P0" "SUM_HIGH/C1" -16.2
+cap "SUM_HIGH/C1" "SUM_HIGH/S0" 2.0412
+cap "SUM_HIGH/P1" "SUM_HIGH/GND" 2.772
+cap "p7" "SUM_HIGH/S0" 32.8354
+cap "SUM_HIGH/a_11_12#" "SUM_HIGH/C1" 7.2396
+cap "SUM_HIGH/a_11_12#" "p7" 81.8424
+cap "SUM_HIGH/C1" "SUM_HIGH/GND" 347.58
+cap "p7" "SUM_HIGH/GND" 38.0812
+cap "SUM_HIGH/C0" "p7" 81.8424
+cap "SUM_HIGH/GND" "SUM_HIGH/P1" 103.761
+cap "SUM_HIGH/C1" "SUM_HIGH/GND" 36.54
+cap "SUM_HIGH/a_223_12#" "SUM_HIGH/P1" 3.61
+cap "SUM_HIGH/C1" "SUM_HIGH/P1" 81.8424
+cap "CARRY_LOW/P0" "clk" 82.4256
+cap "vdd" "CARRY_LOW/VDD" 93.312
+cap "vdd" "CARRY_LOW/P0" 93.312
+cap "CARRY_LOW/GND" "clk" 82.4256
+cap "vdd" "CARRY_LOW/GND" 93.312
+cap "CARRY_LOW/G2" "vdd" 93.312
+cap "CARRY_LOW/P3" "vdd" 93.312
+cap "CARRY_LOW/G3" "clk" 82.4256
+cap "CARRY_LOW/P2" "vdd" 93.312
+cap "clk" "CARRY_LOW/G1" 82.4256
+cap "clk" "CARRY_LOW/G0" 82.4256
+cap "CARRY_LOW/CIN" "clk" 82.4256
+cap "clk" "CARRY_LOW/P0" -21.87
+cap "clk" "CARRY_LOW/VDD" 18.64
+cap "vdd" "CARRY_LOW/P1" 93.312
+cap "CARRY_LOW/G2" "clk" 82.4256
+cap "CARRY_LOW/P3" "clk" 82.4256
+cap "clk" "CARRY_LOW/P2" 82.4256
+cap "CARRY_LOW/G3" "vdd" 93.312
+cap "vdd" "CARRY_LOW/G1" 93.312
+cap "vdd" "CARRY_LOW/G0" 93.312
+cap "CARRY_LOW/CIN" "vdd" 181.67
+cap "clk" "CARRY_LOW/P1" 82.4256
+cap "CARRY_LOW/P0" "vdd" -21.87
+cap "clk" "CARRY_LOW/VDD" 286.894
+cap "clk" "CARRY_LOW/a_140_12#" 66.136
+cap "clk" "CARRY_LOW/P0" 71.5392
+cap "clk" "CARRY_LOW/a_140_12#" 36.64
+cap "clk" "CARRY_LOW/CIN" 71.5392
+cap "clk" "CARRY_LOW/T10" 33.068
+cap "CARRY_LOW/CIN" "vdd" 354.191
+cap "clk" "CARRY_LOW/T10" 4.99
+cap "CARRY_LOW/G0" "clk" 71.5392
+cap "clk" "CARRY_LOW/T10" 143.078
+cap "CARRY_LOW/VDD" "clk" 234.866
+cap "CARRY_LOW/a_283_12#" "clk" 56.688
+cap "clk" "CARRY_LOW/a_244_12#" 51.964
+cap "clk" "CARRY_LOW/VDD" 131.332
+cap "clk" "CARRY_LOW/C1" 94.48
+cap "clk" "CARRY_LOW/a_283_12#" 36.64
+cap "clk" "CARRY_LOW/a_244_12#" 36.64
+cap "vdd" "LAUNCH_CIN/VDD" 160.77
+cap "LAUNCH_CIN/CLK" "LAUNCH_CIN/GND" 56.908
+cap "LAUNCH_CIN/CLK" "LAUNCH_CIN/VDD" 70.417
+cap "LAUNCH_CIN/VDD" "LAUNCH_CIN/VDD" 69.874
+cap "rcin" "LAUNCH_CIN/Q_BAR" 4.564
+cap "LAUNCH_CIN/GND" "rcin" 5.05
+cap "LAUNCH_CIN/CLK" "rcin" 0.928
+cap "rcin" "LAUNCH_CIN/S_IN" 84.6144
+cap "LAUNCH_CIN/VDD" "rcin" 43.476
+cap "rcin" "LAUNCH_CIN/Q" 68.8092
+subcap "rcin" -4036.1
+cap "SUM_LOW/GND" "SUM_LOW/P0" 9.558
+cap "SUM_LOW/GND" "c2" 36.141
+cap "LAUNCH_CIN/Q" "LAUNCH_CIN/S_IN" 2.079
+cap "LAUNCH_CIN/Q" "LAUNCH_CIN/VDD" 64.257
+cap "SUM_LOW/GND" "p2" 25.6652
+cap "SUM_LOW/VDD" "c2" 31.1738
+cap "SUM_LOW/a_11_12#" "c2" 12.2202
+cap "SUM_LOW/VDD" "p2" 36.1492
+cap "LAUNCH_CIN/GND" "c2" 26.921
+cap "SUM_LOW/a_11_12#" "p2" 53.0562
+cap "SUM_LOW/P0" "c2" 153.307
+cap "LAUNCH_CIN/VDD" "c2" 70.1052
+cap "SUM_LOW/P0" "p2" 62.4728
+cap "SUM_LOW/GND" "c2" 80.891
+cap "LAUNCH_CIN/Q" "c2" 2.802
+cap "SUM_LOW/GND" "p2" 4.301
+cap "CARRY_LOW/GND" "c2" 8.1444
+cap "SUM_LOW/VDD" "p3" 20.926
+cap "SUM_LOW/VDD" "p3" 16.5752
+cap "SUM_LOW/GND" "p3" 6.498
+cap "c2" "SUM_LOW/GND" 0.6994
+cap "c2" "SUM_LOW/GND" 2.669
+cap "SUM_LOW/GND" "p3" 16.5752
+cap "SUM_LOW/S0" "p3" 35.221
+cap "SUM_LOW/GND" "p3" 9.09
+cap "c2" "SUM_LOW/VDD" 9.067
+cap "c2" "SUM_LOW/VDD" 7.1474
+cap "SUM_LOW/a_53_12#" "p3" 81.8424
+cap "c2" "SUM_LOW/GND" 7.915
+cap "c2" "SUM_LOW/P0" 1.2636
+cap "SUM_LOW/S0" "SUM_LOW/GND" 25.6652
+cap "SUM_LOW/C0" "SUM_LOW/S0" 5.68434e-14
+cap "SUM_LOW/VDD" "SUM_LOW/S0" 123.429
+cap "SUM_LOW/GND" "SUM_LOW/P1" 9.558
+cap "SUM_LOW/VDD" "c3" 17.095
+cap "c3" "SUM_LOW/GND" 7.045
+cap "c3" "SUM_LOW/a_265_12#" 126.504
+cap "c3" "SUM_LOW/GND" 3.873
+cap "c3" "SUM_LOW/GND" 21.1427
+cap "SUM_LOW/VDD" "c3" 56.2194
+cap "SUM_LOW/C1" "SUM_LOW/S1" 5.68434e-14
+cap "SUM_LOW/VDD" "SUM_LOW/S1" 65.874
+cap "CARRY_HIGH/P0" "cin_high" 151.243
+cap "CARRY_HIGH/G0" "cin_high" 151.243
+cap "CARRY_HIGH/CIN" "cin_high" 695.434
+cap "SUM_HIGH/GND" "SUM_HIGH/P0" 9.558
+cap "SUM_HIGH/GND" "c6" 39.33
+cap "SUM_HIGH/GND" "c6" 44.3232
+cap "c6" "CARRY_HIGH/GND" 8.1444
+cap "c6" "SUM_HIGH/P0" 39.0987
+cap "SUM_HIGH/P0" "cin_high" 53.2008
+cap "c6" "SUM_HIGH/a_11_12#" 12.2202
+cap "SUM_HIGH/P0" "p6" 62.4728
+cap "SUM_HIGH/GND" "cin_high" 25.3042
+cap "SUM_HIGH/GND" "p6" 25.6652
+cap "SUM_HIGH/VDD" "c6" 64.9252
+cap "c6" "SUM_HIGH/GND" 39.318
+cap "p6" "SUM_HIGH/a_11_12#" 53.0562
+cap "cin_high" "SUM_HIGH/a_53_12#" 78.176
+cap "SUM_HIGH/C2" "cin_high" 0.6
+cap "SUM_HIGH/VDD" "cin_high" 32.5852
+cap "cin_high" "SUM_HIGH/GND" 3.744
+cap "SUM_HIGH/VDD" "p6" 36.1492
+cap "p6" "SUM_HIGH/GND" 4.301
+cap "SUM_HIGH/P0" "c6" 115.472
+cap "SUM_HIGH/GND" "c6" 25.6652
+cap "cin_high" "SUM_HIGH/C0" 27
+cap "p7" "SUM_HIGH/GND" 6.498
+cap "SUM_HIGH/P1" "SUM_HIGH/GND" 2.772
+cap "p7" "SUM_HIGH/a_53_12#" 81.8424
+cap "SUM_HIGH/C0" "SUM_HIGH/S0" 5.68434e-14
+cap "p7" "SUM_HIGH/S0" 35.221
+cap "SUM_HIGH/GND" "SUM_HIGH/S0" 25.6652
+cap "SUM_HIGH/GND" "p7" 25.6652
+cap "p7" "SUM_HIGH/VDD" 37.5012
+cap "SUM_HIGH/S0" "SUM_HIGH/VDD" 123.429
+cap "c7" "SUM_HIGH/GND" 28.1877
+cap "c7" "SUM_HIGH/a_265_12#" 126.504
+cap "c7" "SUM_HIGH/GND" 3.873
+cap "SUM_HIGH/GND" "SUM_HIGH/P1" 43.326
+cap "c7" "SUM_HIGH/VDD" 73.3144
+cap "SUM_HIGH/S1" "SUM_HIGH/VDD" 65.874
+cap "SUM_HIGH/S1" "SUM_HIGH/C1" 5.68434e-14
+cap "vdd" "CARRY_LOW/GND" 49.7664
+cap "vdd" "CARRY_LOW/P0" 49.7664
+cap "vdd" "CARRY_LOW/VDD" 49.7664
+cap "CARRY_LOW/G3" "vdd" 49.7664
+cap "CARRY_LOW/P1" "vdd" 49.7664
+cap "CARRY_LOW/VDD" "vdd" 17.08
+cap "CARRY_LOW/G2" "vdd" 49.7664
+cap "CARRY_LOW/CIN" "vdd" 49.7664
+cap "CARRY_LOW/P0" "vdd" -21.87
+cap "CARRY_LOW/G1" "vdd" 49.7664
+cap "CARRY_LOW/P2" "vdd" 49.7664
+cap "CARRY_LOW/G0" "vdd" 49.7664
+cap "CARRY_LOW/P3" "vdd" 49.7664
+cap "vdd" "CARRY_LOW/VDD" 132.72
+cap "CARRY_LOW/P1" "vdd" 39.7548
+cap "vdd" "CARRY_LOW/VDD" 51.286
+cap "vdd" "CARRY_LOW/G0" 3.6
+cap "vdd" "CARRY_LOW/T20" 30.002
+cap "CARRY_LOW/a_140_214#" "vdd" 14.56
+cap "vdd" "CARRY_LOW/G0" 39.7548
+cap "vdd" "CARRY_LOW/VDD" 241.17
+cap "CARRY_LOW/a_140_214#" "vdd" 68.284
+cap "vdd" "CARRY_LOW/P1" 3.6
+cap "CARRY_LOW/P1" "vdd" 39.7548
+cap "CARRY_LOW/VDD" "vdd" 51.286
+cap "CARRY_LOW/P0" "vdd" 3.6
+cap "CARRY_LOW/P1" "vdd" 3.6
+cap "CARRY_LOW/T20" "vdd" 39.7548
+cap "CARRY_LOW/a_250_214#" "vdd" 68.284
+cap "CARRY_LOW/VDD" "vdd" 238.97
+cap "CARRY_LOW/VDD" "vdd" 128.434
+cap "CARRY_LOW/P0" "vdd" 39.7548
+cap "vdd" "CARRY_LOW/T20" 15.22
+cap "vdd" "CARRY_LOW/VDD" 51.286
+cap "CARRY_LOW/T21" "vdd" 39.7548
+cap "vdd" "CARRY_LOW/CIN" 39.7548
+cap "CARRY_LOW/CIN" "vdd" 3.6
+cap "CARRY_LOW/T21" "vdd" 63.852
+cap "vdd" "CARRY_LOW/a_360_214#" 68.284
+cap "CARRY_LOW/VDD" "vdd" 85.574
+cap "CARRY_LOW/VDD" "vdd" -14.344
+cap "CARRY_LOW/T21" "vdd" 39.7548
+cap "CARRY_LOW/VDD" "vdd" 238.97
+cap "CARRY_LOW/a_250_214#" "vdd" 14.56
+cap "CARRY_LOW/T21" "vdd" 3.6
+cap "vdd" "CARRY_LOW/T20" 39.7548
+cap "CARRY_LOW/VDD" "vdd" 225.77
+cap "CARRY_LOW/G1" "vdd" 39.7548
+cap "CARRY_LOW/T22" "vdd" 63.852
+cap "CARRY_LOW/a_360_214#" "vdd" 14.56
+cap "CARRY_LOW/a_503_214#" "vdd" 51.286
+cap "CARRY_LOW/VDD" "vdd" 85.428
+cap "vdd" "CARRY_LOW/a_464_214#" 51.286
+cap "CARRY_LOW/G1" "vdd" 3.6
+cap "CARRY_LOW/T20" "vdd" 3.6
+cap "vdd" "CARRY_LOW/VDD" 28.516
+cap "CARRY_LOW/T22" "vdd" 39.7548
+cap "vdd" "CARRY_LOW/T23" 3.6
+cap "vdd" "CARRY_LOW/a_503_214#" -14.344
+cap "vdd" "CARRY_LOW/VDD" 51.432
+cap "vdd" "CARRY_LOW/a_503_214#" 14.56
+cap "CARRY_LOW/a_596_214#" "vdd" 51.286
+cap "CARRY_LOW/VDD" "vdd" 51.432
+cap "CARRY_LOW/T23" "vdd" 39.7548
+cap "vdd" "CARRY_LOW/a_464_214#" 14.56
+cap "vdd" "CARRY_LOW/T23" 125.475
+cap "vdd" "CARRY_LOW/VDD" 16.998
+cap "CARRY_LOW/VDD" "vdd" 243.37
+subcap "c2" -1079.44
+cap "vdd" "CARRY_LOW/a_635_214#" 70.132
+cap "CARRY_LOW/VDD" "vdd" 49.8
+cap "vdd" "CARRY_LOW/C2" 85.72
+cap "vdd" "CARRY_LOW/VDD" 230.17
+cap "CARRY_LOW/a_596_214#" "vdd" 14.56
+cap "vdd" "CARRY_LOW/VDD" 51.432
+cap "CARRY_LOW/C2" "CARRY_LOW/VDD" 8.016
+cap "CARRY_LOW/T22" "vdd" 43.3548
+cap "CARRY_LOW/VDD" "vdd" 51.432
+subcap "c2" -977.49
+cap "SUM_LOW/GND" "SUM_LOW/C2" 28.356
+cap "SUM_LOW/C2" "SUM_LOW/P2" 24.148
+cap "SUM_LOW/a_11_160#" "SUM_LOW/P2" 159.993
+cap "CARRY_LOW/C2" "CARRY_LOW/GND" 31.9288
+cap "SUM_LOW/VDD" "CARRY_LOW/VDD" 7.77
+cap "SUM_LOW/GND" "SUM_LOW/P2" 25.145
+cap "CARRY_LOW/C2" "CARRY_LOW/VDD" 75.922
+cap "SUM_LOW/a_11_160#" "SUM_LOW/C2" 80.4816
+cap "p3" "SUM_LOW/C2" 81.8424
+cap "c2" "SUM_LOW/GND" 1.058
+cap "c2" "SUM_LOW/C2" -25.4664
+cap "SUM_LOW/GND" "p3" 18.408
+cap "c2" "SUM_LOW/GND" 6.984
+cap "SUM_LOW/a_11_160#" "c2" -8.3592
+cap "SUM_LOW/a_11_160#" "p3" 86.4064
+cap "p3" "SUM_LOW/S2" 96.2902
+cap "SUM_LOW/C2" "SUM_LOW/S2" 5.68434e-14
+cap "SUM_LOW/GND" "sum0" 57.57
+cap "SUM_LOW/GND" "SUM_LOW/P3" 57.402
+cap "SUM_LOW/VDD" "SUM_LOW/S2" 109.636
+cap "SUM_LOW/C2" "SUM_LOW/P3" 81.8424
+cap "SUM_LOW/C3" "SUM_LOW/GND" 9.24
+cap "SUM_LOW/C3" "SUM_LOW/a_223_160#" 38.88
+cap "SUM_LOW/VDD" "sum0" 37.37
+cap "SUM_LOW/C3" "SUM_LOW/P3" -15.66
+cap "SUM_LOW/a_53_160#" "SUM_LOW/P3" 81.8424
+cap "c3" "SUM_LOW/P3" 82.7704
+cap "c3" "SUM_LOW/a_265_160#" 131.812
+cap "c3" "SUM_LOW/VDD" 39.1043
+cap "c3" "SUM_LOW/GND" 39.124
+cap "c3" "SUM_LOW/a_223_160#" 81.8424
+cap "c3" "SUM_LOW/VDD" 11.444
+cap "c3" "SUM_LOW/C3" 162.148
+cap "SUM_LOW/GND" "c3" 33.0629
+cap "SUM_LOW/VDD" "SUM_LOW/S3" 65.874
+cap "vdd" "CARRY_HIGH/VDD" 49.7664
+cap "vdd" "CARRY_HIGH/GND" 49.7664
+cap "vdd" "CARRY_HIGH/G3" 15.1632
+cap "vdd" "CARRY_HIGH/G1" 49.7664
+cap "vdd" "CARRY_HIGH/P0" 49.7664
+cap "vdd" "CARRY_HIGH/P3" 49.7664
+cap "vdd" "CARRY_HIGH/P2" 49.7664
+cap "vdd" "CARRY_HIGH/P1" 49.7664
+cap "vdd" "CARRY_HIGH/G2" 49.7664
+cap "CARRY_HIGH/G0" "vdd" 49.7664
+cap "vdd" "CARRY_HIGH/CIN" 34.3116
+cap "CARRY_HIGH/VDD" "vdd" 235.48
+cap "vdd" "CARRY_HIGH/G0" 43.3548
+cap "cin_high" "CARRY_HIGH/CIN" 716.04
+cap "vdd" "CARRY_HIGH/VDD" 85.574
+cap "CARRY_HIGH/G3" "vdd" -6.7068
+cap "CARRY_HIGH/VDD" "vdd" 51.286
+cap "CARRY_HIGH/P1" "vdd" 43.3548
+cap "CARRY_HIGH/a_140_214#" "vdd" 68.284
+cap "vdd" "CARRY_HIGH/a_250_214#" 68.284
+cap "vdd" "CARRY_HIGH/VDD" 238.97
+cap "CARRY_HIGH/T20" "vdd" 63.852
+cap "vdd" "CARRY_HIGH/P1" 39.7548
+cap "vdd" "CARRY_HIGH/VDD" 51.286
+cap "vdd" "CARRY_HIGH/P0" 3.6
+cap "vdd" "CARRY_HIGH/VDD" 42.714
+cap "vdd" "CARRY_HIGH/a_140_214#" 14.56
+cap "vdd" "CARRY_HIGH/T20" 39.7548
+cap "vdd" "CARRY_HIGH/VDD" 28.516
+cap "vdd" "CARRY_HIGH/P0" 39.7548
+cap "vdd" "CARRY_HIGH/P1" 3.6
+cap "CARRY_HIGH/T21" "vdd" 63.852
+cap "CARRY_HIGH/T21" "vdd" 3.6
+cap "CARRY_HIGH/VDD" "vdd" 71.376
+cap "CARRY_HIGH/T21" "vdd" 39.7548
+cap "CARRY_HIGH/CIN" "vdd" 27.459
+cap "CARRY_HIGH/a_250_214#" "vdd" 14.56
+cap "CARRY_HIGH/VDD" "vdd" 238.97
+cap "CARRY_HIGH/T21" "vdd" 39.7548
+cap "CARRY_HIGH/VDD" "vdd" 2.07
+cap "CARRY_HIGH/VDD" "vdd" 51.286
+cap "vdd" "CARRY_HIGH/a_360_214#" 68.284
+cap "CARRY_HIGH/CIN" "vdd" 3.6
+cap "vdd" "CARRY_HIGH/G1" 39.7548
+cap "CARRY_HIGH/a_360_214#" "vdd" 14.56
+cap "vdd" "CARRY_HIGH/CIN" -24.1542
+cap "vdd" "CARRY_HIGH/VDD" 112.02
+cap "vdd" "CARRY_HIGH/T22" 39.7548
+cap "CARRY_HIGH/VDD" "vdd" 68.43
+cap "CARRY_HIGH/VDD" "vdd" 225.77
+cap "vdd" "CARRY_HIGH/G1" 3.6
+cap "vdd" "CARRY_HIGH/a_464_214#" 51.286
+cap "CARRY_HIGH/T22" "vdd" 63.852
+cap "CARRY_HIGH/VDD" "vdd" 51.432
+cap "CARRY_HIGH/T20" "vdd" 3.6
+cap "CARRY_HIGH/T20" "vdd" 39.7548
+cap "CARRY_HIGH/VDD" "vdd" 243.37
+cap "CARRY_HIGH/VDD" "vdd" -1.632
+cap "CARRY_HIGH/VDD" "vdd" 51.432
+cap "CARRY_HIGH/a_464_214#" "vdd" 14.56
+cap "CARRY_HIGH/a_503_214#" "vdd" 55.572
+cap "CARRY_HIGH/T23" "vdd" 125.475
+cap "CARRY_HIGH/a_503_214#" "vdd" 14.56
+cap "vdd" "CARRY_HIGH/a_635_214#" 55.572
+cap "vdd" "CARRY_HIGH/VDD" 205.97
+cap "CARRY_HIGH/a_635_214#" "vdd" 14.56
+cap "vdd" "CARRY_HIGH/a_596_214#" 14.56
+cap "CARRY_HIGH/VDD" "vdd" 12.858
+cap "vdd" "CARRY_HIGH/T22" 3.6
+cap "vdd" "CARRY_HIGH/C2" 85.72
+cap "CARRY_HIGH/T23" "vdd" 39.7548
+cap "CARRY_HIGH/T22" "vdd" 39.7548
+cap "vdd" "CARRY_HIGH/VDD" 85.428
+cap "CARRY_HIGH/T23" "vdd" 3.6
+cap "CARRY_HIGH/a_596_214#" "vdd" 51.286
+cap "CARRY_HIGH/VDD" "vdd" 51.432
+subcap "c6" -972.971
+cap "CARRY_HIGH/C2" "CARRY_HIGH/VDD" 75.922
+cap "SUM_HIGH/P2" "SUM_HIGH/C2" -15.66
+cap "SUM_HIGH/GND" "SUM_HIGH/C2" 8.316
+cap "CARRY_HIGH/VDD" "SUM_HIGH/VDD" 1.314
+cap "SUM_HIGH/GND" "SUM_HIGH/P2" 8.316
+cap "CARRY_HIGH/GND" "CARRY_HIGH/C2" 31.9288
+cap "SUM_HIGH/VDD" "CARRY_HIGH/VDD" 31.97
+cap "SUM_HIGH/GND" "c6" 37.295
+cap "SUM_HIGH/GND" "p6" 14.75
+cap "SUM_HIGH/P2" "c6" 0.928
+cap "SUM_HIGH/GND" "cin_high" 10.779
+cap "c6" "SUM_HIGH/a_11_160#" 120.722
+cap "SUM_HIGH/VDD" "cin_high" 9.95
+cap "SUM_HIGH/P2" "p6" 5.508
+cap "p6" "SUM_HIGH/a_11_160#" 159.993
+cap "cin_high" "SUM_HIGH/P2" 81.8424
+cap "cin_high" "SUM_HIGH/a_11_160#" 81.8424
+cap "c6" "SUM_HIGH/C2" 27.6696
+cap "cin_high" "SUM_HIGH/a_53_160#" 109.456
+cap "p6" "SUM_HIGH/C2" 38.88
+cap "cin_high" "SUM_HIGH/C2" 131.496
+cap "SUM_HIGH/C2" "SUM_HIGH/S2" 5.68434e-14
+cap "SUM_HIGH/C2" "SUM_HIGH/P3" 163.685
+cap "SUM_HIGH/VDD" "SUM_HIGH/S2" 109.636
+cap "SUM_HIGH/C3" "SUM_HIGH/GND" 2.772
+cap "SUM_HIGH/VDD" "sum4" 37.37
+cap "SUM_HIGH/GND" "SUM_HIGH/P3" 75.81
+cap "SUM_HIGH/a_53_160#" "SUM_HIGH/P3" 81.8424
+cap "SUM_HIGH/a_11_160#" "SUM_HIGH/P3" 86.4064
+cap "sum4" "SUM_HIGH/GND" 57.57
+cap "SUM_HIGH/C3" "SUM_HIGH/P3" -15.66
+cap "SUM_HIGH/S2" "SUM_HIGH/P3" 96.2902
+cap "SUM_HIGH/C3" "SUM_HIGH/P3" 82.7704
+cap "SUM_HIGH/C3" "SUM_HIGH/a_265_160#" 131.812
+cap "SUM_HIGH/C3" "SUM_HIGH/GND" 117.274
+cap "SUM_HIGH/a_223_160#" "SUM_HIGH/C3" 120.722
+cap "SUM_HIGH/GND" "SUM_HIGH/P3" 36.54
+cap "SUM_HIGH/C3" "SUM_HIGH/VDD" 50.5483
+cap "SUM_HIGH/C3" "SUM_HIGH/S3" 5.68434e-14
+cap "SUM_HIGH/VDD" "SUM_HIGH/S3" 65.874
+cap "CARRY_LOW/VDD" "gnd" 93.312
+cap "CARRY_LOW/GND" "gnd" 93.312
+cap "vdd" "CARRY_LOW/P0" 82.4256
+cap "gnd" "CARRY_LOW/P0" 93.312
+cap "CARRY_LOW/VDD" "vdd" 82.4256
+cap "CARRY_LOW/GND" "vdd" 82.4256
+cap "CARRY_LOW/P0" "vdd" -21.87
+cap "vdd" "CARRY_LOW/G2" 82.4256
+cap "gnd" "CARRY_LOW/P2" 57.5424
+cap "gnd" "CARRY_LOW/P1" 714.074
+cap "vdd" "CARRY_LOW/CIN" 82.4256
+cap "CARRY_LOW/P3" "vdd" 82.4256
+cap "gnd" "CARRY_LOW/G1" 21.7728
+cap "vdd" "CARRY_LOW/G0" 82.4256
+cap "gnd" "CARRY_LOW/G3" 21.7728
+cap "CARRY_LOW/P2" "vdd" 82.4256
+cap "CARRY_LOW/P0" "gnd" -21.87
+cap "vdd" "CARRY_LOW/P1" 82.4256
+cap "gnd" "CARRY_LOW/G2" 21.7728
+cap "vdd" "CARRY_LOW/VDD" 18.64
+cap "gnd" "CARRY_LOW/CIN" 21.7728
+cap "CARRY_LOW/G1" "vdd" 82.4256
+cap "gnd" "CARRY_LOW/P3" 57.5424
+cap "gnd" "CARRY_LOW/G0" 438.383
+cap "vdd" "CARRY_LOW/G3" 82.4256
+cap "CARRY_LOW/VDD" "vdd" 452.494
+cap "CARRY_LOW/T20" "vdd" 33.068
+cap "gnd" "CARRY_LOW/G0" 330.439
+cap "CARRY_LOW/G0" "vdd" 3.6
+cap "vdd" "CARRY_LOW/G0" 71.5392
+cap "CARRY_LOW/P1" "gnd" 553.05
+cap "CARRY_LOW/a_140_214#" "vdd" 74.416
+cap "CARRY_LOW/P1" "vdd" 71.5392
+cap "CARRY_LOW/P1" "vdd" 3.6
+cap "CARRY_LOW/a_140_214#" "vdd" 36.64
+cap "vdd" "CARRY_LOW/P1" 71.5392
+cap "vdd" "CARRY_LOW/P0" 3.6
+cap "vdd" "CARRY_LOW/T20" 71.5392
+cap "CARRY_LOW/P1" "vdd" 3.6
+cap "vdd" "CARRY_LOW/VDD" 445.18
+cap "vdd" "CARRY_LOW/T20" 17.41
+cap "CARRY_LOW/P1" "gnd" 242.604
+cap "vdd" "CARRY_LOW/P0" 71.5392
+cap "gnd" "CARRY_LOW/T20" 683.761
+cap "vdd" "CARRY_LOW/a_250_214#" 74.416
+cap "vdd" "CARRY_LOW/CIN" 71.5392
+cap "vdd" "CARRY_LOW/VDD" 397.94
+cap "vdd" "CARRY_LOW/T21" 143.078
+cap "CARRY_LOW/a_360_214#" "vdd" 74.416
+cap "CARRY_LOW/T21" "vdd" 69.108
+cap "vdd" "CARRY_LOW/VDD" -13.906
+cap "gnd" "CARRY_LOW/CIN" 51.6618
+cap "CARRY_LOW/T21" "vdd" 3.6
+cap "CARRY_LOW/a_250_214#" "vdd" 36.64
+cap "gnd" "CARRY_LOW/T20" 609.75
+cap "vdd" "CARRY_LOW/CIN" 3.6
+cap "vdd" "CARRY_LOW/T22" 71.5392
+cap "vdd" "CARRY_LOW/G1" 3.6
+cap "CARRY_LOW/G1" "gnd" 51.6618
+cap "vdd" "CARRY_LOW/T20" 3.6
+cap "vdd" "CARRY_LOW/T20" 71.5392
+cap "CARRY_LOW/a_503_214#" "vdd" 56.104
+cap "CARRY_LOW/a_464_214#" "vdd" 56.104
+cap "vdd" "CARRY_LOW/a_360_214#" 36.64
+cap "vdd" "CARRY_LOW/VDD" 359.046
+cap "CARRY_LOW/T20" "gnd" 547.517
+cap "vdd" "CARRY_LOW/T22" 69.108
+cap "vdd" "CARRY_LOW/G1" 71.5392
+cap "CARRY_LOW/a_503_214#" "vdd" 36.64
+cap "gnd" "CARRY_LOW/T23" 278.815
+cap "CARRY_LOW/a_596_214#" "vdd" 56.104
+cap "CARRY_LOW/T23" "vdd" 237.558
+cap "CARRY_LOW/a_464_214#" "vdd" 36.64
+cap "CARRY_LOW/T23" "vdd" 3.6
+cap "CARRY_LOW/VDD" "vdd" 384.808
+cap "CARRY_LOW/a_503_214#" "vdd" -13.906
+cap "vdd" "CARRY_LOW/a_635_214#" 60.828
+cap "CARRY_LOW/T22" "vdd" 3.6
+cap "vdd" "CARRY_LOW/VDD" 407.326
+cap "CARRY_LOW/T22" "vdd" 71.5392
+cap "CARRY_LOW/C2" "vdd" 94.48
+cap "CARRY_LOW/a_596_214#" "vdd" 36.64
+cap "vdd" "CARRY_LOW/a_635_214#" 36.64
+cap "SUM_LOW/VDD" "CARRY_LOW/VDD" -6.18
+cap "sum2" "SUM_LOW/VDD" 21.8819
+cap "sum0" "SUM_LOW/VDD" 22.6352
+cap "c3" "SUM_LOW/VDD" 17.1151
+cap "SUM_LOW/VDD" "c3" 5.651
+cap "LAUNCH_MODE/D" "gnd" 42.6702
+cap "LAUNCH_MODE/D" "LAUNCH_MODE/CLK" 12.528
+cap "LAUNCH_MODE/D" "LAUNCH_MODE/M_IN" 5.39
+cap "gnd" "LAUNCH_MODE/GND" 308.609
+cap "gnd" "LAUNCH_MODE/CLK_BAR" 51.8262
+cap "LAUNCH_MODE/D" "LAUNCH_MODE/GND" 103.045
+cap "gnd" "LAUNCH_MODE/CLK" 32.96
+cap "LAUNCH_MODE/D" "LAUNCH_MODE/CLK_BAR" 69.3092
+cap "gnd" "LAUNCH_MODE/M_IN" 29.9695
+cap "LAUNCH_MODE/CLK" "sum1" 74.682
+cap "LAUNCH_MODE/M_IN" "LAUNCH_MODE/GND" -72.8893
+cap "LAUNCH_MODE/M_BAR" "sum1" 73.6156
+cap "LAUNCH_MODE/M_BAR" "LAUNCH_MODE/GND" 51.8642
+cap "sum1" "LAUNCH_MODE/GND" 16.5752
+cap "sum1" "LAUNCH_MODE/GND" 13.268
+cap "LAUNCH_MODE/GND" "LAUNCH_MODE/GND" 4.899
+cap "LAUNCH_MODE/M" "sum1" 61.754
+cap "LAUNCH_MODE/GND" "sum3" 44.5632
+cap "LAUNCH_MODE/S_IN" "sum3" 29.3264
+cap "LAUNCH_MODE/GND" "sum3" -8.406
+cap "CARRY_HIGH/GND" "gnd" 93.312
+cap "cin_high" "CARRY_HIGH/GND" 71.5392
+cap "CARRY_HIGH/VDD" "gnd" 93.312
+cap "CARRY_HIGH/GND" "vdd" 82.4256
+cap "cin_high" "CARRY_HIGH/VDD" 71.5392
+cap "CARRY_HIGH/VDD" "vdd" 82.4256
+cap "gnd" "CARRY_HIGH/G3" 1.1664
+cap "CARRY_HIGH/G2" "cin_high" 71.5392
+cap "CARRY_HIGH/P1" "vdd" 82.4256
+cap "cin_high" "CARRY_HIGH/G1" 71.5392
+cap "CARRY_HIGH/G3" "vdd" 31.4928
+cap "CARRY_HIGH/G0" "cin_high" 71.5392
+cap "CARRY_HIGH/P1" "cin_high" 71.5392
+cap "cin_high" "CARRY_HIGH/G3" 26.0496
+cap "gnd" "CARRY_HIGH/P3" 57.5424
+cap "gnd" "CARRY_HIGH/P2" 57.5424
+cap "gnd" "CARRY_HIGH/P0" 93.312
+cap "CARRY_HIGH/G2" "gnd" 21.7728
+cap "gnd" "CARRY_HIGH/G1" 21.7728
+cap "CARRY_HIGH/P3" "vdd" 82.4256
+cap "vdd" "CARRY_HIGH/P2" 82.4256
+cap "CARRY_HIGH/P0" "vdd" 82.4256
+cap "CARRY_HIGH/G2" "vdd" 82.4256
+cap "CARRY_HIGH/G1" "vdd" 82.4256
+cap "CARRY_HIGH/G0" "gnd" 305.093
+cap "CARRY_HIGH/P1" "gnd" 580.784
+cap "cin_high" "CARRY_HIGH/P3" 71.5392
+cap "CARRY_HIGH/G0" "vdd" 82.4256
+cap "cin_high" "CARRY_HIGH/P2" 71.5392
+cap "cin_high" "CARRY_HIGH/P0" 71.5392
+cap "CARRY_HIGH/G3" "gnd" -20.7036
+cap "CARRY_HIGH/G0" "gnd" 463.729
+cap "CARRY_HIGH/G3" "vdd" 9.6228
+cap "CARRY_HIGH/G0" "vdd" 71.5392
+cap "CARRY_HIGH/a_140_214#" "cin_high" 64.092
+cap "CARRY_HIGH/VDD" "cin_high" 317.758
+cap "CARRY_HIGH/P1" "cin_high" 60.9444
+cap "CARRY_HIGH/CIN" "gnd" 21.7728
+cap "vdd" "CARRY_HIGH/CIN" 64.3464
+cap "CARRY_HIGH/G3" "cin_high" 4.1796
+cap "CARRY_HIGH/G0" "cin_high" 60.9444
+cap "CARRY_HIGH/P1" "vdd" 3.6
+cap "CARRY_HIGH/CIN" "cin_high" 202.662
+cap "vdd" "CARRY_HIGH/G0" 3.6
+cap "CARRY_HIGH/a_140_214#" "vdd" 74.416
+cap "CARRY_HIGH/P1" "gnd" 553.05
+cap "CARRY_HIGH/VDD" "vdd" 396.4
+cap "CARRY_HIGH/P1" "vdd" 71.5392
+cap "CARRY_HIGH/T20" "cin_high" 54.936
+cap "cin_high" "CARRY_HIGH/P0" 60.9444
+cap "CARRY_HIGH/T20" "vdd" 69.108
+cap "vdd" "CARRY_HIGH/P0" 71.5392
+cap "CARRY_HIGH/P0" "vdd" 3.6
+cap "cin_high" "CARRY_HIGH/a_250_214#" 64.092
+cap "cin_high" "CARRY_HIGH/a_140_214#" 29.28
+cap "vdd" "CARRY_HIGH/a_250_214#" 74.416
+cap "vdd" "CARRY_HIGH/a_140_214#" 36.64
+cap "CARRY_HIGH/T20" "cin_high" 60.9444
+cap "CARRY_HIGH/T20" "vdd" 71.5392
+cap "vdd" "CARRY_HIGH/P1" 3.6
+cap "cin_high" "CARRY_HIGH/P1" 60.9444
+cap "CARRY_HIGH/T20" "gnd" 550.471
+cap "CARRY_HIGH/VDD" "cin_high" 217.007
+cap "vdd" "CARRY_HIGH/P1" 71.5392
+cap "CARRY_HIGH/VDD" "vdd" 384.034
+cap "CARRY_HIGH/P1" "gnd" 375.894
+cap "vdd" "CARRY_HIGH/a_360_214#" 74.416
+cap "CARRY_HIGH/CIN" "vdd" 3.6
+cap "vdd" "CARRY_HIGH/VDD" 2.07
+cap "cin_high" "CARRY_HIGH/a_360_214#" 64.092
+cap "CARRY_HIGH/T20" "gnd" 609.75
+cap "vdd" "CARRY_HIGH/T21" 69.108
+cap "CARRY_HIGH/T21" "cin_high" 54.936
+cap "vdd" "CARRY_HIGH/CIN" 44.226
+cap "CARRY_HIGH/VDD" "vdd" 384.618
+cap "CARRY_HIGH/CIN" "cin_high" 38.637
+cap "CARRY_HIGH/VDD" "cin_high" 248.374
+cap "CARRY_HIGH/CIN" "gnd" 29.2815
+cap "vdd" "CARRY_HIGH/a_250_214#" 36.64
+cap "CARRY_HIGH/a_250_214#" "cin_high" 29.28
+cap "vdd" "CARRY_HIGH/T21" 143.078
+cap "vdd" "CARRY_HIGH/T21" 3.6
+cap "CARRY_HIGH/T21" "cin_high" 121.889
+cap "CARRY_HIGH/CIN" "cin_high" -14.1426
+cap "CARRY_HIGH/T22" "cin_high" 54.936
+cap "gnd" "CARRY_HIGH/T20" 553.05
+cap "cin_high" "CARRY_HIGH/T22" 60.9444
+cap "CARRY_HIGH/CIN" "vdd" -9.1368
+cap "CARRY_HIGH/T22" "vdd" 69.108
+cap "CARRY_HIGH/G1" "cin_high" 60.9444
+cap "vdd" "CARRY_HIGH/T22" 71.5392
+cap "CARRY_HIGH/G1" "vdd" 71.5392
+cap "cin_high" "CARRY_HIGH/VDD" 280.708
+cap "CARRY_HIGH/CIN" "gnd" -14.0697
+cap "CARRY_HIGH/VDD" "vdd" 432.56
+cap "cin_high" "CARRY_HIGH/a_360_214#" 29.28
+cap "cin_high" "CARRY_HIGH/a_464_214#" 50.358
+cap "CARRY_HIGH/G1" "gnd" 51.6618
+cap "vdd" "CARRY_HIGH/a_360_214#" 36.64
+cap "vdd" "CARRY_HIGH/a_464_214#" 56.104
+cap "vdd" "CARRY_HIGH/G1" 3.6
+cap "CARRY_HIGH/a_503_214#" "cin_high" 54.936
+cap "CARRY_HIGH/T20" "vdd" 3.6
+cap "CARRY_HIGH/T23" "cin_high" 152.504
+cap "cin_high" "CARRY_HIGH/T20" 60.9444
+cap "CARRY_HIGH/VDD" "vdd" 366.178
+cap "CARRY_HIGH/a_503_214#" "vdd" 60.828
+cap "CARRY_HIGH/a_464_214#" "cin_high" 29.28
+cap "gnd" "CARRY_HIGH/T23" 149.404
+cap "CARRY_HIGH/T23" "vdd" 166.019
+cap "gnd" "CARRY_HIGH/T20" 14.3568
+cap "CARRY_HIGH/a_503_214#" "cin_high" 29.28
+cap "vdd" "CARRY_HIGH/T20" 71.5392
+cap "CARRY_HIGH/a_464_214#" "vdd" 36.64
+cap "CARRY_HIGH/VDD" "cin_high" 234.544
+cap "CARRY_HIGH/a_503_214#" "vdd" 36.64
+cap "CARRY_HIGH/a_596_214#" "cin_high" 29.28
+cap "CARRY_HIGH/a_635_214#" "cin_high" 54.936
+cap "CARRY_HIGH/a_635_214#" "vdd" 36.64
+cap "CARRY_HIGH/T22" "cin_high" 60.9444
+cap "vdd" "CARRY_HIGH/VDD" 373.262
+cap "vdd" "CARRY_HIGH/T22" 3.6
+cap "CARRY_HIGH/C2" "vdd" 94.48
+cap "CARRY_HIGH/a_635_214#" "cin_high" 29.28
+cap "vdd" "CARRY_HIGH/a_596_214#" 56.104
+cap "CARRY_HIGH/VDD" "cin_high" 222.262
+cap "CARRY_HIGH/C2" "cin_high" 91.56
+cap "CARRY_HIGH/T23" "vdd" 71.5392
+cap "CARRY_HIGH/T23" "vdd" 3.6
+cap "CARRY_HIGH/a_596_214#" "cin_high" 50.358
+cap "vdd" "CARRY_HIGH/a_596_214#" 36.64
+cap "vdd" "CARRY_HIGH/a_635_214#" 60.828
+cap "gnd" "CARRY_HIGH/T23" 16.011
+cap "CARRY_HIGH/T22" "vdd" 71.5392
+cap "CARRY_HIGH/T23" "cin_high" 60.9444
+cap "cin_high" "CARRY_HIGH/VDD" 116.291
+cap "cin_high" "SUM_HIGH/VDD" 41.8
+cap "SUM_HIGH/VDD" "CARRY_HIGH/VDD" 8.936
+cap "cin_high" "SUM_HIGH/VDD" 96.1452
+cap "sum6" "SUM_HIGH/VDD" 21.8819
+cap "SUM_HIGH/VDD" "sum4" 22.6352
+cap "SUM_HIGH/VDD" "c7" 22.7661
+subcap "cout_high" -1108.32
+cap "gnd" "CAPTURE_COUT/CLK_BAR" 51.8262
+cap "CAPTURE_COUT/CLK_BAR" "CAPTURE_COUT/D" 7.10543e-15
+cap "CAPTURE_COUT/CLK" "gnd" 32.96
+cap "CAPTURE_COUT/CLK" "CAPTURE_COUT/D" 10.44
+cap "gnd" "CAPTURE_COUT/GND" 273.259
+cap "gnd" "CAPTURE_COUT/D" 25.3915
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/D" 25.482
+subcap "cout_high" -1034.2
+cap "CAPTURE_COUT/M" "CAPTURE_COUT/D" 349.412
+cap "CAPTURE_COUT/D" "CAPTURE_COUT/CLK_BAR" 64.9632
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/M_BAR" 51.8642
+cap "CAPTURE_COUT/GND" "sum5" 12.212
+cap "sum5" "CAPTURE_COUT/CLK_BAR" 15.899
+cap "CAPTURE_COUT/CLK" "CAPTURE_COUT/D" 18.855
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/GND" 39.729
+cap "CAPTURE_COUT/M_IN" "CAPTURE_COUT/D" 26.6004
+cap "CAPTURE_COUT/M_IN" "CAPTURE_COUT/D" 81.8424
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/CLK_BAR" 20.36
+cap "CAPTURE_COUT/CLK" "sum5" 74.682
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/D" -63.7333
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/M_BAR" 1.13687e-13
+cap "sum5" "CAPTURE_COUT/M_IN" 20.072
+cap "CAPTURE_COUT/GND" "sum5" 16.5752
+cap "CAPTURE_COUT/D" "CAPTURE_COUT/M_BAR" 495.245
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/M_IN" 31.5342
+cap "CAPTURE_COUT/M_IN" "CAPTURE_COUT/D" 1.07
+cap "CAPTURE_COUT/GND" "CAPTURE_COUT/D" 26.211
+cap "CAPTURE_COUT/S_IN" "cout_high" 1.07
+cap "CAPTURE_COUT/CLK" "cout_high" 23.1806
+cap "CAPTURE_COUT/Q" "cout_high" 71.4324
+cap "CAPTURE_COUT/GND" "cout_high" 20.743
+cap "CAPTURE_COUT/Q" "sum7" 14.004
+cap "CAPTURE_COUT/Q_BAR" "cout_high" 518.92
+cap "CAPTURE_COUT/S_IN" "cout_high" 81.8424
+cap "CAPTURE_COUT/CLK_BAR" "cout_high" 10.6324
+cap "CAPTURE_COUT/GND" "sum7" 19.186
+cap "CAPTURE_COUT/CLK_BAR" "sum7" 10.24
+cap "CAPTURE_COUT/GND" "cout_high" 6.72
+cap "CAPTURE_COUT/M" "cout_high" 108.788
+cap "CAPTURE_COUT/GND" "sum7" 16.5752
+cap "CAPTURE_COUT/GND" "cout_high" 25.283
+cap "CAPTURE_COUT/S_IN" "cout_high" 81.8424
+cap "CAPTURE_COUT/CLK_BAR" "cout_high" 2.2508
+cap "CARRY_LOW/P0" "clk" 82.4256
+cap "CARRY_LOW/VDD" "clk" 82.4256
+cap "CARRY_LOW/GND" "clk" 82.4256
+cap "CARRY_LOW/CIN" "clk" 82.4256
+cap "clk" "CARRY_LOW/G1" 82.4256
+cap "CARRY_LOW/G0" "clk" 82.4256
+cap "clk" "CARRY_LOW/G2" 82.4256
+cap "clk" "CARRY_LOW/GND" 18.64
+cap "CARRY_LOW/P1" "clk" 82.4256
+cap "CARRY_LOW/G3" "clk" 82.4256
+cap "CARRY_LOW/P0" "clk" -21.87
+cap "CARRY_LOW/P3" "clk" 82.4256
+cap "clk" "CARRY_LOW/P2" 82.4256
+cap "CARRY_LOW/GND" "clk" 225.69
+cap "clk" "CARRY_LOW/a_155_440#" 47.772
+cap "clk" "CARRY_LOW/G1" 36.64
+cap "CARRY_LOW/P2" "clk" 36.64
+cap "CARRY_LOW/a_140_440#" "clk" 105.655
+cap "clk" "CARRY_LOW/T30" 18.578
+cap "clk" "CARRY_LOW/GND" 127.706
+cap "CARRY_LOW/a_250_440#" "clk" 69.0152
+cap "CARRY_LOW/P1" "clk" 36.64
+cap "clk" "CARRY_LOW/T30" 26.4472
+cap "CARRY_LOW/GND" "clk" 227.24
+cap "CARRY_LOW/GND" "clk" 125.052
+cap "CARRY_LOW/a_265_440#" "clk" 47.772
+cap "clk" "CARRY_LOW/P2" 36.64
+cap "CARRY_LOW/GND" "clk" 98.5116
+cap "CARRY_LOW/GND" "clk" -15.976
+cap "CARRY_LOW/T31" "clk" 82.2852
+cap "CARRY_LOW/T31" "clk" 36.64
+cap "CARRY_LOW/a_375_440#" "clk" 47.772
+cap "CARRY_LOW/a_360_440#" "clk" 69.0152
+cap "CARRY_LOW/G0" "clk" 36.64
+cap "CARRY_LOW/a_250_440#" "clk" 36.64
+cap "CARRY_LOW/GND" "clk" 223.1
+cap "clk" "CARRY_LOW/GND" 21.128
+cap "clk" "CARRY_LOW/P0" 36.64
+cap "clk" "CARRY_LOW/T31" 36.64
+cap "clk" "CARRY_LOW/a_360_440#" 36.64
+cap "clk" "CARRY_LOW/T32" 82.2852
+cap "clk" "CARRY_LOW/GND" 235.52
+cap "CARRY_LOW/a_485_440#" "clk" 47.772
+cap "clk" "CARRY_LOW/a_470_440#" 69.0152
+cap "CARRY_LOW/GND" "clk" 223.1
+cap "clk" "CARRY_LOW/a_595_440#" 47.772
+cap "CARRY_LOW/GND" "clk" 61.2516
+cap "clk" "CARRY_LOW/T33" 82.2852
+cap "CARRY_LOW/a_470_440#" "clk" 36.64
+cap "CARRY_LOW/GND" "clk" 2.654
+cap "clk" "CARRY_LOW/CIN" 36.64
+cap "CARRY_LOW/a_580_440#" "clk" 69.0152
+cap "CARRY_LOW/T33" "clk" 36.64
+cap "CARRY_LOW/GND" "clk" 175.687
+cap "clk" "CARRY_LOW/G2" 36.64
+cap "clk" "CARRY_LOW/a_684_440#" 69.0152
+cap "clk" "CARRY_LOW/GND" 199.28
+cap "CARRY_LOW/a_580_440#" "clk" 36.64
+cap "clk" "CARRY_LOW/T34" 82.2852
+cap "clk" "CARRY_LOW/a_723_440#" 108.309
+cap "CARRY_LOW/a_684_440#" "clk" 36.64
+cap "CARRY_LOW/a_759_440#" "clk" 53.08
+cap "CARRY_LOW/GND" "clk" 243.82
+cap "clk" "CARRY_LOW/GND" 50.6356
+cap "CARRY_LOW/T30" "clk" 36.64
+cap "CARRY_LOW/T35" "clk" 66.3612
+cap "clk" "CARRY_LOW/GND" 109.128
+cap "clk" "CARRY_LOW/T36" 66.3612
+cap "clk" "CARRY_LOW/T35" 36.64
+cap "clk" "CARRY_LOW/GND" 180.11
+cap "CARRY_LOW/T32" "clk" 36.64
+cap "CARRY_LOW/a_816_440#" "clk" 105.655
+cap "clk" "CARRY_LOW/a_891_440#" 53.08
+cap "clk" "CARRY_LOW/a_855_440#" 108.309
+cap "clk" "CARRY_LOW/T34" 36.64
+cap "clk" "CARRY_LOW/a_987_440#" 71.6692
+cap "sum2" "CARRY_LOW/GND" 93.3352
+cap "sum0" "CARRY_LOW/a_948_440#" 81.8424
+cap "CARRY_LOW/GND" "sum0" 69.5252
+cap "clk" "CARRY_LOW/a_948_440#" 69.0152
+cap "sum0" "CARRY_LOW/T36" 41.6734
+cap "clk" "CARRY_LOW/C3" 37.439
+cap "clk" "CARRY_LOW/GND" 309.805
+cap "clk" "CARRY_LOW/T36" 22.24
+cap "clk" "CARRY_LOW/GND" 307.037
+cap "clk" "CARRY_LOW/a_948_440#" 36.64
+cap "CARRY_LOW/a_987_440#" "clk" 36.64
+cap "CARRY_LOW/GND" "c3" 36.5543
+cap "CARRY_LOW/C3" "clk" -103.018
+cap "clk" "CARRY_LOW/a_1023_440#" 53.08
+cap "LAUNCH_MODE/CLK" "LAUNCH_MODE/GND" 7.392
+cap "LAUNCH_MODE/VDD" "LAUNCH_MODE/VDD" -74.202
+cap "LAUNCH_MODE/CLK_BAR" "sum1" 81.8424
+cap "sum1" "LAUNCH_MODE/CLK" 81.8424
+cap "sum1" "LAUNCH_MODE/M_IN" 81.8424
+cap "LAUNCH_MODE/CLK" "sum1" 46.0404
+cap "LAUNCH_MODE/GND" "sum1" 5.76
+cap "LAUNCH_MODE/VDD" "sum1" 25.68
+cap "sum1" "LAUNCH_MODE/VDD" 11.0304
+cap "sum1" "LAUNCH_MODE/M_BAR" 28.2
+cap "LAUNCH_MODE/CLK_BAR" "sum1" 81.8424
+cap "sum1" "LAUNCH_MODE/M" 43.966
+cap "sum3" "LAUNCH_MODE/VDD" 49.1684
+cap "sum3" "LAUNCH_MODE/Q" 6.857
+cap "sum3" "LAUNCH_MODE/S_IN" 104.846
+cap "sum3" "LAUNCH_MODE/GND" 24.04
+cap "LAUNCH_MODE/VDD" "LAUNCH_MODE/Q" -15.198
+cap "sum3" "LAUNCH_MODE/Q" 0.467
+cap "LAUNCH_MODE/VDD" "LAUNCH_MODE/Q" 58.539
+cap "sum3" "LAUNCH_MODE/VDD" -4.203
+cap "CARRY_HIGH/VDD" "clk" 82.4256
+cap "CARRY_HIGH/GND" "clk" 82.4256
+cap "CARRY_HIGH/G2" "clk" 82.4256
+cap "CARRY_HIGH/G3" "clk" 31.4928
+cap "CARRY_HIGH/P0" "clk" 82.4256
+cap "CARRY_HIGH/G0" "clk" 82.4256
+cap "CARRY_HIGH/P1" "clk" 82.4256
+cap "clk" "CARRY_HIGH/P2" 82.4256
+cap "CARRY_HIGH/G1" "clk" 82.4256
+cap "CARRY_HIGH/P3" "clk" 82.4256
+cap "CARRY_HIGH/GND" "clk" 225.7
+cap "CARRY_HIGH/GND" "clk" 98.5116
+cap "clk" "CARRY_HIGH/a_140_440#" 69.0152
+cap "clk" "CARRY_HIGH/G3" 9.6228
+cap "CARRY_HIGH/CIN" "clk" 82.4256
+cap "CARRY_HIGH/P2" "clk" 36.64
+cap "CARRY_HIGH/a_155_440#" "clk" 47.772
+cap "clk" "CARRY_HIGH/G1" 36.64
+cap "CARRY_HIGH/P1" "clk" 36.64
+cap "CARRY_HIGH/GND" "clk" 235.52
+cap "CARRY_HIGH/a_250_440#" "clk" 69.0152
+cap "CARRY_HIGH/T30" "clk" 82.2852
+cap "clk" "CARRY_HIGH/a_140_440#" 36.64
+cap "CARRY_HIGH/P2" "clk" 36.64
+cap "CARRY_HIGH/a_265_440#" "clk" 47.772
+cap "CARRY_HIGH/GND" "clk" 21.128
+cap "clk" "CARRY_HIGH/T31" 82.2852
+cap "clk" "CARRY_HIGH/a_360_440#" 69.0152
+cap "clk" "CARRY_HIGH/a_250_440#" 36.64
+cap "clk" "CARRY_HIGH/GND" 2.654
+cap "clk" "CARRY_HIGH/GND" 223.1
+cap "clk" "CARRY_HIGH/a_375_440#" 47.772
+cap "clk" "CARRY_HIGH/G0" 36.64
+cap "clk" "CARRY_HIGH/GND" 61.2516
+cap "clk" "CARRY_HIGH/T31" 36.64
+cap "clk" "CARRY_HIGH/GND" 227.24
+cap "clk" "CARRY_HIGH/a_485_440#" 29.194
+cap "CARRY_HIGH/a_360_440#" "clk" 36.64
+cap "clk" "CARRY_HIGH/GND" 87.7916
+cap "clk" "CARRY_HIGH/a_470_440#" 69.0152
+cap "clk" "CARRY_HIGH/T31" 36.64
+cap "clk" "CARRY_HIGH/T32" 82.2852
+cap "CARRY_HIGH/GND" "clk" 223.1
+cap "CARRY_HIGH/T33" "clk" 82.2852
+cap "clk" "CARRY_HIGH/P0" 36.64
+cap "CARRY_HIGH/a_595_440#" "clk" 2.654
+cap "clk" "CARRY_HIGH/T33" 36.64
+cap "CARRY_HIGH/a_470_440#" "clk" 36.64
+cap "CARRY_HIGH/a_485_440#" "clk" -0.052
+cap "CARRY_HIGH/a_580_440#" "clk" 69.0152
+cap "clk" "CARRY_HIGH/GND" 127.706
+cap "CARRY_HIGH/T34" "clk" 82.2852
+cap "CARRY_HIGH/CIN" "clk" 36.64
+cap "CARRY_HIGH/a_595_440#" "clk" 26.488
+cap "CARRY_HIGH/GND" "clk" 211.7
+cap "CARRY_HIGH/a_580_440#" "clk" 36.64
+cap "CARRY_HIGH/a_684_440#" "clk" 66.3612
+cap "CARRY_HIGH/GND" "clk" 127.706
+cap "CARRY_HIGH/T35" "clk" 66.3612
+cap "CARRY_HIGH/a_684_440#" "clk" 2.034
+cap "CARRY_HIGH/a_723_440#" "clk" 108.309
+cap "CARRY_HIGH/GND" "clk" 175.791
+cap "CARRY_HIGH/a_759_440#" "clk" 53.08
+cap "CARRY_HIGH/T30" "clk" 36.64
+cap "CARRY_HIGH/GND" "clk" 175.46
+cap "CARRY_HIGH/G2" "clk" 36.64
+cap "CARRY_HIGH/GND" "clk" 236.05
+cap "clk" "CARRY_HIGH/a_816_440#" 105.655
+cap "CARRY_HIGH/T36" "clk" 66.3612
+cap "clk" "CARRY_HIGH/T32" 36.64
+cap "clk" "CARRY_HIGH/a_891_440#" 13.27
+cap "clk" "CARRY_HIGH/GND" 101.166
+cap "CARRY_HIGH/a_855_440#" "clk" 71.6692
+cap "CARRY_HIGH/T35" "clk" 36.64
+cap "CARRY_HIGH/GND" "clk" 330.167
+cap "CARRY_HIGH/T34" "clk" 36.64
+cap "sum6" "CARRY_HIGH/GND" 93.3352
+cap "CARRY_HIGH/T36" "sum4" 41.6734
+cap "CARRY_HIGH/a_987_440#" "clk" 35.2026
+cap "CARRY_HIGH/a_948_440#" "sum4" 81.8424
+cap "CARRY_HIGH/GND" "sum4" 69.5252
+cap "CARRY_HIGH/a_855_440#" "clk" 36.64
+cap "CARRY_HIGH/T36" "clk" 22.24
+cap "CARRY_HIGH/a_891_440#" "clk" 21.18
+cap "CARRY_HIGH/a_948_440#" "clk" 69.0152
+cap "clk" "CARRY_HIGH/GND" 284.806
+cap "CARRY_HIGH/a_948_440#" "clk" 36.64
+cap "c7" "CARRY_HIGH/GND" 40.0732
+cap "CARRY_HIGH/C3" "clk" 66.3612
+cap "clk" "CARRY_HIGH/a_987_440#" 6.1466
+cap "CARRY_HIGH/a_1023_440#" "clk" 53.08
+cap "CAPTURE_COUT/CLK" "CAPTURE_COUT/CLK_BAR" 97.0416
+cap "CAPTURE_COUT/CLK" "CAPTURE_COUT/GND" 105.544
+cap "CAPTURE_COUT/CLK" "CAPTURE_COUT/D" 63.446
+cap "CAPTURE_COUT/CLK" "CAPTURE_COUT/VDD" 102.217
+cap "sum5" "CAPTURE_COUT/CLK_BAR" 81.8424
+cap "sum5" "CAPTURE_COUT/CLK_BAR" 87.0956
+cap "clk" "CAPTURE_COUT/CLK" -17.1396
+cap "sum5" "CAPTURE_COUT/CLK" 114.308
+cap "clk" "CAPTURE_COUT/D" -75.5214
+cap "sum5" "CAPTURE_COUT/VDD" 11.0304
+cap "clk" "CAPTURE_COUT/VDD" -2.74
+cap "sum5" "CAPTURE_COUT/VDD" 26.832
+cap "sum5" "CAPTURE_COUT/M_IN" 85.648
+cap "CAPTURE_COUT/VDD" "CAPTURE_COUT/VDD" -74.202
+cap "clk" "CAPTURE_COUT/GND" -6.424
+cap "sum5" "CAPTURE_COUT/GND" 8.602
+cap "sum5" "CAPTURE_COUT/CLK" 46.0404
+cap "CAPTURE_COUT/S_IN" "sum7" 81.8424
+cap "CAPTURE_COUT/Q" "sum7" 38.6364
+cap "CAPTURE_COUT/CLK_BAR" "sum7" 86.5124
+cap "CAPTURE_COUT/CLK" "sum7" 88.0464
+cap "CAPTURE_COUT/GND" "sum7" 23.299
+cap "CAPTURE_COUT/VDD" "sum7" 22.07
+cap "CAPTURE_COUT/VDD" "sum7" 13.8324
+cap "cout_high" "CAPTURE_COUT/Q" 4.1142
+cap "cout_high" "CAPTURE_COUT/VDD" 53.7844
+cap "CAPTURE_COUT/VDD" "CAPTURE_COUT/Q" 65.874
+cap "CAPTURE_COUT/GND" "cout_high" 40.4
+cap "cout_high" "CAPTURE_COUT/S_IN" 6.3
+cap "gnd" "CARRY_LOW/VDD" 93.312
+cap "CARRY_LOW/P0" "gnd" 93.312
+cap "CARRY_LOW/VDD" "vdd" 93.312
+cap "gnd" "CARRY_LOW/VDD" 172.408
+cap "CARRY_LOW/P0" "vdd" 93.312
+cap "CARRY_LOW/P0" "gnd" 93.312
+cap "gnd" "CARRY_LOW/GND" 93.312
+cap "CARRY_LOW/GND" "vdd" 93.312
+cap "gnd" "CARRY_LOW/GND" 93.312
+cap "vdd" "CARRY_LOW/P2" 93.312
+cap "CARRY_LOW/P1" "gnd" 93.312
+cap "CARRY_LOW/G2" "gnd" 93.312
+cap "CARRY_LOW/P3" "gnd" 93.312
+cap "CARRY_LOW/VDD" "gnd" 92.98
+cap "vdd" "CARRY_LOW/G1" 93.312
+cap "CARRY_LOW/G0" "gnd" 93.312
+cap "CARRY_LOW/P2" "gnd" 93.312
+cap "vdd" "CARRY_LOW/P0" -21.87
+cap "CARRY_LOW/G1" "gnd" 93.312
+cap "gnd" "CARRY_LOW/CIN" 93.312
+cap "CARRY_LOW/P0" "gnd" -21.87
+cap "vdd" "CARRY_LOW/G3" 93.312
+cap "CARRY_LOW/P1" "vdd" 93.312
+cap "CARRY_LOW/G3" "gnd" 93.312
+cap "vdd" "CARRY_LOW/G2" 93.312
+cap "CARRY_LOW/P1" "gnd" 93.312
+cap "CARRY_LOW/G2" "gnd" 93.312
+cap "CARRY_LOW/VDD" "gnd" 19.16
+cap "vdd" "CARRY_LOW/CIN" 93.312
+cap "CARRY_LOW/P3" "gnd" 93.312
+cap "CARRY_LOW/G0" "gnd" 93.312
+cap "CARRY_LOW/P2" "gnd" 93.312
+cap "gnd" "CARRY_LOW/CIN" 93.312
+cap "CARRY_LOW/G1" "gnd" 93.312
+cap "CARRY_LOW/P0" "gnd" -21.87
+cap "vdd" "CARRY_LOW/VDD" 19.16
+cap "CARRY_LOW/G3" "gnd" 93.312
+cap "vdd" "CARRY_LOW/P3" 93.312
+cap "CARRY_LOW/G0" "vdd" 93.312
+cap "CARRY_LOW/P2" "gnd" 82.134
+cap "CARRY_LOW/VDD" "gnd" 502.717
+cap "CARRY_LOW/VDD" "gnd" 296
+cap "CARRY_LOW/a_140_440#" "vdd" 86.242
+cap "CARRY_LOW/G1" "gnd" 82.134
+cap "CARRY_LOW/a_140_440#" "gnd" 29.28
+cap "CARRY_LOW/P2" "vdd" 82.134
+cap "CARRY_LOW/G1" "gnd" 82.134
+cap "CARRY_LOW/T30" "gnd" 15.512
+cap "CARRY_LOW/a_140_440#" "gnd" 44
+cap "CARRY_LOW/VDD" "vdd" 330.285
+cap "CARRY_LOW/T30" "gnd" 34.09
+cap "CARRY_LOW/G1" "vdd" 82.134
+cap "CARRY_LOW/a_140_440#" "vdd" 44
+cap "CARRY_LOW/a_140_440#" "gnd" 31.024
+cap "vdd" "CARRY_LOW/T30" 17.045
+cap "CARRY_LOW/a_140_440#" "gnd" 68.18
+cap "CARRY_LOW/P2" "gnd" 82.134
+cap "vdd" "CARRY_LOW/P1" 82.134
+cap "CARRY_LOW/P2" "gnd" 82.134
+cap "gnd" "CARRY_LOW/P1" 82.134
+cap "CARRY_LOW/VDD" "vdd" 315.875
+cap "CARRY_LOW/VDD" "gnd" 286.34
+cap "CARRY_LOW/T30" "gnd" 74.584
+cap "CARRY_LOW/a_250_440#" "gnd" 31.024
+cap "CARRY_LOW/P2" "gnd" 82.134
+cap "CARRY_LOW/T30" "vdd" 100.051
+cap "CARRY_LOW/P1" "gnd" 82.134
+cap "vdd" "CARRY_LOW/a_250_440#" 86.242
+cap "CARRY_LOW/P2" "vdd" 82.134
+cap "CARRY_LOW/T30" "gnd" 87.854
+cap "gnd" "CARRY_LOW/a_250_440#" 68.18
+cap "CARRY_LOW/VDD" "gnd" 454.901
+cap "gnd" "CARRY_LOW/a_360_440#" 31.024
+cap "vdd" "CARRY_LOW/a_250_440#" 44
+cap "gnd" "CARRY_LOW/a_250_440#" 44
+cap "vdd" "CARRY_LOW/T31" 82.134
+cap "gnd" "CARRY_LOW/T31" 82.134
+cap "vdd" "CARRY_LOW/G0" 82.134
+cap "gnd" "CARRY_LOW/G0" 82.134
+cap "gnd" "CARRY_LOW/T31" 108.726
+cap "CARRY_LOW/VDD" "gnd" 432.221
+cap "gnd" "CARRY_LOW/VDD" -16.414
+cap "vdd" "CARRY_LOW/a_360_440#" 86.242
+cap "gnd" "CARRY_LOW/a_360_440#" 68.18
+cap "gnd" "CARRY_LOW/a_250_440#" 29.28
+cap "CARRY_LOW/T31" "gnd" 82.134
+cap "vdd" "CARRY_LOW/VDD" 286.735
+cap "vdd" "CARRY_LOW/T31" 154.356
+cap "gnd" "CARRY_LOW/VDD" 237.64
+cap "gnd" "CARRY_LOW/T31" 140.574
+cap "vdd" "CARRY_LOW/VDD" -16.195
+cap "CARRY_LOW/G0" "gnd" 82.134
+cap "gnd" "CARRY_LOW/VDD" -13.76
+cap "CARRY_LOW/T31" "gnd" 82.134
+cap "CARRY_LOW/P0" "gnd" 82.134
+cap "CARRY_LOW/T32" "gnd" 108.726
+cap "gnd" "CARRY_LOW/a_360_440#" 44
+cap "CARRY_LOW/a_470_440#" "vdd" 86.242
+cap "gnd" "CARRY_LOW/P0" 82.134
+cap "gnd" "CARRY_LOW/T32" 140.574
+cap "CARRY_LOW/a_470_440#" "gnd" 31.024
+cap "CARRY_LOW/VDD" "vdd" 270.54
+cap "CARRY_LOW/VDD" "gnd" 397.042
+cap "gnd" "CARRY_LOW/a_470_440#" 68.18
+cap "CARRY_LOW/T31" "vdd" 82.134
+cap "CARRY_LOW/T31" "gnd" 82.134
+cap "CARRY_LOW/VDD" "gnd" 223.88
+cap "vdd" "CARRY_LOW/a_360_440#" 44
+cap "CARRY_LOW/P0" "vdd" 82.134
+cap "CARRY_LOW/T32" "vdd" 154.356
+cap "gnd" "CARRY_LOW/a_360_440#" 29.28
+cap "CARRY_LOW/a_580_440#" "gnd" 68.18
+cap "CARRY_LOW/T33" "gnd" 140.574
+cap "CARRY_LOW/VDD" "gnd" 422.373
+cap "vdd" "CARRY_LOW/a_470_440#" 44
+cap "CARRY_LOW/VDD" "gnd" 228.75
+cap "vdd" "CARRY_LOW/CIN" 49.815
+cap "gnd" "CARRY_LOW/a_470_440#" 29.28
+cap "vdd" "CARRY_LOW/T33" 82.134
+cap "gnd" "CARRY_LOW/CIN" 49.815
+cap "vdd" "CARRY_LOW/T33" 154.356
+cap "gnd" "CARRY_LOW/a_470_440#" 44
+cap "vdd" "CARRY_LOW/a_580_440#" 86.242
+cap "gnd" "CARRY_LOW/T33" 82.134
+cap "CARRY_LOW/CIN" "gnd" 49.815
+cap "CARRY_LOW/T33" "gnd" 108.726
+cap "gnd" "CARRY_LOW/a_580_440#" 31.024
+cap "vdd" "CARRY_LOW/VDD" 275.37
+cap "gnd" "CARRY_LOW/T33" 82.134
+cap "vdd" "CARRY_LOW/a_684_440#" 78.937
+cap "gnd" "CARRY_LOW/a_684_440#" 53.57
+cap "CARRY_LOW/a_684_440#" "gnd" 24.376
+cap "vdd" "CARRY_LOW/G2" 117.821
+cap "gnd" "CARRY_LOW/G2" 82.134
+cap "gnd" "CARRY_LOW/G2" 82.134
+cap "vdd" "CARRY_LOW/T34" 154.356
+cap "gnd" "CARRY_LOW/T34" 140.574
+cap "CARRY_LOW/T34" "gnd" 108.726
+cap "vdd" "CARRY_LOW/VDD" 302.235
+cap "gnd" "CARRY_LOW/VDD" 263.32
+cap "vdd" "CARRY_LOW/a_580_440#" 44
+cap "CARRY_LOW/VDD" "gnd" 455.381
+cap "gnd" "CARRY_LOW/a_580_440#" 44
+cap "vdd" "CARRY_LOW/CIN" -4.131
+cap "CARRY_LOW/a_580_440#" "gnd" 29.28
+cap "gnd" "CARRY_LOW/CIN" -4.131
+cap "gnd" "CARRY_LOW/CIN" -4.131
+cap "CARRY_LOW/a_723_440#" "gnd" 26.592
+cap "CARRY_LOW/a_723_440#" "gnd" 58.44
+cap "CARRY_LOW/a_684_440#" "gnd" 29.28
+cap "gnd" "CARRY_LOW/a_723_440#" 29.28
+cap "gnd" "CARRY_LOW/T35" 126.454
+cap "CARRY_LOW/a_723_440#" "vdd" 81.372
+cap "CARRY_LOW/a_684_440#" "gnd" 44
+cap "gnd" "CARRY_LOW/a_723_440#" 44
+cap "CARRY_LOW/T35" "gnd" 179.534
+cap "CARRY_LOW/a_684_440#" "vdd" 44
+cap "vdd" "CARRY_LOW/a_723_440#" 44
+cap "vdd" "CARRY_LOW/T35" 100.852
+cap "gnd" "CARRY_LOW/VDD" 436.923
+cap "CARRY_LOW/VDD" "gnd" 213.98
+cap "gnd" "CARRY_LOW/T30" 82.134
+cap "CARRY_LOW/T30" "gnd" 82.134
+cap "vdd" "CARRY_LOW/VDD" 289.54
+cap "vdd" "CARRY_LOW/T30" 117.821
+cap "CARRY_LOW/a_855_440#" "vdd" 81.372
+cap "CARRY_LOW/a_816_440#" "gnd" 44
+cap "gnd" "CARRY_LOW/T36" 44.32
+cap "gnd" "CARRY_LOW/VDD" 180.4
+cap "gnd" "CARRY_LOW/T32" 82.134
+cap "CARRY_LOW/a_816_440#" "gnd" 29.28
+cap "CARRY_LOW/a_855_440#" "gnd" 58.44
+cap "CARRY_LOW/a_855_440#" "vdd" 44
+cap "gnd" "CARRY_LOW/VDD" 449.269
+cap "CARRY_LOW/a_816_440#" "vdd" 78.937
+cap "CARRY_LOW/T35" "vdd" 117.821
+cap "gnd" "CARRY_LOW/a_855_440#" 26.592
+cap "CARRY_LOW/T36" "vdd" 100.852
+cap "CARRY_LOW/a_855_440#" "gnd" 44
+cap "CARRY_LOW/a_816_440#" "gnd" 53.57
+cap "vdd" "CARRY_LOW/T32" 117.821
+cap "CARRY_LOW/a_816_440#" "vdd" 44
+cap "CARRY_LOW/T35" "gnd" 82.134
+cap "vdd" "CARRY_LOW/VDD" 238.955
+cap "gnd" "CARRY_LOW/a_855_440#" 29.28
+cap "CARRY_LOW/T36" "gnd" 97.4
+cap "gnd" "CARRY_LOW/a_816_440#" 24.376
+cap "gnd" "CARRY_LOW/T32" 82.134
+cap "gnd" "CARRY_LOW/T35" 82.134
+cap "CARRY_LOW/VDD" "gnd" 199.85
+cap "CARRY_LOW/T34" "gnd" 82.134
+cap "gnd" "CARRY_LOW/a_987_440#" 58.44
+cap "CARRY_LOW/VDD" "gnd" 364.909
+cap "gnd" "CARRY_LOW/a_987_440#" 26.592
+cap "sum2" "CARRY_LOW/T34" 151.243
+cap "gnd" "CARRY_LOW/a_948_440#" 53.57
+cap "CARRY_LOW/VDD" "sum2" 76.1652
+cap "gnd" "CARRY_LOW/a_948_440#" 24.376
+cap "CARRY_LOW/T36" "vdd" 67.6944
+cap "CARRY_LOW/T36" "sum0" 621.213
+cap "CARRY_LOW/T36" "gnd" 128.79
+cap "CARRY_LOW/T36" "gnd" 128.79
+cap "CARRY_LOW/T34" "sum0" 151.243
+cap "CARRY_LOW/T34" "vdd" 117.821
+cap "CARRY_LOW/VDD" "vdd" 253.735
+cap "CARRY_LOW/VDD" "sum0" 48.9918
+cap "CARRY_LOW/T36" "sum2" 151.243
+cap "vdd" "CARRY_LOW/a_987_440#" 81.372
+cap "vdd" "CARRY_LOW/a_948_440#" 78.937
+cap "CARRY_LOW/T34" "gnd" 82.134
+subcap "c3" -875.595
+cap "gnd" "CARRY_LOW/a_987_440#" 44
+cap "gnd" "CARRY_LOW/a_948_440#" 44
+cap "CARRY_LOW/C3" "gnd" 44.32
+cap "gnd" "CARRY_LOW/VDD" 273.043
+cap "CARRY_LOW/a_987_440#" "gnd" 29.28
+cap "CARRY_LOW/a_948_440#" "gnd" 29.28
+cap "CARRY_LOW/C3" "vdd" 100.852
+cap "vdd" "CARRY_LOW/VDD" 183.76
+cap "CARRY_LOW/a_987_440#" "vdd" 44
+cap "CARRY_LOW/a_948_440#" "vdd" 44
+cap "CARRY_LOW/C3" "CARRY_LOW/VDD" 75.922
+cap "gnd" "CARRY_LOW/C3" 97.4
+cap "gnd" "CARRY_LOW/VDD" 155.7
+subcap "mode_reg" -874.3
+cap "MODE_INV/GND" "gnd" 79.275
+cap "LAUNCH_MODE/VDD" "vdd" 188.73
+cap "gnd" "MODE_INV/GND" 191.73
+cap "gnd" "MODE_INV/IN" 32.96
+cap "MODE_INV/OUT" "gnd" 9.156
+cap "MODE_INV/GND" "MODE_INV/IN" 78.276
+subcap "mode_bar" -1152.56
+subcap "cout_low" -733.209
+cap "CARRY_AND/A" "CARRY_AND/GND" 55.3182
+cap "mode_reg" "MODE_INV/GND" 4.476
+cap "LAUNCH_MODE/VDD" "LAUNCH_MODE/VDD" -6.074
+cap "CARRY_AND/A" "CARRY_AND/a_25_12#" 15.485
+cap "mode_reg" "CARRY_AND/N1" 33.7608
+cap "LAUNCH_MODE/VDD" "sum1" 5.5448
+cap "CARRY_AND/B" "MODE_INV/GND" -13.2198
+cap "mode_reg" "CARRY_AND/GND" 13.055
+cap "MODE_INV/GND" "MODE_INV/GND" -3.821
+cap "CARRY_AND/B" "MODE_INV/GND" 80.4546
+cap "mode_reg" "CARRY_AND/A" 9.084
+cap "CARRY_AND/B" "CARRY_AND/N1" 131.749
+cap "MODE_INV/GND" "gnd" 26.67
+cap "CARRY_AND/B" "CARRY_AND/GND" 371.299
+cap "CARRY_AND/B" "CARRY_AND/A" 4.3524
+cap "gnd" "CARRY_AND/GND" 97.395
+cap "CARRY_AND/N1" "CARRY_AND/GND" 2.84217e-14
+cap "LAUNCH_MODE/VDD" "sum1" 5.05
+cap "CARRY_AND/B" "mode_reg" 45.2304
+cap "CARRY_AND/N1" "CARRY_AND/A" 113.813
+subcap "cin_high" -6162.03
+cap "CARRY_AND/GND" "CARRY_AND/B" 110.375
+cap "cout_low" "CARRY_AND/a_25_12#" 0.567
+cap "mode_reg" "CARRY_AND/GND" 43.902
+cap "cout_low" "CARRY_AND/GND" 24.561
+cap "CARRY_AND/GND" "CARRY_AND/GND" 36.494
+cap "mode_reg" "CARRY_AND/N1" 4.564
+cap "cout_low" "CARRY_AND/N1" 4.564
+cap "CARRY_AND/GND" "CARRY_AND/Y" 31.131
+cap "mode_reg" "CARRY_AND/B" 12.7776
+cap "CARRY_AND/GND" "CARRY_AND/B" 9.563
+cap "cout_low" "CARRY_AND/B" 0.464
+cap "cout_low" "CARRY_AND/GND" 60.8664
+cap "mode_reg" "CARRY_AND/Y" 81.8424
+cap "cout_low" "CARRY_AND/Y" 88.3944
+cap "sum3" "LAUNCH_MODE/VDD" 10.5948
+cap "CARRY_AND/a_25_12#" "CARRY_AND/B" 9.563
+cap "LAUNCH_MODE/VDD" "sum3" -4.203
+cap "gnd" "CARRY_HIGH/GND" 93.312
+cap "CARRY_HIGH/VDD" "gnd" 122.62
+cap "vdd" "CARRY_HIGH/GND" 93.312
+cap "vdd" "CARRY_HIGH/VDD" 93.312
+cap "vdd" "CARRY_HIGH/P1" 93.312
+cap "CARRY_HIGH/G0" "gnd" 93.312
+cap "vdd" "CARRY_HIGH/P2" 93.312
+cap "CARRY_HIGH/G1" "vdd" 93.312
+cap "gnd" "CARRY_HIGH/G2" 93.312
+cap "CARRY_HIGH/P3" "gnd" 93.312
+cap "CARRY_HIGH/G0" "vdd" 93.312
+cap "vdd" "CARRY_HIGH/G2" 93.312
+cap "gnd" "CARRY_HIGH/G3" 36.936
+cap "CARRY_HIGH/P3" "vdd" 93.312
+cap "CARRY_HIGH/P0" "gnd" 93.312
+cap "CARRY_HIGH/VDD" "gnd" 116.28
+cap "gnd" "CARRY_HIGH/P1" 93.312
+cap "vdd" "CARRY_HIGH/G3" 36.936
+cap "CARRY_HIGH/P2" "gnd" 93.312
+cap "CARRY_HIGH/P0" "vdd" 93.312
+cap "CARRY_HIGH/G1" "gnd" 93.312
+cap "CARRY_HIGH/G1" "gnd" 82.134
+cap "vdd" "CARRY_HIGH/P2" 82.134
+cap "vdd" "CARRY_HIGH/CIN" 93.312
+cap "CARRY_HIGH/P2" "gnd" 82.134
+cap "CARRY_HIGH/G3" "vdd" 15.066
+cap "CARRY_HIGH/VDD" "vdd" 298.18
+cap "gnd" "CARRY_HIGH/CIN" 93.312
+cap "CARRY_HIGH/G3" "gnd" 15.066
+cap "CARRY_HIGH/VDD" "gnd" 434.711
+cap "vdd" "CARRY_HIGH/a_140_440#" 86.242
+cap "CARRY_HIGH/G1" "vdd" 82.134
+cap "CARRY_HIGH/a_140_440#" "gnd" 31.024
+cap "gnd" "CARRY_HIGH/a_250_440#" 31.024
+cap "gnd" "CARRY_HIGH/P1" 82.134
+cap "CARRY_HIGH/P2" "vdd" 82.134
+cap "CARRY_HIGH/T30" "vdd" 154.356
+cap "CARRY_HIGH/VDD" "vdd" 270.54
+cap "vdd" "CARRY_HIGH/a_140_440#" 44
+cap "vdd" "CARRY_HIGH/a_250_440#" 86.242
+cap "vdd" "CARRY_HIGH/P1" 82.134
+cap "CARRY_HIGH/P2" "gnd" 82.134
+cap "CARRY_HIGH/T30" "gnd" 108.726
+cap "CARRY_HIGH/VDD" "gnd" 397.042
+cap "gnd" "CARRY_HIGH/a_140_440#" 29.28
+cap "CARRY_HIGH/a_360_440#" "gnd" 31.024
+cap "vdd" "CARRY_HIGH/a_250_440#" 44
+cap "CARRY_HIGH/G0" "gnd" 49.815
+cap "vdd" "CARRY_HIGH/a_360_440#" 86.242
+cap "CARRY_HIGH/T31" "gnd" 108.726
+cap "CARRY_HIGH/T31" "gnd" 82.134
+cap "CARRY_HIGH/VDD" "gnd" 422.373
+cap "vdd" "CARRY_HIGH/G0" 49.815
+cap "vdd" "CARRY_HIGH/T31" 154.356
+cap "vdd" "CARRY_HIGH/T31" 82.134
+cap "CARRY_HIGH/a_250_440#" "gnd" 29.28
+cap "vdd" "CARRY_HIGH/VDD" 275.37
+cap "CARRY_HIGH/G0" "gnd" -4.131
+cap "CARRY_HIGH/G0" "vdd" -4.131
+cap "gnd" "CARRY_HIGH/T32" 108.726
+cap "CARRY_HIGH/T32" "vdd" 154.356
+cap "CARRY_HIGH/a_360_440#" "gnd" 29.28
+cap "gnd" "CARRY_HIGH/T31" 82.134
+cap "CARRY_HIGH/a_360_440#" "vdd" 44
+cap "CARRY_HIGH/T31" "vdd" 82.134
+cap "gnd" "CARRY_HIGH/a_470_440#" 19.944
+cap "gnd" "CARRY_HIGH/VDD" 459.717
+cap "vdd" "CARRY_HIGH/VDD" 309.26
+cap "CARRY_HIGH/a_470_440#" "vdd" 48.215
+cap "gnd" "CARRY_HIGH/T33" 108.726
+cap "gnd" "CARRY_HIGH/a_470_440#" -7.55
+cap "vdd" "CARRY_HIGH/VDD" 327.89
+cap "CARRY_HIGH/T33" "vdd" 49.815
+cap "CARRY_HIGH/P0" "vdd" 82.134
+cap "CARRY_HIGH/a_470_440#" "vdd" 44
+cap "CARRY_HIGH/T33" "vdd" 154.356
+cap "gnd" "CARRY_HIGH/T33" 49.815
+cap "gnd" "CARRY_HIGH/VDD" 460.947
+cap "gnd" "CARRY_HIGH/P0" 82.134
+cap "CARRY_HIGH/a_470_440#" "vdd" -58.633
+cap "gnd" "CARRY_HIGH/a_470_440#" 29.28
+cap "gnd" "CARRY_HIGH/G2" 17.739
+cap "vdd" "CARRY_HIGH/G2" -0.9432
+cap "gnd" "CARRY_HIGH/a_580_440#" 12.394
+cap "gnd" "CARRY_HIGH/a_684_440#" 24.376
+cap "gnd" "CARRY_HIGH/CIN" 82.134
+cap "CARRY_HIGH/a_580_440#" "vdd" 48.982
+cap "vdd" "CARRY_HIGH/CIN" 82.134
+cap "vdd" "CARRY_HIGH/a_684_440#" 78.937
+cap "gnd" "CARRY_HIGH/a_580_440#" 29.28
+cap "CARRY_HIGH/a_580_440#" "vdd" 44
+cap "CARRY_HIGH/T34" "gnd" 108.726
+cap "gnd" "CARRY_HIGH/T33" -4.131
+cap "vdd" "CARRY_HIGH/T33" -4.131
+cap "CARRY_HIGH/T34" "vdd" 154.356
+cap "gnd" "CARRY_HIGH/VDD" 417.656
+cap "vdd" "CARRY_HIGH/VDD" 267.575
+cap "gnd" "CARRY_HIGH/a_723_440#" 26.592
+cap "vdd" "CARRY_HIGH/G2" -13.536
+cap "CARRY_HIGH/T30" "gnd" 82.134
+cap "vdd" "CARRY_HIGH/a_723_440#" 44
+cap "CARRY_HIGH/VDD" "vdd" 284.82
+cap "gnd" "CARRY_HIGH/T35" 44.32
+cap "CARRY_HIGH/G2" "gnd" 27.945
+cap "gnd" "CARRY_HIGH/a_723_440#" 29.28
+cap "CARRY_HIGH/a_684_440#" "vdd" 44
+cap "CARRY_HIGH/VDD" "gnd" 481.109
+cap "vdd" "CARRY_HIGH/a_684_440#" -37.26
+cap "vdd" "CARRY_HIGH/a_723_440#" 81.372
+cap "CARRY_HIGH/T30" "vdd" 117.821
+cap "CARRY_HIGH/a_684_440#" "gnd" 29.28
+cap "vdd" "CARRY_HIGH/T35" 100.852
+cap "CARRY_HIGH/a_684_440#" "gnd" -18.63
+cap "gnd" "CARRY_HIGH/T36" 11.08
+cap "CARRY_HIGH/a_816_440#" "vdd" 78.937
+cap "CARRY_HIGH/a_855_440#" "gnd" 26.592
+cap "gnd" "CARRY_HIGH/T32" 82.134
+cap "CARRY_HIGH/a_816_440#" "gnd" 24.376
+cap "CARRY_HIGH/VDD" "vdd" 298.71
+cap "CARRY_HIGH/a_816_440#" "vdd" 44
+cap "CARRY_HIGH/VDD" "gnd" 430.021
+cap "CARRY_HIGH/T35" "gnd" 82.134
+cap "vdd" "CARRY_HIGH/T35" 117.821
+cap "CARRY_HIGH/a_816_440#" "gnd" 29.28
+cap "CARRY_HIGH/T35" "gnd" 82.134
+cap "vdd" "CARRY_HIGH/T36" 12.175
+cap "vdd" "CARRY_HIGH/a_855_440#" 81.372
+cap "vdd" "CARRY_HIGH/T32" 117.821
+cap "CARRY_HIGH/T34" "sum4" 151.243
+cap "CARRY_HIGH/a_855_440#" "gnd" 29.28
+cap "CARRY_HIGH/T34" "sum6" 151.243
+cap "CARRY_HIGH/VDD" "vdd" 231.49
+cap "CARRY_HIGH/T36" "gnd" 143.4
+cap "CARRY_HIGH/a_987_440#" "gnd" 15.512
+cap "CARRY_HIGH/T34" "vdd" 117.821
+cap "CARRY_HIGH/VDD" "gnd" 353.457
+cap "CARRY_HIGH/a_948_440#" "vdd" 78.937
+cap "CARRY_HIGH/T34" "gnd" 82.134
+cap "CARRY_HIGH/a_948_440#" "gnd" 24.376
+cap "sum4" "CARRY_HIGH/T36" 621.213
+cap "CARRY_HIGH/T36" "sum6" 151.243
+cap "CARRY_HIGH/a_855_440#" "vdd" 44
+cap "CARRY_HIGH/VDD" "sum4" 48.9918
+cap "CARRY_HIGH/VDD" "sum6" 76.1652
+cap "CARRY_HIGH/T36" "vdd" 137.741
+cap "CARRY_HIGH/a_987_440#" "vdd" 31.241
+subcap "c7" -882.26
+cap "CARRY_HIGH/a_987_440#" "gnd" -7.55
+cap "vdd" "CARRY_HIGH/a_948_440#" 44
+cap "CARRY_HIGH/a_987_440#" "vdd" -46.529
+cap "CARRY_HIGH/VDD" "CARRY_HIGH/C3" 75.922
+cap "gnd" "CARRY_HIGH/a_987_440#" 29.28
+cap "CARRY_HIGH/VDD" "gnd" 446.851
+cap "CARRY_HIGH/C3" "gnd" 44.32
+cap "vdd" "CARRY_HIGH/a_987_440#" 44
+cap "CARRY_HIGH/VDD" "vdd" 279.31
+cap "vdd" "CARRY_HIGH/C3" 100.852
+cap "gnd" "CARRY_HIGH/a_948_440#" 29.28
+cap "vdd" "CAPTURE_COUT/VDD" 142.13
+cap "CAPTURE_COUT/VDD" "CAPTURE_COUT/VDD" 26.546
+cap "sum5" "CAPTURE_COUT/VDD" 5.05
+cap "sum5" "CAPTURE_COUT/VDD" 5.5448
+subcap "load_cout" -29.4084
+cap "CAPTURE_COUT/VDD" "sum7" 8.3468
+cap "sum7" "LOAD_COUT/GND" 34.2562
+cap "LOAD_COUT/IN" "LOAD_COUT/OUT" 45.684
+cap "sum7" "LOAD_COUT/OUT" 0.934
+cap "sum7" "CAPTURE_COUT/VDD" 5.05
+cap "LOAD_COUT/VDD" "sum7" 12.98
+cap "LOAD_COUT/IN" "LOAD_COUT/GND" 86.448
+subcap "load_cout" -39.2112
+cap "cout_high" "CAPTURE_COUT/VDD" 10.5948
+cap "CARRY_LOW/VDD" "vdd" 93.312
+cap "vdd" "CARRY_LOW/P0" 93.312
+cap "CARRY_LOW/GND" "vdd" 93.312
+cap "vdd" "CARRY_LOW/VDD" 93.312
+cap "vdd" "CARRY_LOW/P0" 93.312
+cap "vdd" "CARRY_LOW/GND" 93.312
+cap "CARRY_LOW/G0" "vdd" 93.312
+cap "CARRY_LOW/G1" "vdd" 412.085
+cap "CARRY_LOW/P0" "vdd" -21.87
+cap "CARRY_LOW/G1" "vdd" 93.312
+cap "vdd" "CARRY_LOW/P1" 93.312
+cap "CARRY_LOW/P0" "vdd" -21.87
+cap "vdd" "CARRY_LOW/G3" 21.7728
+cap "CARRY_LOW/G2" "vdd" 248.573
+cap "vdd" "CARRY_LOW/P1" 93.312
+cap "CARRY_LOW/P3" "vdd" 93.312
+cap "vdd" "CARRY_LOW/CIN" 21.7728
+cap "vdd" "CARRY_LOW/G3" 93.312
+cap "CARRY_LOW/G2" "vdd" 93.312
+cap "CARRY_LOW/P3" "vdd" 93.312
+cap "vdd" "CARRY_LOW/CIN" 143.87
+cap "vdd" "CARRY_LOW/P2" 93.312
+cap "CARRY_LOW/G0" "vdd" 93.312
+cap "vdd" "CARRY_LOW/P2" 93.312
+cap "CARRY_LOW/G2" "vdd" 630
+cap "CARRY_LOW/CIN" "vdd" 270.45
+cap "vdd" "CARRY_LOW/G1" 341.298
+cap "vdd" "CARRY_LOW/CIN" 355.5
+cap "vdd" "CARRY_LOW/G2" 630
+cap "CARRY_LOW/T30" "vdd" 707.742
+cap "CARRY_LOW/T30" "vdd" 646.2
+cap "CARRY_LOW/G2" "vdd" 630
+cap "vdd" "CARRY_LOW/CIN" 355.5
+cap "vdd" "CARRY_LOW/CIN" 355.5
+cap "vdd" "CARRY_LOW/G2" 630
+cap "vdd" "CARRY_LOW/T30" 646.2
+cap "vdd" "CARRY_LOW/CIN" 8.748
+cap "vdd" "CARRY_LOW/CIN" 242.379
+cap "vdd" "CARRY_LOW/G2" 630
+cap "vdd" "CARRY_LOW/T30" 646.2
+cap "vdd" "CARRY_LOW/CIN" -168.91
+cap "vdd" "CARRY_LOW/G2" 562.99
+cap "vdd" "CARRY_LOW/T30" 589.5
+cap "vdd" "CARRY_LOW/CIN" -24.0084
+cap "CARRY_LOW/T30" "vdd" -24.21
+cap "CARRY_LOW/T40" "sum2" 13.38
+cap "sum0" "CARRY_LOW/GND" 35.0932
+cap "sum0" "CARRY_LOW/T47" 17.4616
+cap "CARRY_LOW/GND" "sum2" 35.8572
+cap "sum2" "CARRY_LOW/a_943_690#" 7.546
+cap "CARRY_AND/VDD" "vdd" 100.19
+cap "MODE_INV/VDD" "MODE_INV/VDD" -23.628
+cap "CARRY_LOW/a_1207_690#" "sum1" 13.38
+cap "sum1" "CARRY_LOW/a_1243_690#" 6.3
+cap "sum1" "CARRY_LOW/GND" 37.1032
+cap "CARRY_AND/VDD" "CARRY_AND/VDD" 13.954
+cap "sum3" "CARRY_LOW/GND" 42.8352
+cap "cin_high" "CARRY_AND/VDD" 80.46
+cap "cin_high" "CARRY_AND/Y" 61.857
+cap "cout_low" "CARRY_LOW/GND" 19.6232
+cap "sum3" "CARRY_LOW/GND" -12.609
+cap "CARRY_HIGH/GND" "vdd" 93.312
+cap "CARRY_HIGH/VDD" "vdd" 93.312
+cap "CARRY_HIGH/P1" "vdd" 93.312
+cap "CARRY_HIGH/P3" "vdd" 93.312
+cap "CARRY_HIGH/G1" "vdd" 271.505
+cap "CARRY_HIGH/P2" "vdd" 93.312
+cap "CARRY_HIGH/P0" "vdd" 93.312
+cap "CARRY_HIGH/G2" "vdd" 122.573
+cap "CARRY_HIGH/G3" "vdd" 1.1664
+cap "CARRY_HIGH/G0" "vdd" 93.312
+cap "vdd" "CARRY_HIGH/G3" -20.7036
+cap "vdd" "CARRY_HIGH/CIN" 21.7728
+cap "vdd" "CARRY_HIGH/G2" 630
+cap "vdd" "CARRY_HIGH/G1" 481.878
+cap "CARRY_HIGH/G2" "vdd" 630
+cap "CARRY_HIGH/T30" "vdd" 567.162
+cap "vdd" "CARRY_HIGH/G2" 630
+cap "CARRY_HIGH/T30" "vdd" 646.2
+cap "CARRY_HIGH/T30" "vdd" 646.2
+cap "CARRY_HIGH/G2" "vdd" 630
+cap "vdd" "CARRY_HIGH/T30" 646.2
+cap "CARRY_HIGH/G2" "vdd" 630
+cap "CARRY_HIGH/T30" "vdd" 646.2
+cap "CARRY_HIGH/G2" "vdd" 627.862
+cap "CARRY_HIGH/CIN" "vdd" 21.1896
+cap "CARRY_HIGH/G2" "vdd" 24.678
+cap "CARRY_HIGH/T30" "vdd" 116.37
+cap "sum6" "CARRY_HIGH/T40" 13.38
+cap "CARRY_HIGH/GND" "sum4" 35.0932
+cap "CARRY_HIGH/T47" "sum4" 17.4616
+cap "CARRY_HIGH/GND" "sum6" 35.8572
+cap "sum6" "CARRY_HIGH/a_943_690#" 7.546
+cap "CARRY_HIGH/a_1207_690#" "sum5" 10.038
+cap "CARRY_HIGH/GND" "sum5" 33.3652
+cap "CARRY_HIGH/T44" "sum5" 7.98
+cap "sum7" "LOAD_COUT/VDD" 25.8192
+cap "CARRY_HIGH/GND" "sum7" 28.6952
+cap "CARRY_HIGH/a_1375_690#" "sum7" 17.584
+cap "CARRY_HIGH/GND" "cout_high" 150.033
+cap "CARRY_LOW/a_943_690#" "sum2" 17.674
+cap "CARRY_LOW/a_904_690#" "sum2" 81.8424
+cap "CARRY_LOW/VDD" "sum2" 14.44
+cap "CARRY_LOW/GND" "sum0" 30.492
+cap "sum2" "CARRY_LOW/VDD" 7.22
+cap "CARRY_LOW/a_943_690#" "sum0" 81.8424
+cap "CARRY_LOW/a_904_690#" "sum0" 81.8424
+cap "sum0" "CARRY_LOW/VDD" 36.1
+cap "CARRY_LOW/T47" "sum0" 19.2788
+cap "sum0" "CARRY_LOW/VDD" 27.466
+cap "CARRY_LOW/GND" "sum2" 3.234
+cap "CARRY_LOW/GND" "sum2" 34.156
+cap "CARRY_LOW/T40" "sum2" 87.2692
+cap "sum1" "CARRY_LOW/a_1243_690#" 2.7
+cap "sum1" "CARRY_LOW/GND" 3.768
+cap "sum1" "CARRY_LOW/T49" 29.1324
+cap "sum1" "CARRY_LOW/a_1207_690#" 152.642
+cap "sum1" "CARRY_LOW/GND" 33.146
+cap "sum1" "CARRY_LOW/VDD" 21.352
+cap "sum1" "CARRY_LOW/VDD" 9.14
+cap "CARRY_LOW/C4" "sum3" 13.8324
+cap "CARRY_LOW/GND" "sum3" 50.5
+cap "CARRY_LOW/VDD" "sum3" 44.44
+cap "sum3" "CARRY_LOW/C4" -4.203
+cap "CARRY_LOW/GND" "CARRY_LOW/C4" 20.45
+cap "CARRY_LOW/VDD" "CARRY_LOW/C4" 75.922
+cap "sum6" "CARRY_HIGH/VDD" 14.44
+cap "sum4" "CARRY_HIGH/VDD" 36.1
+cap "sum6" "CARRY_HIGH/GND" 3.234
+cap "CARRY_HIGH/VDD" "sum6" 7.22
+cap "sum6" "CARRY_HIGH/a_943_690#" 17.674
+cap "sum4" "CARRY_HIGH/VDD" 27.466
+cap "sum4" "CARRY_HIGH/a_943_690#" 81.8424
+cap "CARRY_HIGH/a_904_690#" "sum6" 81.8424
+cap "sum4" "CARRY_HIGH/T47" 19.2788
+cap "CARRY_HIGH/a_904_690#" "sum4" 81.8424
+cap "CARRY_HIGH/T40" "sum6" 87.2692
+cap "sum6" "CARRY_HIGH/GND" 34.156
+cap "sum4" "CARRY_HIGH/GND" 30.492
+cap "CARRY_HIGH/GND" "sum5" 33.361
+cap "CARRY_HIGH/T44" "sum5" 359.257
+cap "CARRY_HIGH/GND" "sum5" 2.166
+cap "sum5" "CARRY_HIGH/VDD" 4.57
+cap "CARRY_HIGH/a_1207_690#" "sum5" 25.862
+cap "CARRY_HIGH/a_1168_690#" "sum5" 81.8424
+cap "CARRY_HIGH/C4" "sum7" 99.7754
+cap "sum7" "CARRY_HIGH/GND" 22.834
+cap "CARRY_HIGH/VDD" "sum7" 7.212
+cap "CARRY_HIGH/a_1375_690#" "sum7" 7.536
+cap "CARRY_HIGH/a_1339_690#" "sum7" 92.9316
+cap "CARRY_HIGH/C4" "CARRY_HIGH/VDD" 75.922
+cap "CARRY_HIGH/GND" "CARRY_HIGH/C4" 20.45
+cap "sum2" "CARRY_LOW/VDD" 6.498
+cap "CARRY_LOW/T44" "sum0" 151.243
+cap "CARRY_LOW/T46" "sum2" 151.243
+cap "sum0" "CARRY_LOW/VDD" 19.9604
+cap "CARRY_LOW/T42" "sum0" 151.243
+cap "sum0" "CARRY_LOW/VDD" 7.262
+cap "CARRY_LOW/T46" "sum0" 151.243
+cap "CARRY_LOW/T44" "sum2" 151.243
+cap "CARRY_LOW/T40" "sum2" 144.05
+cap "sum2" "CARRY_LOW/VDD" 7.472
+cap "CARRY_LOW/T42" "sum2" 151.243
+cap "sum1" "CARRY_LOW/a_1207_690#" 2.02
+cap "sum1" "CARRY_LOW/VDD" 8.898
+cap "sum1" "CARRY_LOW/VDD" 16.5752
+cap "sum1" "CARRY_LOW/T46" 151.243
+cap "sum3" "CARRY_LOW/VDD" 25.6652
+cap "sum3" "CARRY_LOW/VDD" -12.609
+cap "sum6" "CARRY_HIGH/T40" 144.05
+cap "sum6" "CARRY_HIGH/T44" 151.243
+cap "sum6" "CARRY_HIGH/T42" 151.243
+cap "sum6" "CARRY_HIGH/T46" 151.243
+cap "sum6" "CARRY_HIGH/VDD" 7.472
+cap "sum6" "CARRY_HIGH/VDD" 6.498
+cap "CARRY_HIGH/T46" "sum4" 151.243
+cap "CARRY_HIGH/T44" "sum4" 151.243
+cap "CARRY_HIGH/T42" "sum4" 151.243
+cap "CARRY_HIGH/VDD" "sum4" 19.9604
+cap "CARRY_HIGH/VDD" "sum4" 7.262
+cap "CARRY_HIGH/VDD" "sum5" 6.7704
+cap "sum5" "CARRY_HIGH/T46" 151.243
+cap "sum5" "CARRY_HIGH/T44" 416.34
+cap "CARRY_HIGH/VDD" "sum5" 4.113
+cap "sum7" "CARRY_HIGH/VDD" 9.09
+cap "sum7" "CARRY_HIGH/VDD" 16.5752
+cap "CARRY_LOW/T40" "sum2" 75.6216
+cap "sum6" "CARRY_HIGH/T40" 75.6216
+cap "gnd" "CAPTURE_S0/GND" 179.389
+cap "gnd" "CAPTURE_S0/CLK" 12.88
+cap "CAPTURE_S0/GND" "CAPTURE_S0/CLK" 7.392
+subcap "sum0" -5044.22
+cap "CAPTURE_S0/CLK" "gnd" -21.32
+cap "CAPTURE_S0/CLK_BAR" "gnd" 84.7862
+cap "CAPTURE_S0/GND" "gnd" 94.23
+cap "CAPTURE_S0/D" "CAPTURE_S0/CLK" 12.528
+cap "CAPTURE_S0/D" "CAPTURE_S0/M_IN" 1.07
+cap "gnd" "CAPTURE_S0/GND" 248.61
+cap "gnd" "CAPTURE_S0/D" 47.2482
+cap "gnd" "CAPTURE_S0/M_BAR" 80.2082
+cap "gnd" "CAPTURE_S0/M_IN" 47.2482
+cap "CAPTURE_S0/CLK_BAR" "CAPTURE_S0/D" 64.9632
+cap "CAPTURE_S0/GND" "CAPTURE_S0/GND" -18.036
+cap "gnd" "CAPTURE_S0/M" 6.867
+cap "CAPTURE_S0/GND" "CAPTURE_S0/D" 90.206
+cap "CAPTURE_S0/D" "CAPTURE_S0/M_BAR" 495.245
+cap "CAPTURE_S0/M_IN" "CAPTURE_S0/D" 81.8424
+cap "gnd" "CAPTURE_S0/M_IN" 32.96
+cap "CAPTURE_S0/M_IN" "gnd" 46.4512
+cap "CAPTURE_S0/GND" "gnd" 171.592
+cap "sum0" "CAPTURE_S0/CLK" 92.0276
+cap "CAPTURE_S0/S_IN" "gnd" 47.2482
+cap "CAPTURE_S0/M" "sum0" 535.961
+cap "CAPTURE_S0/S_IN" "gnd" 32.96
+cap "CAPTURE_S0/Q_BAR" "gnd" 13.734
+cap "sum0" "CAPTURE_S0/GND" 16.5752
+cap "CAPTURE_S0/M" "gnd" 48.5004
+cap "CAPTURE_S0/CLK" "gnd" 48.67
+cap "CAPTURE_S0/M_IN" "sum0" 26.6004
+cap "CAPTURE_S0/GND" "sum0" 32.633
+cap "CAPTURE_S0/GND" "gnd" 282.522
+cap "sum0" "CAPTURE_S0/S_IN" 81.8424
+cap "sum0" "CAPTURE_S0/Q_BAR" 230.453
+subcap "m1_363_1841#" -281.068
+cap "CAPTURE_S0/CLK_BAR" "gnd" 32.96
+cap "CAPTURE_S0/GND" "gnd" 121.114
+cap "gnd" "CAPTURE_S0/Q_BAR" 32.96
+cap "gnd" "CAPTURE_S0/Q" 52.647
+cap "gnd" "CAPTURE_S0/S_IN" 49.5372
+subcap "sum1" -5316.43
+cap "CAPTURE_S1/GND" "CAPTURE_S1/D" 71.13
+cap "CAPTURE_S1/D" "gnd" 47.2482
+cap "CAPTURE_S1/CLK" "CAPTURE_S1/D" 12.528
+cap "CAPTURE_S1/CLK_BAR" "gnd" 84.7862
+cap "CAPTURE_S1/CLK_BAR" "CAPTURE_S1/D" 64.9632
+cap "CAPTURE_S1/M_IN" "gnd" 9.156
+cap "CAPTURE_S1/GND" "gnd" 305.564
+cap "CAPTURE_S1/CLK" "CAPTURE_S1/GND" 6.006
+cap "CAPTURE_S1/CLK" "gnd" 32.96
+cap "CAPTURE_S1/M_IN" "sum1" 101.048
+cap "gnd" "CAPTURE_S1/M_IN" 44.9592
+cap "CAPTURE_S1/M_IN" "gnd" 32.96
+cap "CAPTURE_S1/GND" "sum1" 22.391
+cap "gnd" "CAPTURE_S1/CLK" 32.96
+cap "gnd" "CAPTURE_S1/GND" 94.23
+cap "gnd" "CAPTURE_S1/M" 94.4964
+cap "CAPTURE_S1/GND" "sum1" 16.5752
+cap "CAPTURE_S1/M_IN" "gnd" -22.1498
+cap "CAPTURE_S1/GND" "gnd" 226.925
+cap "CAPTURE_S1/M_BAR" "gnd" 80.2082
+cap "CAPTURE_S1/Q_BAR" "gnd" 60.428
+cap "CAPTURE_S1/M" "gnd" -21.237
+cap "CAPTURE_S1/CLK" "gnd" 32.96
+cap "gnd" "CAPTURE_S1/S_IN" 47.2482
+cap "CAPTURE_S1/S_IN" "gnd" 30.6938
+cap "CAPTURE_S1/CLK_BAR" "gnd" 32.96
+cap "gnd" "CAPTURE_S1/Q" 52.647
+cap "CAPTURE_S1/GND" "gnd" 326.821
+cap "gnd" "CAPTURE_S1/S_IN" 32.96
+cap "CAPTURE_S1/GND" "CAPTURE_S2/CLK" 5.313
+cap "CAPTURE_S1/S_IN" "gnd" -48.1166
+cap "gnd" "CAPTURE_S1/GND" 120.585
+cap "CAPTURE_S1/S_IN" "CAPTURE_S1/GND" -1.42109e-14
+subcap "sum2" -1878.75
+cap "CAPTURE_S2/D" "gnd" 47.2482
+cap "CAPTURE_S2/GND" "gnd" 293.761
+cap "CAPTURE_S2/D" "CAPTURE_S2/CLK_BAR" 64.9632
+cap "CAPTURE_S2/M_IN" "gnd" 47.2482
+cap "gnd" "CAPTURE_S2/M_BAR" 47.2482
+cap "CAPTURE_S2/CLK" "gnd" 32.96
+cap "CAPTURE_S2/M_IN" "gnd" 32.96
+cap "CAPTURE_S2/D" "CAPTURE_S2/CLK" 12.528
+cap "CAPTURE_S2/D" "CAPTURE_S2/M_IN" 81.8424
+cap "CAPTURE_S2/D" "CAPTURE_S2/GND" 87.808
+cap "CAPTURE_S2/D" "CAPTURE_S2/M_BAR" 318.875
+cap "CAPTURE_S2/GND" "CAPTURE_S2/CLK" 47.442
+cap "gnd" "CAPTURE_S2/CLK_BAR" 84.7862
+cap "CAPTURE_S2/D" "CAPTURE_S2/M_IN" 1.07
+cap "CAPTURE_S2/GND" "sum3" 33.705
+cap "gnd" "CAPTURE_S2/GND" -12.081
+cap "CAPTURE_S2/Q_BAR" "sum3" 230.582
+cap "sum2" "CAPTURE_S2/GND" 16.5752
+cap "gnd" "CAPTURE_S2/M_BAR" 16.48
+cap "sum2" "CAPTURE_S2/M_BAR" 128.544
+cap "CAPTURE_S2/CLK" "gnd" 65.92
+cap "sum3" "CAPTURE_S2/S_IN" 1.07
+cap "CAPTURE_S2/GND" "gnd" 217.605
+cap "gnd" "CAPTURE_S2/Q_BAR" 27.468
+cap "sum2" "CAPTURE_S2/GND" 18.32
+cap "gnd" "CAPTURE_S2/S_IN" 32.96
+cap "CAPTURE_S2/M" "sum3" 12.56
+cap "CAPTURE_S2/S_IN" "sum3" 81.8424
+cap "CAPTURE_S2/GND" "sum3" 17.9192
+cap "gnd" "CAPTURE_S2/M_IN" 44.9592
+cap "CAPTURE_S2/M" "gnd" 85.3404
+cap "gnd" "CAPTURE_S2/S_IN" 47.2482
+cap "CAPTURE_S2/CLK" "sum3" 65.4302
+cap "CAPTURE_S2/M" "sum2" 8.06
+subcap "m1_1075_1841#" -270.959
+cap "CAPTURE_S2/S_IN" "sum3" 81.8424
+cap "CAPTURE_S2/GND" "gnd" 216.76
+cap "CAPTURE_S2/GND" "sum3" 22.53
+cap "gnd" "CAPTURE_S2/Q" 52.647
+cap "CAPTURE_S2/Q_BAR" "gnd" 32.96
+cap "sum3" "CAPTURE_S2/Q" 71.4324
+cap "CAPTURE_S2/Q_BAR" "sum3" 210.578
+cap "gnd" "CAPTURE_S2/CLK_BAR" 32.96
+cap "sum3" "CAPTURE_S2/CLK_BAR" 64.9632
+cap "CAPTURE_S2/S_IN" "gnd" 49.5372
+subcap "sum3" -4167.66
+cap "gnd" "CAPTURE_S3/CLK" 32.96
+cap "CAPTURE_S3/D" "CAPTURE_S3/CLK_BAR" 81.8424
+cap "CAPTURE_S3/GND" "CAPTURE_S3/D" 106.65
+cap "CAPTURE_S3/D" "CAPTURE_S3/CLK" 17.092
+cap "CAPTURE_S3/GND" "CAPTURE_S3/CLK" 6.006
+cap "CAPTURE_S3/CLK_BAR" "gnd" 51.8262
+cap "CAPTURE_S3/GND" "gnd" 275.784
+cap "CAPTURE_S3/D" "gnd" 33.5142
+subcap "sum3" -4124.92
+cap "CAPTURE_S3/M_IN" "CAPTURE_S3/GND" 47.2482
+cap "CAPTURE_S3/M" "CAPTURE_S3/GND" 51.8262
+cap "CAPTURE_S3/M_IN" "CAPTURE_S3/GND" 32.96
+cap "CAPTURE_S3/M_BAR" "CAPTURE_S3/GND" 83.1922
+cap "CAPTURE_S3/GND" "CAPTURE_S3/GND" 179.189
+cap "CAPTURE_S3/CLK" "CAPTURE_S3/GND" 32.96
+cap "CAPTURE_S3/CLK_BAR" "CAPTURE_S3/GND" 32.96
+cap "CAPTURE_S3/GND" "CAPTURE_S3/M_BAR" 1.13687e-13
+cap "CAPTURE_S3/M_IN" "CAPTURE_S3/GND" 44.9592
+cap "CAPTURE_S3/D" "CAPTURE_S3/GND" -59.976
+cap "gnd" "CAPTURE_S3/S_IN" 32.96
+cap "gnd" "CAPTURE_S3/GND" 223.695
+cap "gnd" "CAPTURE_S3/Q" 52.647
+cap "gnd" "CAPTURE_S3/Q_BAR" 32.96
+cap "CAPTURE_S3/Q_BAR" "gnd" 27.468
+cap "CAPTURE_S3/GND" "gnd" 103.386
+cap "CAPTURE_S3/S_IN" "gnd" 47.2482
+cap "gnd" "CAPTURE_S3/M" 21.4332
+cap "CAPTURE_S3/CLK_BAR" "gnd" 11.08
+cap "CAPTURE_S3/CLK" "gnd" 32.96
+cap "CAPTURE_S3/GND" "gnd" 64.62
+cap "CAPTURE_S3/S_IN" "gnd" 49.5372
+cap "gnd" "CAPTURE_S3/CLK_BAR" -19.52
+cap "gnd" "CAPTURE_S4/GND" 47.9
+cap "CAPTURE_S4/CLK" "CAPTURE_S4/GND" 3.234
+subcap "sum4" -5167.88
+cap "CAPTURE_S4/CLK" "CAPTURE_S4/GND" 2.079
+cap "CAPTURE_S4/D" "gnd" 47.2482
+cap "CAPTURE_S4/M_IN" "gnd" 32.96
+cap "gnd" "CAPTURE_S4/M_IN" 47.2482
+cap "CAPTURE_S4/GND" "gnd" 352.136
+cap "CAPTURE_S4/D" "CAPTURE_S4/CLK_BAR" 64.9632
+cap "CAPTURE_S4/CLK" "gnd" 32.96
+cap "CAPTURE_S4/D" "CAPTURE_S4/M_BAR" 237.443
+cap "CAPTURE_S4/D" "CAPTURE_S4/M_IN" 1.07
+cap "gnd" "CAPTURE_S4/CLK_BAR" 84.7862
+cap "CAPTURE_S4/D" "CAPTURE_S4/M_IN" 81.8424
+cap "CAPTURE_S4/D" "CAPTURE_S4/GND" 85.392
+cap "CAPTURE_S4/M_BAR" "gnd" 47.2482
+cap "CAPTURE_S4/D" "CAPTURE_S4/CLK" 12.528
+cap "CAPTURE_S4/M_IN" "CAPTURE_S4/GND" 46.4512
+cap "CAPTURE_S4/M" "CAPTURE_S4/GND" 86.6214
+cap "sum4" "CAPTURE_S4/GND" 26.986
+cap "sum4" "CAPTURE_S4/CLK" 27.0644
+cap "sum4" "CAPTURE_S4/M_IN" 26.6004
+cap "sum4" "CAPTURE_S4/M" 536.11
+cap "CAPTURE_S4/M_BAR" "CAPTURE_S4/GND" 32.96
+cap "sum4" "CAPTURE_S4/M_BAR" 180.041
+cap "CAPTURE_S4/S_IN" "CAPTURE_S4/GND" 47.2482
+cap "CAPTURE_S4/GND" "CAPTURE_S4/GND" 137.398
+cap "CAPTURE_S4/CLK" "CAPTURE_S4/GND" 48.67
+cap "sum4" "CAPTURE_S4/GND" 16.5752
+cap "CAPTURE_S4/Q_BAR" "CAPTURE_S4/GND" 22.89
+subcap "m1_2083_1841#" -270.959
+cap "CAPTURE_S4/Q_BAR" "gnd" 18.908
+cap "CAPTURE_S4/S_IN" "gnd" 49.5372
+cap "CAPTURE_S4/CLK_BAR" "gnd" 32.96
+cap "CAPTURE_S4/Q" "gnd" 52.647
+cap "CAPTURE_S4/GND" "gnd" 282.856
+cap "CAPTURE_S4/S_IN" "gnd" 32.96
+subcap "sum5" -5026.37
+cap "gnd" "CAPTURE_S5/CLK_BAR" 51.8262
+cap "gnd" "CAPTURE_S5/GND" 255.584
+cap "CAPTURE_S5/CLK" "CAPTURE_S5/GND" 6.006
+cap "gnd" "CAPTURE_S5/CLK" 32.96
+subcap "sum5" -4971.29
+cap "CAPTURE_S5/CLK_BAR" "gnd" 32.96
+cap "CAPTURE_S5/GND" "gnd" 226.925
+cap "CAPTURE_S5/D" "CAPTURE_S5/GND" 16.5752
+cap "CAPTURE_S5/D" "CAPTURE_S5/M_IN" 101.048
+cap "CAPTURE_S5/M_IN" "gnd" 32.96
+cap "CAPTURE_S5/M" "gnd" 47.2482
+cap "CAPTURE_S5/D" "CAPTURE_S5/CLK_BAR" 64.9632
+cap "CAPTURE_S5/GND" "gnd" 94.23
+cap "CAPTURE_S5/M_IN" "gnd" 24.2662
+cap "CAPTURE_S5/CLK" "CAPTURE_S5/D" 12.528
+cap "CAPTURE_S5/GND" "CAPTURE_S5/D" 95.6
+cap "CAPTURE_S5/M_BAR" "gnd" 80.2082
+cap "gnd" "CAPTURE_S5/M_IN" 35.8032
+cap "CAPTURE_S5/D" "gnd" 47.2482
+cap "gnd" "CAPTURE_S5/GND" 103.386
+cap "CAPTURE_S5/GND" "gnd" 223.435
+cap "CAPTURE_S5/S_IN" "gnd" 47.2482
+cap "CAPTURE_S5/Q_BAR" "gnd" 60.428
+cap "gnd" "CAPTURE_S5/M" 63.2712
+cap "CAPTURE_S5/M_IN" "gnd" -28.104
+cap "CAPTURE_S5/S_IN" "gnd" 32.96
+cap "CAPTURE_S5/CLK" "gnd" 65.92
+cap "CAPTURE_S5/Q" "gnd" 36.624
+subcap "m1_2439_1841#" -31.3284
+cap "gnd" "CAPTURE_S5/CLK_BAR" 32.96
+cap "gnd" "CAPTURE_S5/GND" 84.56
+cap "CAPTURE_S5/GND" "CAPTURE_S5/S_IN" 2.84217e-14
+cap "gnd" "CAPTURE_S5/S_IN" 49.5372
+cap "gnd" "CAPTURE_S5/Q" -2.607
+subcap "sum6" -1849.33
+cap "CAPTURE_S6/D" "gnd" 47.2482
+cap "CAPTURE_S6/GND" "gnd" 382.019
+cap "CAPTURE_S6/CLK_BAR" "gnd" 84.7862
+cap "CAPTURE_S6/CLK" "gnd" 32.96
+cap "CAPTURE_S6/D" "CAPTURE_S6/GND" 82.674
+cap "gnd" "CAPTURE_S6/M_IN" 47.2482
+cap "CAPTURE_S6/CLK_BAR" "CAPTURE_S6/D" 64.9632
+cap "CAPTURE_S6/D" "CAPTURE_S6/CLK" 12.528
+cap "CAPTURE_S6/M_BAR" "gnd" 25.3915
+cap "CAPTURE_S6/D" "CAPTURE_S6/M_IN" 81.8424
+cap "CAPTURE_S6/M_BAR" "CAPTURE_S6/D" 102.222
+cap "CAPTURE_S6/CLK" "CAPTURE_S6/GND" 6.006
+cap "CAPTURE_S6/CLK" "sum7" 65.4302
+cap "CAPTURE_S6/S_IN" "sum7" 81.8424
+cap "CAPTURE_S6/M" "sum7" 12.56
+cap "CAPTURE_S6/M_IN" "gnd" 44.9592
+cap "CAPTURE_S6/GND" "sum7" 31.929
+cap "CAPTURE_S6/GND" "sum7" 16.5752
+cap "CAPTURE_S6/CLK" "gnd" 65.92
+cap "CAPTURE_S6/M_IN" "gnd" 32.96
+cap "sum6" "CAPTURE_S6/M_IN" 1.07
+cap "CAPTURE_S6/S_IN" "gnd" 47.2482
+cap "sum6" "CAPTURE_S6/M" 8.06
+cap "sum6" "CAPTURE_S6/M_BAR" 265.277
+cap "CAPTURE_S6/M" "gnd" 85.3404
+cap "CAPTURE_S6/M_BAR" "gnd" -28.6233
+cap "sum6" "CAPTURE_S6/GND" 23.454
+cap "CAPTURE_S6/GND" "gnd" 197.925
+cap "sum6" "CAPTURE_S6/GND" 16.5752
+cap "CAPTURE_S6/GND" "gnd" 94.23
+subcap "m1_2795_1841#" -270.959
+cap "gnd" "CAPTURE_S6/CLK_BAR" 32.96
+cap "CAPTURE_S6/S_IN" "gnd" 32.96
+cap "CAPTURE_S6/Q_BAR" "sum7" 518.92
+cap "CAPTURE_S6/Q_BAR" "gnd" 60.428
+cap "CAPTURE_S6/GND" "sum7" 27.729
+cap "gnd" "CAPTURE_S6/GND" 317.686
+cap "sum7" "CAPTURE_S6/Q" 71.4324
+cap "CAPTURE_S6/S_IN" "sum7" 81.8424
+cap "gnd" "CAPTURE_S6/Q" 52.647
+cap "gnd" "CAPTURE_S6/S_IN" 49.5372
+cap "sum7" "CAPTURE_S6/CLK_BAR" 64.9632
+cap "CAPTURE_S6/S_IN" "sum7" 1.07
+cap "CAPTURE_S7/CLK_BAR" "sum7" 31.2012
+cap "gnd" "CAPTURE_S7/GND" 209.429
+cap "CAPTURE_S7/GND" "sum7" 32.856
+cap "CAPTURE_S7/GND" "CAPTURE_S7/CLK" 6.006
+cap "gnd" "CAPTURE_S7/CLK" 32.96
+cap "gnd" "CAPTURE_S7/CLK_BAR" 26.8401
+cap "sum7" "CAPTURE_S7/CLK" 4.564
+subcap "sum7" -4054.24
+cap "CAPTURE_S7/GND" "CAPTURE_S7/D" 71.715
+cap "CAPTURE_S7/GND" "CAPTURE_S7/M_IN" 47.2482
+cap "CAPTURE_S7/GND" "CAPTURE_S7/GND" 188.769
+cap "CAPTURE_S7/GND" "CAPTURE_S7/M_BAR" 83.1922
+cap "CAPTURE_S7/D" "CAPTURE_S7/CLK_BAR" 2.0412
+cap "CAPTURE_S7/GND" "CAPTURE_S7/M_IN" 32.96
+cap "CAPTURE_S7/D" "CAPTURE_S7/CLK" 12.528
+cap "CAPTURE_S7/GND" "CAPTURE_S7/CLK_BAR" -60.6039
+cap "CAPTURE_S7/GND" "CAPTURE_S7/M" 47.2482
+cap "CAPTURE_S7/GND" "CAPTURE_S7/M_BAR" 1.13687e-13
+cap "CAPTURE_S7/GND" "CAPTURE_S7/D" 47.2482
+cap "CAPTURE_S7/GND" "CAPTURE_S7/CLK_BAR" 32.96
+cap "gnd" "CAPTURE_S7/CLK" 32.96
+cap "gnd" "CAPTURE_S7/GND" 103.386
+cap "gnd" "CAPTURE_S7/CLK" 32.96
+cap "CAPTURE_S7/S_IN" "gnd" 47.2482
+cap "gnd" "CAPTURE_S7/Q_BAR" 32.96
+cap "gnd" "CAPTURE_S7/Q" 9.156
+cap "gnd" "CAPTURE_S7/Q_BAR" 27.468
+cap "CAPTURE_S7/S_IN" "gnd" 32.96
+cap "CAPTURE_S7/M_IN" "gnd" 44.9592
+cap "CAPTURE_S7/M" "gnd" 63.2712
+cap "gnd" "CAPTURE_S7/GND" 230.23
+cap "CAPTURE_S7/Q" "gnd" 24.861
+cap "gnd" "CAPTURE_S7/GND" 114.86
+cap "gnd" "CAPTURE_S7/CLK_BAR" 32.96
+cap "gnd" "CAPTURE_S7/S_IN" 49.5372
+cap "CAPTURE_S0/VDD" "vdd" 69.9
+cap "CAPTURE_S0/GND" "CAPTURE_S0/CLK" 8.778
+cap "CAPTURE_S0/VDD" "clk" 67.44
+cap "CAPTURE_S0/CLK" "clk" 29.4105
+cap "CAPTURE_S0/GND" "clk" 62.91
+cap "CAPTURE_S0/GND" "clk" 116.63
+cap "clk" "CAPTURE_S0/CLK" 69.1319
+cap "CAPTURE_S0/M_IN" "clk" 360.736
+cap "clk" "CAPTURE_S0/M_BAR" 26.4816
+cap "clk" "CAPTURE_S0/M_BAR" 14.64
+cap "clk" "CAPTURE_S0/D" 58.1616
+cap "CAPTURE_S0/VDD" "CAPTURE_S0/VDD" -18.036
+cap "CAPTURE_S0/VDD" "clk" 52.69
+cap "CAPTURE_S0/VDD" "vdd" 214.37
+cap "clk" "CAPTURE_S0/CLK_BAR" 58.1616
+cap "clk" "CAPTURE_S0/S_IN" 292.818
+cap "CAPTURE_S0/M" "clk" 58.1616
+cap "vdd" "CAPTURE_S0/VDD" 106.945
+cap "clk" "CAPTURE_S0/Q_BAR" 26.4816
+cap "CAPTURE_S0/VDD" "clk" 42.72
+cap "clk" "CAPTURE_S0/M" 26.4816
+cap "CAPTURE_S0/M_IN" "clk" 119.731
+cap "clk" "CAPTURE_S0/CLK_BAR" 89.9414
+cap "CAPTURE_S0/CLK_BAR" "clk" 89.9414
+cap "CAPTURE_S0/GND" "clk" 100.385
+cap "CAPTURE_S0/VDD" "vdd" 184.731
+cap "CAPTURE_S0/GND" "clk" 65.89
+cap "clk" "CAPTURE_S0/VDD" 7
+cap "CAPTURE_S0/VDD" "CAPTURE_S0/Q" 65.874
+cap "CAPTURE_S0/S_IN" "clk" 245.119
+cap "clk" "CAPTURE_S0/CLK" 33.3414
+cap "clk" "CAPTURE_S0/Q_BAR" 14.64
+cap "clk" "CAPTURE_S0/Q" 26.4816
+cap "CAPTURE_S0/VDD" "vdd" 114.18
+cap "CAPTURE_S1/GND" "CAPTURE_S1/CLK" 119.148
+cap "CAPTURE_S1/CLK" "CAPTURE_S1/D" 58.1616
+cap "CAPTURE_S1/CLK_BAR" "CAPTURE_S1/CLK" 58.1616
+cap "CAPTURE_S1/VDD" "vdd" 172.42
+cap "CAPTURE_S1/CLK" "CAPTURE_S1/VDD" 138.126
+cap "clk" "CAPTURE_S1/M" 58.1616
+cap "clk" "CAPTURE_S1/CLK_BAR" 89.9414
+cap "CAPTURE_S1/VDD" "vdd" 214.37
+cap "CAPTURE_S1/GND" "clk" 108.99
+cap "CAPTURE_S1/M_BAR" "clk" 26.4816
+cap "CAPTURE_S1/M_IN" "clk" 524.207
+cap "CAPTURE_S1/VDD" "clk" 17.87
+cap "CAPTURE_S1/M" "clk" 26.4816
+cap "CAPTURE_S1/M_BAR" "clk" 14.64
+cap "CAPTURE_S1/CLK" "CAPTURE_S1/Q" 6.388
+cap "clk" "CAPTURE_S1/Q_BAR" 14.64
+cap "clk" "CAPTURE_S1/VDD" 10.88
+cap "clk" "CAPTURE_S1/S_IN" 525.59
+cap "clk" "CAPTURE_S1/GND" 113.325
+cap "clk" "CAPTURE_S1/Q" 26.4816
+cap "clk" "CAPTURE_S1/Q_BAR" 26.4816
+cap "clk" "CAPTURE_S1/CLK" 33.3414
+cap "CAPTURE_S1/VDD" "CAPTURE_S1/Q" 47.5012
+cap "CAPTURE_S1/S_IN" "CAPTURE_S1/Q" 6.343
+cap "clk" "CAPTURE_S1/CLK_BAR" 89.9414
+cap "CAPTURE_S1/VDD" "vdd" 200.39
+cap "CAPTURE_S1/S_IN" "CAPTURE_S1/Q" -0.231
+cap "CAPTURE_S2/CLK" "CAPTURE_S1/GND" -11.63
+cap "CAPTURE_S1/S_IN" "CAPTURE_S2/CLK" -103.394
+cap "CAPTURE_S2/CLK" "CAPTURE_S2/GND" 43.895
+cap "CAPTURE_S1/VDD" "CAPTURE_S1/Q" 64.257
+cap "CAPTURE_S2/CLK" "CAPTURE_S1/VDD" 34.336
+cap "vdd" "CAPTURE_S1/VDD" 53.6
+cap "CAPTURE_S2/GND" "CAPTURE_S2/CLK" 47.442
+cap "CAPTURE_S2/M_IN" "clk" 298.042
+cap "CAPTURE_S2/D" "clk" 58.1616
+cap "CAPTURE_S2/VDD" "vdd" 214.37
+cap "CAPTURE_S2/M_BAR" "clk" 26.4816
+cap "CAPTURE_S2/CLK" "clk" 175.042
+cap "CAPTURE_S2/CLK_BAR" "clk" 58.1616
+cap "CAPTURE_S2/GND" "clk" 114.95
+cap "CAPTURE_S2/VDD" "clk" 78.19
+cap "clk" "CAPTURE_S2/M" 26.4816
+cap "CAPTURE_S2/CLK_BAR" "clk" 89.9414
+cap "clk" "CAPTURE_S2/M_IN" 182.425
+cap "clk" "CAPTURE_S2/M_BAR" 14.64
+cap "vdd" "CAPTURE_S2/VDD" 214.37
+cap "clk" "CAPTURE_S2/Q_BAR" 26.4816
+cap "clk" "CAPTURE_S2/S_IN" 230.124
+cap "clk" "CAPTURE_S2/VDD" 42.72
+cap "CAPTURE_S2/GND" "clk" 95.855
+cap "clk" "CAPTURE_S2/CLK_BAR" 89.9414
+cap "clk" "CAPTURE_S2/M" 58.1616
+cap "CAPTURE_S2/CLK" "clk" 33.3414
+cap "CAPTURE_S2/VDD" "clk" 7
+cap "CAPTURE_S2/Q_BAR" "clk" 14.64
+cap "CAPTURE_S2/Q" "clk" 26.4816
+cap "CAPTURE_S2/Q" "CAPTURE_S2/S_IN" 6.93
+cap "CAPTURE_S2/VDD" "vdd" 128.16
+cap "CAPTURE_S2/Q" "CAPTURE_S2/CLK" 0.928
+cap "CAPTURE_S2/S_IN" "clk" 329.683
+cap "CAPTURE_S2/GND" "clk" 93.07
+cap "CAPTURE_S2/VDD" "CAPTURE_S2/Q" 135.015
+cap "CAPTURE_S2/Q_BAR" "CAPTURE_S2/Q" 4.564
+cap "CAPTURE_S3/CLK" "CAPTURE_S3/GND" 34.228
+cap "vdd" "CAPTURE_S3/VDD" 144.46
+cap "CAPTURE_S3/VDD" "CAPTURE_S3/CLK" 35.606
+cap "CAPTURE_S3/VDD" "CAPTURE_S3/VDD" 168.774
+cap "vdd" "CAPTURE_S3/VDD" 214.37
+cap "vdd" "CAPTURE_S3/VDD" 39.62
+cap "CAPTURE_S3/VDD" "CAPTURE_S3/Q" 65.874
+cap "vdd" "CAPTURE_S4/VDD" 23.3
+cap "clk" "CAPTURE_S4/VDD" 23.3
+cap "clk" "CAPTURE_S4/GND" 23.3
+cap "CAPTURE_S4/CLK" "CAPTURE_S4/GND" 4.62
+cap "CAPTURE_S4/VDD" "clk" 96.83
+cap "vdd" "CAPTURE_S4/VDD" 214.37
+cap "CAPTURE_S4/GND" "clk" 115.47
+cap "CAPTURE_S4/D" "clk" 58.1616
+cap "CAPTURE_S4/M_BAR" "clk" 26.4816
+cap "CAPTURE_S4/CLK" "clk" 175.042
+cap "CAPTURE_S4/CLK_BAR" "clk" 58.1616
+cap "CAPTURE_S4/GND" "CAPTURE_S4/CLK" 2.079
+cap "CAPTURE_S4/M_IN" "clk" 256.246
+cap "clk" "CAPTURE_S4/VDD" 42.72
+cap "clk" "CAPTURE_S4/M" 26.4816
+cap "CAPTURE_S4/CLK_BAR" "clk" 89.9414
+cap "CAPTURE_S4/GND" "clk" 109.445
+cap "clk" "CAPTURE_S4/Q_BAR" 26.4816
+cap "CAPTURE_S4/S_IN" "clk" 158.246
+cap "clk" "CAPTURE_S4/M" 58.1616
+cap "CAPTURE_S4/VDD" "CAPTURE_S4/VDD" 150.537
+cap "CAPTURE_S4/M_IN" "clk" 246.091
+cap "CAPTURE_S4/M_BAR" "clk" 14.64
+cap "clk" "CAPTURE_S4/CLK_BAR" 89.9414
+cap "CAPTURE_S4/VDD" "CAPTURE_S4/Q" 65.874
+cap "clk" "CAPTURE_S4/CLK" 33.3414
+cap "clk" "CAPTURE_S4/Q_BAR" 14.64
+cap "clk" "CAPTURE_S4/GND" 97.6
+cap "vdd" "CAPTURE_S4/VDD" 160.78
+cap "CAPTURE_S4/S_IN" "clk" 401.56
+cap "clk" "CAPTURE_S4/Q" 26.4816
+cap "clk" "CAPTURE_S4/VDD" 7
+cap "CAPTURE_S5/CLK_BAR" "CAPTURE_S5/CLK" 58.1616
+cap "CAPTURE_S5/GND" "CAPTURE_S5/CLK" 100.508
+cap "CAPTURE_S5/VDD" "CAPTURE_S5/CLK" 110.946
+cap "CAPTURE_S5/VDD" "vdd" 125.82
+cap "CAPTURE_S5/M_BAR" "clk" 14.64
+cap "CAPTURE_S5/M_BAR" "clk" 26.4816
+cap "CAPTURE_S5/M_IN" "clk" 524.207
+cap "CAPTURE_S5/M" "clk" 26.4816
+cap "CAPTURE_S5/D" "clk" 58.1616
+cap "CAPTURE_S5/VDD" "clk" 17.87
+cap "CAPTURE_S5/GND" "clk" 108.99
+cap "CAPTURE_S5/VDD" "vdd" 214.37
+cap "clk" "CAPTURE_S5/CLK" 89.9414
+cap "CAPTURE_S5/VDD" "vdd" 214.37
+cap "CAPTURE_S5/VDD" "clk" 38.06
+cap "clk" "CAPTURE_S5/M" 58.1616
+cap "clk" "CAPTURE_S5/Q" 26.4816
+cap "CAPTURE_S5/GND" "clk" 109.315
+cap "CAPTURE_S5/Q_BAR" "clk" 26.4816
+cap "clk" "CAPTURE_S5/CLK_BAR" 89.9414
+cap "CAPTURE_S5/S_IN" "clk" 418.206
+cap "clk" "CAPTURE_S5/Q_BAR" 14.64
+cap "clk" "CAPTURE_S5/CLK_BAR" 89.9414
+cap "clk" "CAPTURE_S5/GND" 11.02
+cap "CAPTURE_S5/S_IN" "clk" 75.9906
+cap "CAPTURE_S5/Q" "CAPTURE_S5/CLK" 6.388
+cap "CAPTURE_S5/VDD" "vdd" 44.28
+cap "CAPTURE_S5/Q" "CAPTURE_S5/VDD" 113.837
+cap "CAPTURE_S5/Q" "CAPTURE_S5/S_IN" 8.191
+cap "clk" "CAPTURE_S5/CLK" 33.3414
+cap "clk" "CAPTURE_S5/VDD" -11.63
+cap "CAPTURE_S6/CLK" "CAPTURE_S6/CLK_BAR" 58.1616
+cap "CAPTURE_S6/M_IN" "CAPTURE_S6/CLK" 163.471
+cap "CAPTURE_S6/M_BAR" "CAPTURE_S6/CLK" 12.168
+cap "CAPTURE_S6/CLK" "CAPTURE_S6/VDD" 142.786
+cap "CAPTURE_S6/GND" "CAPTURE_S6/CLK" 148.723
+cap "CAPTURE_S6/CLK" "CAPTURE_S6/D" 58.1616
+cap "vdd" "CAPTURE_S6/VDD" 228.34
+cap "CAPTURE_S6/M" "clk" 26.4816
+cap "clk" "CAPTURE_S6/M_BAR" -19.3464
+cap "CAPTURE_S6/CLK_BAR" "clk" 89.9414
+cap "clk" "CAPTURE_S6/S_IN" 95.5521
+cap "CAPTURE_S6/CLK_BAR" "clk" 89.9414
+cap "vdd" "CAPTURE_S6/VDD" 214.37
+cap "clk" "CAPTURE_S6/M_IN" 316.996
+cap "clk" "CAPTURE_S6/GND" 107.18
+cap "clk" "CAPTURE_S6/VDD" 42.72
+cap "CAPTURE_S6/M" "clk" 58.1616
+cap "CAPTURE_S6/M_BAR" "clk" 14.64
+cap "CAPTURE_S6/Q" "clk" 26.4816
+cap "CAPTURE_S6/Q_BAR" "clk" 26.4816
+cap "CAPTURE_S6/S_IN" "clk" 464.254
+cap "CAPTURE_S6/CLK" "CAPTURE_S6/Q" 0.928
+cap "CAPTURE_S6/VDD" "CAPTURE_S6/Q" 135.015
+cap "clk" "CAPTURE_S6/GND" 111.19
+cap "CAPTURE_S6/Q_BAR" "clk" 14.64
+cap "CAPTURE_S6/S_IN" "CAPTURE_S6/Q" 6.93
+cap "CAPTURE_S6/CLK" "clk" 33.3414
+cap "CAPTURE_S6/VDD" "clk" 7
+cap "CAPTURE_S6/Q_BAR" "CAPTURE_S6/Q" 4.564
+cap "vdd" "CAPTURE_S6/VDD" 174.76
+cap "CAPTURE_S7/VDD" "vdd" 97.86
+cap "CAPTURE_S7/GND" "CAPTURE_S7/CLK" 34.228
+cap "CAPTURE_S7/VDD" "CAPTURE_S7/CLK" 35.606
+cap "CAPTURE_S7/VDD" "CAPTURE_S7/VDD" 168.774
+cap "CAPTURE_S7/VDD" "vdd" 214.37
+cap "CAPTURE_S7/VDD" "vdd" 86.22
+cap "CAPTURE_S7/VDD" "CAPTURE_S7/Q" 65.874
+cap "LOAD_S0/GND" "gnd" 23.95
+cap "LOAD_S0/IN" "LOAD_S0/GND" 33.168
+subcap "m1_356_2046#" -1217.65
+subcap "load0" -29.4084
+cap "LOAD_S0/IN" "LOAD_S0/GND" 38.894
+cap "LOAD_S0/GND" "LOAD_S0/OUT" 51.8262
+subcap "m1_712_2046#" -1349.25
+subcap "load1" -35.4204
+cap "LOAD_S1/VDD" "s1" 4.543
+cap "LOAD_S1/OUT" "s1" 66.752
+cap "LOAD_S1/GND" "s1" 37.5622
+cap "LOAD_S1/OUT" "gnd" 36.1122
+cap "LOAD_S1/GND" "gnd" 167.896
+cap "LOAD_S1/IN" "LOAD_S1/GND" 129.661
+cap "LOAD_S1/IN" "s1" 7.404
+cap "LOAD_S1/IN" "gnd" 32.96
+subcap "m1_712_2046#" -1340.23
+subcap "load1" -63.3528
+cap "gnd" "LOAD_S1/GND" 10.11
+subcap "m1_1068_2046#" -1317.53
+subcap "load2" -29.4084
+cap "s2" "LOAD_S2/GND" 49.9052
+cap "gnd" "LOAD_S2/GND" 231.61
+cap "s2" "LOAD_S2/VDD" 25.25
+cap "LOAD_S2/IN" "LOAD_S2/GND" 62.138
+cap "LOAD_S2/IN" "s2" 4.1142
+cap "LOAD_S2/IN" "gnd" 32.96
+cap "LOAD_S2/OUT" "gnd" 51.8262
+cap "LOAD_S3/OUT" "LOAD_S3/GND" 13.734
+cap "LOAD_S3/GND" "LOAD_S3/IN" 113.012
+subcap "load3" -29.4084
+cap "LOAD_S3/GND" "LOAD_S3/GND" -9.018
+cap "LOAD_S3/GND" "s3" 4.317
+cap "LOAD_S3/OUT" "s3" 45.684
+cap "LOAD_S3/GND" "gnd" 44.94
+cap "LOAD_S3/OUT" "gnd" 0.8322
+subcap "m1_2076_2046#" -1245.49
+subcap "load4" -29.4084
+cap "LOAD_S4/GND" "LOAD_S4/OUT" 51.8262
+cap "LOAD_S4/GND" "LOAD_S4/IN" 98.834
+cap "s5" "LOAD_S5/IN" -3.068
+cap "LOAD_S5/GND" "gnd" 128.536
+cap "LOAD_S5/GND" "LOAD_S5/IN" 129.661
+subcap "m1_2432_2046#" -1370.56
+subcap "load5" -29.4084
+cap "s5" "LOAD_S5/VDD" 4.543
+cap "s5" "LOAD_S5/GND" 16.5752
+cap "s5" "LOAD_S5/IN" 7.404
+cap "LOAD_S5/GND" "gnd" 49.47
+cap "LOAD_S5/OUT" "gnd" 36.1122
+cap "LOAD_S5/GND" "gnd" -37.26
+cap "LOAD_S5/IN" "gnd" 32.96
+cap "s5" "LOAD_S5/GND" 20.987
+cap "s5" "LOAD_S5/OUT" 66.752
+subcap "m1_2788_2046#" -1300.45
+subcap "load6" -29.4084
+cap "s6" "LOAD_S6/VDD" 25.25
+cap "LOAD_S6/GND" "gnd" 231.61
+cap "LOAD_S6/IN" "s6" 4.1142
+cap "gnd" "LOAD_S6/OUT" 51.8262
+cap "LOAD_S6/GND" "s6" 49.9052
+cap "LOAD_S6/IN" "LOAD_S6/GND" 65.874
+cap "LOAD_S6/IN" "gnd" 32.96
+cap "LOAD_S7/IN" "LOAD_S7/GND" 70.032
+cap "gnd" "LOAD_S7/GND" 81.454
+subcap "load7" -29.4084
+cap "s7" "LOAD_S7/GND" 14.337
+cap "s7" "LOAD_S7/OUT" 45.684
+cap "LOAD_S7/IN" "LOAD_S7/GND" 32.96
+cap "s7" "LOAD_S7/IN" -25.6736
+cap "LOAD_S7/OUT" "LOAD_S7/GND" 51.8262
+cap "vdd" "LOAD_S0/VDD" 11.65
+subcap "s0" -1180.34
+cap "s0" "LOAD_S0/VDD" -1.868
+subcap "s0" -1208.56
+subcap "s1" -776.849
+subcap "m1_712_2124#" -217.292
+cap "s1" "LOAD_S1/OUT" 2.512
+cap "vdd" "LOAD_S1/VDD" 100.19
+cap "s1" "LOAD_S1/VDD" 29.7052
+subcap "m1_712_2124#" -1340.23
+cap "vdd" "LOAD_S1/VDD" -4.65
+subcap "s2" -758.183
+subcap "m1_1068_2124#" -46.9668
+cap "LOAD_S2/VDD" "s2" 31.7252
+cap "vdd" "LOAD_S2/VDD" 114.17
+cap "LOAD_S3/VDD" "LOAD_S3/VDD" 5.362
+subcap "s3" -881.987
+subcap "s4" -1199.47
+cap "LOAD_S5/VDD" "vdd" 67.57
+subcap "s5" -776.849
+subcap "m1_2432_2124#" -1359.19
+cap "LOAD_S5/VDD" "vdd" 27.97
+cap "LOAD_S5/VDD" "s5" 13.13
+cap "LOAD_S5/OUT" "s5" 2.512
+cap "s5" "LOAD_S5/VDD" 16.5752
+subcap "s6" -758.183
+subcap "m1_2788_2124#" -29.8884
+cap "s6" "LOAD_S6/VDD" 31.7252
+cap "vdd" "LOAD_S6/VDD" 114.17
+cap "LOAD_S7/VDD" "vdd" 39.61
+subcap "cout" -1473.11
+subcap "s7" -787.92
+merge "LOAD_S5/IN" "CAPTURE_S5/Q" -594.647 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 0 0 -380 -288 0 0 0 0
+merge "CAPTURE_S5/Q" "s5"
+merge "LOAD_S2/OUT" "load2" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "LOAD_S7/GND" "LOAD_S6/GND" -844.77 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -84 -84 0 0 36 -6 0 -16 -954 -228 0 0
+merge "LOAD_S6/GND" "LOAD_S5/GND"
+merge "LOAD_S5/GND" "LOAD_S4/GND"
+merge "LOAD_S4/GND" "LOAD_S3/GND"
+merge "LOAD_S3/GND" "LOAD_S2/GND"
+merge "LOAD_S2/GND" "LOAD_S1/GND"
+merge "LOAD_S1/GND" "LOAD_S0/GND"
+merge "LOAD_S0/GND" "CAPTURE_S7/GND"
+merge "CAPTURE_S7/GND" "CAPTURE_S5/GND"
+merge "CAPTURE_S5/GND" "CAPTURE_S4/GND"
+merge "CAPTURE_S4/GND" "CAPTURE_S3/GND"
+merge "CAPTURE_S3/GND" "CAPTURE_S2/GND"
+merge "CAPTURE_S2/GND" "CAPTURE_S1/GND"
+merge "CAPTURE_S1/GND" "CAPTURE_S0/GND"
+merge "CAPTURE_S0/GND" "LOAD_COUT/GND"
+merge "LOAD_COUT/GND" "CARRY_AND/GND"
+merge "CARRY_AND/GND" "MODE_INV/GND"
+merge "MODE_INV/GND" "CAPTURE_COUT/GND"
+merge "CAPTURE_COUT/GND" "LAUNCH_MODE/GND"
+merge "LAUNCH_MODE/GND" "SUM_HIGH/GND"
+merge "SUM_HIGH/GND" "SUM_LOW/GND"
+merge "SUM_LOW/GND" "LAUNCH_CIN/GND"
+merge "LAUNCH_CIN/GND" "CARRY_HIGH/GND"
+merge "CARRY_HIGH/GND" "CARRY_LOW/GND"
+merge "CARRY_LOW/GND" "PG7/GND"
+merge "PG7/GND" "PG6/GND"
+merge "PG6/GND" "PG5/GND"
+merge "PG5/GND" "PG4/GND"
+merge "PG4/GND" "PG3/GND"
+merge "PG3/GND" "PG2/GND"
+merge "PG2/GND" "PG1/GND"
+merge "PG1/GND" "PG0/GND"
+merge "PG0/GND" "LAUNCH_B7/GND"
+merge "LAUNCH_B7/GND" "LAUNCH_B6/GND"
+merge "LAUNCH_B6/GND" "LAUNCH_B5/GND"
+merge "LAUNCH_B5/GND" "LAUNCH_B4/GND"
+merge "LAUNCH_B4/GND" "LAUNCH_B3/GND"
+merge "LAUNCH_B3/GND" "LAUNCH_B2/GND"
+merge "LAUNCH_B2/GND" "LAUNCH_B1/GND"
+merge "LAUNCH_B1/GND" "LAUNCH_B0/GND"
+merge "LAUNCH_B0/GND" "LAUNCH_A7/GND"
+merge "LAUNCH_A7/GND" "LAUNCH_A6/GND"
+merge "LAUNCH_A6/GND" "LAUNCH_A5/GND"
+merge "LAUNCH_A5/GND" "LAUNCH_A4/GND"
+merge "LAUNCH_A4/GND" "LAUNCH_A3/GND"
+merge "LAUNCH_A3/GND" "LAUNCH_A2/GND"
+merge "LAUNCH_A2/GND" "LAUNCH_A1/GND"
+merge "LAUNCH_A1/GND" "LAUNCH_A0/GND"
+merge "LAUNCH_A0/GND" "gnd"
+merge "gnd" "m1_363_92#"
+merge "m1_363_92#" "m1_719_92#"
+merge "m1_719_92#" "m1_1075_92#"
+merge "m1_1075_92#" "m1_2083_92#"
+merge "m1_2083_92#" "m1_2439_92#"
+merge "m1_2439_92#" "m1_2795_92#"
+merge "m1_2795_92#" "m1_363_311#"
+merge "m1_363_311#" "m1_719_311#"
+merge "m1_719_311#" "m1_1075_311#"
+merge "m1_1075_311#" "m1_2083_311#"
+merge "m1_2083_311#" "m1_2439_311#"
+merge "m1_2439_311#" "m1_2795_311#"
+merge "m1_2795_311#" "m1_382_553#"
+merge "m1_382_553#" "m1_738_553#"
+merge "m1_738_553#" "m1_1094_553#"
+merge "m1_1094_553#" "m1_2102_553#"
+merge "m1_2102_553#" "m1_2458_553#"
+merge "m1_2458_553#" "m1_2814_553#"
+merge "m1_2814_553#" "m1_363_1841#"
+merge "m1_363_1841#" "m1_719_1841#"
+merge "m1_719_1841#" "m1_1075_1841#"
+merge "m1_1075_1841#" "m1_2083_1841#"
+merge "m1_2083_1841#" "CAPTURE_S6/GND"
+merge "CAPTURE_S6/GND" "m1_2439_1841#"
+merge "m1_2439_1841#" "m1_2795_1841#"
+merge "m1_2795_1841#" "m1_356_2046#"
+merge "m1_356_2046#" "m1_712_2046#"
+merge "m1_712_2046#" "m1_1068_2046#"
+merge "m1_1068_2046#" "m1_2076_2046#"
+merge "m1_2076_2046#" "m1_2432_2046#"
+merge "m1_2432_2046#" "m1_2788_2046#"
+merge "PG5/B" "LAUNCH_B5/Q" -864.393 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 0 0 0 0 -300 -200 0 0
+merge "LAUNCH_B5/Q" "rb5"
+merge "LOAD_S7/VDD" "LOAD_S6/VDD" -808.121 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -84 -84 0 0 0 0 0 0 -990 -228 0 0
+merge "LOAD_S6/VDD" "LOAD_S5/VDD"
+merge "LOAD_S5/VDD" "LOAD_S4/VDD"
+merge "LOAD_S4/VDD" "LOAD_S3/VDD"
+merge "LOAD_S3/VDD" "LOAD_S2/VDD"
+merge "LOAD_S2/VDD" "LOAD_S1/VDD"
+merge "LOAD_S1/VDD" "LOAD_S0/VDD"
+merge "LOAD_S0/VDD" "CAPTURE_S7/VDD"
+merge "CAPTURE_S7/VDD" "CAPTURE_S5/VDD"
+merge "CAPTURE_S5/VDD" "CAPTURE_S4/VDD"
+merge "CAPTURE_S4/VDD" "CAPTURE_S3/VDD"
+merge "CAPTURE_S3/VDD" "CAPTURE_S2/VDD"
+merge "CAPTURE_S2/VDD" "CAPTURE_S1/VDD"
+merge "CAPTURE_S1/VDD" "CAPTURE_S0/VDD"
+merge "CAPTURE_S0/VDD" "CARRY_HIGH/VDD"
+merge "CARRY_HIGH/VDD" "CARRY_LOW/VDD"
+merge "CARRY_LOW/VDD" "LOAD_COUT/VDD"
+merge "LOAD_COUT/VDD" "CARRY_AND/VDD"
+merge "CARRY_AND/VDD" "MODE_INV/VDD"
+merge "MODE_INV/VDD" "CAPTURE_COUT/VDD"
+merge "CAPTURE_COUT/VDD" "LAUNCH_MODE/VDD"
+merge "LAUNCH_MODE/VDD" "SUM_HIGH/VDD"
+merge "SUM_HIGH/VDD" "SUM_LOW/VDD"
+merge "SUM_LOW/VDD" "LAUNCH_CIN/VDD"
+merge "LAUNCH_CIN/VDD" "PG7/VDD"
+merge "PG7/VDD" "PG6/VDD"
+merge "PG6/VDD" "PG5/VDD"
+merge "PG5/VDD" "PG4/VDD"
+merge "PG4/VDD" "PG3/VDD"
+merge "PG3/VDD" "PG2/VDD"
+merge "PG2/VDD" "PG1/VDD"
+merge "PG1/VDD" "PG0/VDD"
+merge "PG0/VDD" "LAUNCH_B7/VDD"
+merge "LAUNCH_B7/VDD" "LAUNCH_B6/VDD"
+merge "LAUNCH_B6/VDD" "LAUNCH_B5/VDD"
+merge "LAUNCH_B5/VDD" "LAUNCH_B4/VDD"
+merge "LAUNCH_B4/VDD" "LAUNCH_B3/VDD"
+merge "LAUNCH_B3/VDD" "LAUNCH_B2/VDD"
+merge "LAUNCH_B2/VDD" "LAUNCH_B1/VDD"
+merge "LAUNCH_B1/VDD" "LAUNCH_B0/VDD"
+merge "LAUNCH_B0/VDD" "LAUNCH_A7/VDD"
+merge "LAUNCH_A7/VDD" "LAUNCH_A6/VDD"
+merge "LAUNCH_A6/VDD" "LAUNCH_A5/VDD"
+merge "LAUNCH_A5/VDD" "LAUNCH_A4/VDD"
+merge "LAUNCH_A4/VDD" "LAUNCH_A3/VDD"
+merge "LAUNCH_A3/VDD" "LAUNCH_A2/VDD"
+merge "LAUNCH_A2/VDD" "LAUNCH_A1/VDD"
+merge "LAUNCH_A1/VDD" "LAUNCH_A0/VDD"
+merge "LAUNCH_A0/VDD" "vdd"
+merge "vdd" "m1_363_230#"
+merge "m1_363_230#" "m1_719_230#"
+merge "m1_719_230#" "m1_1075_230#"
+merge "m1_1075_230#" "m1_2083_230#"
+merge "m1_2083_230#" "m1_2439_230#"
+merge "m1_2439_230#" "m1_2795_230#"
+merge "m1_2795_230#" "m1_363_449#"
+merge "m1_363_449#" "m1_719_449#"
+merge "m1_719_449#" "m1_1075_449#"
+merge "m1_1075_449#" "m1_2083_449#"
+merge "m1_2083_449#" "m1_2439_449#"
+merge "m1_2439_449#" "m1_2795_449#"
+merge "m1_2795_449#" "m1_382_667#"
+merge "m1_382_667#" "m1_738_667#"
+merge "m1_738_667#" "m1_1094_667#"
+merge "m1_1094_667#" "m1_2102_667#"
+merge "m1_2102_667#" "m1_2458_667#"
+merge "m1_2458_667#" "m1_2814_667#"
+merge "m1_2814_667#" "m1_363_1979#"
+merge "m1_363_1979#" "m1_719_1979#"
+merge "m1_719_1979#" "m1_1075_1979#"
+merge "m1_1075_1979#" "m1_2083_1979#"
+merge "m1_2083_1979#" "CAPTURE_S6/VDD"
+merge "CAPTURE_S6/VDD" "m1_2439_1979#"
+merge "m1_2439_1979#" "m1_2795_1979#"
+merge "m1_2795_1979#" "m1_356_2124#"
+merge "m1_356_2124#" "m1_712_2124#"
+merge "m1_712_2124#" "m1_1068_2124#"
+merge "m1_1068_2124#" "m1_2076_2124#"
+merge "m1_2076_2124#" "m1_2432_2124#"
+merge "m1_2432_2124#" "m1_2788_2124#"
+merge "CARRY_LOW/G2" "PG2/G" -1326.64 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 -84 -34 -558 -198 -1200 -400 0 0
+merge "PG2/G" "g2"
+merge "LAUNCH_A0/D" "a0" -185.174 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 36 0 78 -44 -72 -30 0 0 0 0
+merge "CARRY_AND/Y" "SUM_HIGH/C0" -5154.69 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -66 -40 -60 -72 -286 -327 -3252 -1118 -5286 -1774 0 0
+merge "SUM_HIGH/C0" "CARRY_HIGH/CIN"
+merge "CARRY_HIGH/CIN" "cin_high"
+merge "CAPTURE_S2/D" "SUM_LOW/S2" -1625.29 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -84 -34 -4122 -1404 -276 -187 0 0
+merge "SUM_LOW/S2" "sum2"
+merge "MODE_INV/OUT" "CARRY_AND/B" -878.903 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -48 -48 0 0 0 0 0 0 0 0 0 0
+merge "CARRY_AND/B" "mode_bar"
+merge "LAUNCH_MODE/D" "simd_mode" -274.822 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 -96 -44 -540 -186 0 0 0 0
+merge "CAPTURE_S0/D" "SUM_LOW/S0" -4944.13 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -474 -164 -4740 -1610 -4680 -1572 0 0
+merge "SUM_LOW/S0" "sum0"
+merge "LOAD_S5/OUT" "load5" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "SUM_HIGH/P2" "CARRY_HIGH/P2" -1202.4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -72 -48 -24 -26 -400 -506 -432 -222 0 0
+merge "CARRY_HIGH/P2" "PG6/P"
+merge "PG6/P" "p6"
+merge "CAPTURE_S7/CLK" "CAPTURE_S6/CLK" -43919.4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1074 -648 -264 -136 -9219 -3784 -46595 -15094 0 0
+merge "CAPTURE_S6/CLK" "CAPTURE_S5/CLK"
+merge "CAPTURE_S5/CLK" "CAPTURE_S4/CLK"
+merge "CAPTURE_S4/CLK" "CAPTURE_S3/CLK"
+merge "CAPTURE_S3/CLK" "CAPTURE_S2/CLK"
+merge "CAPTURE_S2/CLK" "CAPTURE_S1/CLK"
+merge "CAPTURE_S1/CLK" "CAPTURE_S0/CLK"
+merge "CAPTURE_S0/CLK" "CAPTURE_COUT/CLK"
+merge "CAPTURE_COUT/CLK" "LAUNCH_MODE/CLK"
+merge "LAUNCH_MODE/CLK" "LAUNCH_CIN/CLK"
+merge "LAUNCH_CIN/CLK" "LAUNCH_B7/CLK"
+merge "LAUNCH_B7/CLK" "LAUNCH_B6/CLK"
+merge "LAUNCH_B6/CLK" "LAUNCH_B5/CLK"
+merge "LAUNCH_B5/CLK" "LAUNCH_B4/CLK"
+merge "LAUNCH_B4/CLK" "LAUNCH_B3/CLK"
+merge "LAUNCH_B3/CLK" "LAUNCH_B2/CLK"
+merge "LAUNCH_B2/CLK" "LAUNCH_B1/CLK"
+merge "LAUNCH_B1/CLK" "LAUNCH_B0/CLK"
+merge "LAUNCH_B0/CLK" "LAUNCH_A7/CLK"
+merge "LAUNCH_A7/CLK" "LAUNCH_A6/CLK"
+merge "LAUNCH_A6/CLK" "LAUNCH_A5/CLK"
+merge "LAUNCH_A5/CLK" "LAUNCH_A4/CLK"
+merge "LAUNCH_A4/CLK" "LAUNCH_A3/CLK"
+merge "LAUNCH_A3/CLK" "LAUNCH_A2/CLK"
+merge "LAUNCH_A2/CLK" "LAUNCH_A1/CLK"
+merge "LAUNCH_A1/CLK" "LAUNCH_A0/CLK"
+merge "LAUNCH_A0/CLK" "clk"
+merge "PG3/B" "LAUNCH_B3/Q" -700.391 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 328 -334 -348 -144 -159 -109 0 0
+merge "LAUNCH_B3/Q" "rb3"
+merge "CARRY_LOW/G0" "PG0/G" -799.33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -75 -151 -300 -200 0 0
+merge "PG0/G" "g0"
+merge "CAPTURE_S1/D" "SUM_LOW/S1" -1518.77 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -60 -26 -3882 -1306 -600 -200 0 0
+merge "SUM_LOW/S1" "sum1"
+merge "LAUNCH_B6/D" "b6" -209.284 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "PG6/A" "LAUNCH_A6/Q" -1073.83 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -1542 -520 -300 -200 0 0
+merge "LAUNCH_A6/Q" "ra6"
+merge "PG7/A" "LAUNCH_A7/Q" -1012.75 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -1542 -520 -300 -200 0 0
+merge "LAUNCH_A7/Q" "ra7"
+merge "LOAD_S0/IN" "CAPTURE_S0/Q" -345.592 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -108 -48 0 0 0 0 -248 -78 0 0 0 0
+merge "CAPTURE_S0/Q" "s0"
+merge "SUM_HIGH/C1" "CARRY_HIGH/C1" -1578.77 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 -24 24 -30 0 0 0 0 -1200 -400 0 0
+merge "CARRY_HIGH/C1" "c5"
+merge "PG7/B" "LAUNCH_B7/Q" -926.473 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 182 -290 -996 -384 -219 -152 0 0
+merge "LAUNCH_B7/Q" "rb7"
+merge "SUM_LOW/P0" "CARRY_LOW/P0" -1024.18 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -114 -48 0 0 0 0 -300 -200 0 0
+merge "CARRY_LOW/P0" "PG0/P"
+merge "PG0/P" "p0"
+merge "CAPTURE_S3/D" "SUM_LOW/S3" -1475.78 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -54 0 -6 -696 -262 -3882 -1906 0 0 0 0
+merge "SUM_LOW/S3" "sum3"
+merge "LAUNCH_CIN/Q" "SUM_LOW/C0" -4037.63 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -24 -48 -254 -166 -1137 -460 -4392 -1486 0 0
+merge "SUM_LOW/C0" "CARRY_LOW/CIN"
+merge "CARRY_LOW/CIN" "rcin"
+merge "CARRY_HIGH/C2" "SUM_HIGH/C2" -414.76 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6 -24 -36 -24 -132 -50 -240 -86 0 0 0 0
+merge "SUM_HIGH/C2" "c6"
+merge "LOAD_S1/IN" "CAPTURE_S1/Q" -617.7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 0 0 -832 -288 0 0 0 0
+merge "CAPTURE_S1/Q" "s1"
+merge "SUM_HIGH/P0" "CARRY_HIGH/P0" -844.264 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -72 -48 60 0 196 0 -180 -126 0 0
+merge "CARRY_HIGH/P0" "PG4/P"
+merge "PG4/P" "p4"
+merge "LOAD_COUT/IN" "CAPTURE_COUT/Q" -445.828 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -270 -96 -64 -32 0 0 0 0
+merge "CAPTURE_COUT/Q" "cout"
+merge "PG1/B" "LAUNCH_B1/Q" -836.778 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 0 0 0 0 -300 -200 0 0
+merge "LAUNCH_B1/Q" "rb1"
+merge "SUM_LOW/P1" "CARRY_LOW/P1" -1303.32 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -84 -24 -72 -48 0 0 0 0 -756 -310 0 0
+merge "CARRY_LOW/P1" "PG1/P"
+merge "PG1/P" "p1"
+merge "LAUNCH_B4/D" "b4" -275.938 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 -162 -60 -186 -68 0 0 0 0
+merge "MODE_INV/IN" "LAUNCH_MODE/Q" -675.48 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -108 -48 0 0 -1746 -588 -234 -159 -18 -18 0 0
+merge "LAUNCH_MODE/Q" "mode_reg"
+merge "CARRY_HIGH/C3" "SUM_HIGH/C3" -812.93 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -72 -30 0 0 -1200 -400 0 0 0 0
+merge "SUM_HIGH/C3" "c7"
+merge "LOAD_S2/IN" "CAPTURE_S2/Q" -590.96 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 0 0 -832 -288 0 0 0 0
+merge "CAPTURE_S2/Q" "s2"
+merge "SUM_LOW/P2" "CARRY_LOW/P2" -1480.63 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -72 -48 0 0 -1200 -400 -756 -310 0 0
+merge "CARRY_LOW/P2" "PG2/P"
+merge "PG2/P" "p2"
+merge "PG4/A" "LAUNCH_A4/Q" -1097.81 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -1542 -520 -300 -200 0 0
+merge "LAUNCH_A4/Q" "ra4"
+merge "PG5/A" "LAUNCH_A5/Q" -999.681 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -1542 -520 -300 -200 0 0
+merge "LAUNCH_A5/Q" "ra5"
+merge "LAUNCH_A7/D" "a7" -272.33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 36 0 96 0 -568 -206 0 0 0 0
+merge "LOAD_S3/IN" "CAPTURE_S3/Q" -406.452 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -162 -60 -64 -32 0 0 0 0
+merge "CAPTURE_S3/Q" "s3"
+merge "LOAD_S6/IN" "CAPTURE_S6/Q" -592.404 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 0 0 -832 -288 0 0 0 0
+merge "CAPTURE_S6/Q" "s6"
+merge "SUM_LOW/P3" "CARRY_LOW/P3" -2341.65 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -72 -48 -402 -146 100 -506 -1590 -666 0 0
+merge "CARRY_LOW/P3" "PG3/P"
+merge "PG3/P" "p3"
+merge "LOAD_S4/IN" "CAPTURE_S4/Q" -322.818 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 36 0 260 -32 0 0 0 0
+merge "CAPTURE_S4/Q" "s4"
+merge "LAUNCH_CIN/D" "cin" -182.522 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 -24 0 0 0 0 0 0 0 0 0 0
+merge "LAUNCH_B2/D" "b2" -209.284 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "CARRY_HIGH/G3" "PG7/G" -1727.88 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -72 -24 0 0 -402 -156 -400 -400 0 0
+merge "PG7/G" "g7"
+merge "PG2/A" "LAUNCH_A2/Q" -1073.83 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -1542 -520 -300 -200 0 0
+merge "LAUNCH_A2/Q" "ra2"
+merge "PG3/A" "LAUNCH_A3/Q" -725.112 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 0 0 -300 -200 0 0
+merge "LAUNCH_A3/Q" "ra3"
+merge "LOAD_S1/OUT" "load1" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "LAUNCH_A5/D" "a5" -280.495 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 24 0 36 0 -568 -206 0 0 0 0
+merge "LOAD_S0/OUT" "load0" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "CAPTURE_S7/D" "SUM_HIGH/S3" -1219.15 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 -36 -24 -1452 -502 -2682 -1306 0 0 0 0
+merge "SUM_HIGH/S3" "sum7"
+merge "LOAD_S7/IN" "CAPTURE_S7/Q" -406.452 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -282 -100 -64 -32 0 0 0 0
+merge "CAPTURE_S7/Q" "s7"
+merge "SUM_HIGH/P1" "CARRY_HIGH/P1" -1204.94 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -108 -54 0 0 -18 -18 -486 -222 0 0
+merge "CARRY_HIGH/P1" "PG5/P"
+merge "PG5/P" "p5"
+merge "LAUNCH_B0/D" "b0" -275.938 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 -42 -20 -186 -68 0 0 0 0
+merge "CARRY_HIGH/G1" "PG5/G" -1487.88 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -450 -156 -1152 -496 0 0
+merge "PG5/G" "g5"
+merge "LOAD_S4/OUT" "load4" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "PG0/A" "LAUNCH_A0/Q" -1160.15 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 -858 -292 -2190 -756 -198 -135 0 0
+merge "LAUNCH_A0/Q" "ra0"
+merge "PG1/A" "LAUNCH_A1/Q" -992.888 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -1542 -520 -300 -200 0 0
+merge "LAUNCH_A1/Q" "ra1"
+merge "LAUNCH_A3/D" "a3" -257.541 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 36 0 72 0 -208 -206 0 0 0 0
+merge "LOAD_S3/OUT" "load3" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "CAPTURE_S5/D" "SUM_HIGH/S1" -1505.04 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -60 -48 0 0 0 0 -3600 -1200 -600 -200 0 0
+merge "SUM_HIGH/S1" "sum5"
+merge "SUM_HIGH/P3" "CARRY_HIGH/P3" -2208.02 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -108 -54 36 0 300 -400 -1500 -600 0 0
+merge "CARRY_HIGH/P3" "PG7/P"
+merge "PG7/P" "p7"
+merge "PG6/B" "LAUNCH_B6/Q" -799.356 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 -110 -50 -288 -124 -300 -200 0 0
+merge "LAUNCH_B6/Q" "rb6"
+merge "LOAD_S7/OUT" "load7" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "CARRY_LOW/G3" "PG3/G" -1828.18 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 48 0 -767 -666 0 0
+merge "PG3/G" "g3"
+merge "CARRY_LOW/C4" "CARRY_AND/A" -673.698 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -726 -248 -840 -286 -36 -24 0 0
+merge "CARRY_AND/A" "cout_low"
+merge "LOAD_S6/OUT" "load6" -35.4204 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "LAUNCH_A1/D" "a1" -259.37 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 36 0 96 0 -368 -206 0 0 0 0
+merge "CARRY_LOW/G1" "PG1/G" -1292.27 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -450 -156 -1200 -400 0 0
+merge "PG1/G" "g1"
+merge "SUM_LOW/C1" "CARRY_LOW/C1" -2703.95 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6 -24 12 -24 0 0 0 0 -3000 -1000 0 0
+merge "CARRY_LOW/C1" "c1"
+merge "PG4/B" "LAUNCH_B4/Q" -773.162 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 0 0 0 0 -300 -200 0 0
+merge "LAUNCH_B4/Q" "rb4"
+merge "LAUNCH_B7/D" "b7" -209.284 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 -96 -44 -186 -68 0 0 0 0
+merge "CARRY_HIGH/C4" "CAPTURE_COUT/D" -1092.35 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 -36 -24 -1356 -466 -1932 -662 -150 -62 0 0
+merge "CAPTURE_COUT/D" "cout_high"
+merge "PG0/B" "LAUNCH_B0/Q" -777.985 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 310 -316 -366 -162 -234 -159 0 0
+merge "LAUNCH_B0/Q" "rb0"
+merge "SUM_LOW/C2" "CARRY_LOW/C2" -417.926 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -13 -24 -36 -24 12 -10 -80 -42 0 0 0 0
+merge "CARRY_LOW/C2" "c2"
+merge "CARRY_HIGH/G0" "PG4/G" -800.515 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 0 0 -150 -156 -300 -200 0 0
+merge "PG4/G" "g4"
+merge "CARRY_LOW/C3" "SUM_LOW/C3" -732.864 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 -36 -24 -414 -144 -1800 -600 0 0 0 0
+merge "SUM_LOW/C3" "c3"
+merge "PG2/B" "LAUNCH_B2/Q" -726.182 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -30 -24 12 -24 0 0 0 0 -300 -200 0 0
+merge "LAUNCH_B2/Q" "rb2"
+merge "LAUNCH_B1/D" "b1" -209.284 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -24 0 0 0 0 0 0 0 0 0 0
+merge "CARRY_HIGH/G2" "PG6/G" -1500.01 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -78 -24 -36 -24 0 0 -450 -156 -1326 -490 0 0
+merge "PG6/G" "g6"
+merge "LAUNCH_B5/D" "b5" -205.494 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -24 0 0 0 0 0 0 0 0 0 0
+merge "CAPTURE_S4/D" "SUM_HIGH/S0" -5067.79 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -378 -132 -4740 -1610 -4896 -1644 0 0
+merge "SUM_HIGH/S0" "sum4"
+merge "LAUNCH_A2/D" "a2" -272.33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 36 0 96 0 -568 -206 0 0 0 0
+merge "LAUNCH_B3/D" "b3" -215.296 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -30 0 0 0 0 0 0 0 0 0 0
+merge "CAPTURE_S6/D" "SUM_HIGH/S2" -1538.6 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -72 -48 0 0 -204 -74 -4122 -1404 -216 -147 0 0
+merge "SUM_HIGH/S2" "sum6"
+merge "LOAD_COUT/OUT" "load_cout" -29.7342 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -18 -24 0 0 0 0 0 0 0 0 0 0
+merge "LAUNCH_A4/D" "a4" -282.668 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 36 0 354 0 -556 -206 0 0 0 0
+merge "LAUNCH_A6/D" "a6" -272.33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 36 0 96 0 -568 -206 0 0 0 0

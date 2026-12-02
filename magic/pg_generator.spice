@@ -1,0 +1,44 @@
+* SPICE3 file created from pg_generator.ext - technology: scmos
+
+.option scale=0.09u
+
+.subckt pg_generator VDD GND A B P G
+M1000 GND B_BAR a_133_12# GND nfet w=20 l=2
++  ad=1120 pd=288 as=360 ps=76
+M1001 P A a_93_12# GND nfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1002 VDD B a_133_80# VDD pfet w=20 l=2
++  ad=1940 pd=394 as=360 ps=76
+M1003 P A a_93_80# VDD pfet w=20 l=2
++  ad=360 pd=76 as=360 ps=76
+M1004 GND A A_BAR GND nfet w=10 l=2
++  ad=0 pd=0 as=140 ps=48
+M1005 a_221_12# A GN GND nfet w=10 l=2
++  ad=180 pd=56 as=130 ps=46
+M1006 VDD A A_BAR VDD pfet w=20 l=2
++  ad=0 pd=0 as=280 ps=68
+M1007 GN A VDD VDD pfet w=20 l=2
++  ad=360 pd=76 as=0 ps=0
+M1008 a_133_12# A_BAR P GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1009 G GN GND GND nfet w=10 l=2
++  ad=180 pd=56 as=0 ps=0
+M1010 a_93_12# B GND GND nfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1011 a_133_80# A_BAR P VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1012 B_BAR B GND GND nfet w=10 l=2
++  ad=140 pd=48 as=0 ps=0
+M1013 GND B a_221_12# GND nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1014 G GN VDD VDD pfet w=20 l=2
++  ad=360 pd=76 as=0 ps=0
+M1015 B_BAR B VDD VDD pfet w=20 l=2
++  ad=280 pd=68 as=0 ps=0
+M1016 a_93_80# B_BAR VDD VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1017 VDD B GN VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+C0 A GND 3.18fF
+C1 B GND 3.37fF
+.ends

@@ -1,0 +1,88 @@
+* SPICE3 file created from registered_cla4_routed.ext - technology: scmos
+
+.option scale=0.09u
+
+.subckt registered_cla4_routed a0 a1 a2 a3 b0 b1 b2 b3 cin clk s0 s1 s2 s3 cout vdd
++ gnd
+C0 p2 vdd 3.34fF
+C1 g1 g2 3.89fF
+C2 p3 gnd 4.43fF
+C3 ra2 gnd 3.92fF
+C4 clk gnd 73.75fF
+C5 ra1 gnd 3.90fF
+C6 LAUNCH_B3/CLK_BAR gnd 3.96fF
+C7 LAUNCH_B2/CLK_BAR gnd 4.00fF
+C8 ra3 gnd 3.89fF
+C9 p0 p1 6.68fF
+C10 vdd gnd 6.21fF
+C11 LAUNCH_CIN/CLK_BAR gnd 3.99fF
+C12 p1 p2 5.11fF
+C13 rcin vdd 5.22fF
+C14 CAPTURE_S0/CLK_BAR gnd 4.00fF
+C15 c2 gnd 3.01fF
+C16 g0 p3 3.14fF
+C17 p1 gnd 7.01fF
+C18 rb0 gnd 4.01fF
+C19 p0 gnd 5.63fF
+C20 LAUNCH_A0/CLK_BAR gnd 4.00fF
+C21 p2 gnd 4.94fF
+C22 CAPTURE_S2/CLK_BAR gnd 4.00fF
+C23 g1 vdd 2.89fF
+C24 g0 vdd 3.36fF
+C25 g2 vdd 2.33fF
+C26 CAPTURE_S1/CLK_BAR gnd 4.00fF
+C27 g3 gnd 2.62fF
+C28 LAUNCH_A2/CLK_BAR gnd 3.96fF
+C29 LAUNCH_A1/CLK_BAR gnd 3.96fF
+C30 rb1 gnd 3.94fF
+C31 LAUNCH_A3/CLK_BAR gnd 3.92fF
+C32 rcin g3 4.68fF
+C33 rcin gnd 9.23fF
+C34 rb3 gnd 4.02fF
+C35 rb2 gnd 3.89fF
+C36 p3 vdd 2.73fF
+C37 c3 gnd 2.90fF
+C38 c1 gnd 4.25fF
+C39 clk vdd 8.80fF
+C40 LAUNCH_B0/CLK_BAR gnd 4.00fF
+C41 g1 gnd 2.84fF
+C42 g0 gnd 4.25fF
+C43 g2 g3 2.94fF
+C44 CAPTURE_S3/CLK_BAR gnd 3.96fF
+C45 g2 gnd 2.19fF
+C46 p2 p3 3.56fF
+C47 ra0 gnd 4.11fF
+C48 LAUNCH_B1/CLK_BAR gnd 4.00fF
+C49 p1 vdd 3.93fF
+C50 CARRY_GENERATOR/T20 gnd 2.36fF
+C51 p0 vdd 3.73fF
+C52 g0 g1 4.78fF
+C53 CAPTURE_COUT/CLK_BAR gnd 3.95fF
+XCAPTURE_S1 vdd gnd sum1 clk s1 dff_static
+XCAPTURE_S2 vdd gnd sum2 clk s2 dff_static
+XCAPTURE_S3 vdd gnd sum3 clk s3 dff_static
+XLAUNCH_CIN vdd gnd cin clk rcin dff_static
+XCAPTURE_COUT vdd gnd c4 clk cout dff_static
+XLOAD_S0 vdd gnd s0 load0 inverter
+XLOAD_S1 vdd gnd s1 load1 inverter
+XLOAD_S2 vdd gnd s2 load2 inverter
+XLOAD_S3 vdd gnd s3 load3 inverter
+XCARRY_GENERATOR vdd gnd p0 p1 p2 p3 g0 g1 g2 g3 rcin c1 c2 c3 c4 carry_generator
+XSUM_GENERATOR vdd gnd p0 p1 p2 p3 rcin c1 c2 c3 sum0 sum1 sum2 sum3 sum_generator
+XLAUNCH_B1 vdd gnd b1 clk rb1 dff_static
+XLAUNCH_A0 vdd gnd a0 clk ra0 dff_static
+XLAUNCH_B0 vdd gnd b0 clk rb0 dff_static
+XLAUNCH_B2 vdd gnd b2 clk rb2 dff_static
+XLAUNCH_A1 vdd gnd a1 clk ra1 dff_static
+XPG0 vdd gnd ra0 rb0 p0 g0 pg_generator
+XLAUNCH_B3 vdd gnd b3 clk rb3 dff_static
+XLAUNCH_A2 vdd gnd a2 clk ra2 dff_static
+XPG1 vdd gnd ra1 rb1 p1 g1 pg_generator
+XLAUNCH_A3 vdd gnd a3 clk ra3 dff_static
+XPG2 vdd gnd ra2 rb2 p2 g2 pg_generator
+XPG3 vdd gnd ra3 rb3 p3 g3 pg_generator
+XCAPTURE_S0 vdd gnd sum0 clk s0 dff_static
+C54 vdd 0 18.65fF
+C55 CARRY_GENERATOR/T30 0 2.11fF **FLOATING
+C56 CARRY_GENERATOR/T40 0 2.94fF **FLOATING
+.ends

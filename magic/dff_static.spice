@@ -1,0 +1,44 @@
+* SPICE3 file created from dff_static.ext - technology: scmos
+
+.option scale=0.09u
+
+.subckt dff_static VDD GND D CLK Q
+M1000 Q Q_BAR GND GND nfet w=20 l=2
++  ad=380 pd=86 as=760 ps=188
+M1001 GND M_IN M_BAR GND nfet w=10 l=2
++  ad=0 pd=0 as=140 ps=48
+M1002 S_IN CLK Q VDD pfet w=20 l=2
++  ad=580 pd=138 as=760 ps=126
+M1003 M M_BAR VDD VDD pfet w=20 l=2
++  ad=700 pd=150 as=1520 ps=268
+M1004 M CLK M_IN GND nfet w=10 l=2
++  ad=350 pd=110 as=270 ps=94
+M1005 S_IN CLK M GND nfet w=10 l=2
++  ad=290 pd=98 as=0 ps=0
+M1006 M_IN CLK D VDD pfet w=20 l=2
++  ad=540 pd=134 as=280 ps=68
+M1007 S_IN CLK_BAR Q GND nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1008 CLK_BAR CLK VDD VDD pfet w=20 l=2
++  ad=320 pd=72 as=0 ps=0
+M1009 M M_BAR GND GND nfet w=10 l=2
++  ad=0 pd=0 as=0 ps=0
+M1010 VDD S_IN Q_BAR VDD pfet w=40 l=2
++  ad=0 pd=0 as=480 ps=104
+M1011 M_IN CLK_BAR D GND nfet w=10 l=2
++  ad=0 pd=0 as=140 ps=48
+M1012 Q Q_BAR VDD VDD pfet w=40 l=2
++  ad=0 pd=0 as=0 ps=0
+M1013 VDD M_IN M_BAR VDD pfet w=20 l=2
++  ad=0 pd=0 as=280 ps=68
+M1014 CLK_BAR CLK GND GND nfet w=10 l=2
++  ad=160 pd=52 as=0 ps=0
+M1015 M CLK_BAR M_IN VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1016 S_IN CLK_BAR M VDD pfet w=20 l=2
++  ad=0 pd=0 as=0 ps=0
+M1017 GND S_IN Q_BAR GND nfet w=20 l=2
++  ad=0 pd=0 as=240 ps=64
+C0 CLK_BAR GND 3.88fF
+C1 GND CLK 4.50fF
+.ends

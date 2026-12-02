@@ -1,0 +1,80 @@
+timestamp 1796232465
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+port "Q" 5 273 100 281 106 m1
+port "D" 3 50 56 56 64 m1
+port "CLK" 4 -6 67 2 73 m2
+port "GND" 2 96 -4 108 4 m1
+port "VDD" 1 96 134 108 142 m1
+node "Q" 40 6.012 273 100 m1 380 86 760 126 0 0 0 0 0 0 0 0 0 0 702 246 0 0 0 0 0 0 0 0 0 0
+node "M" 90 3.19744e-13 121 12 ndif 350 110 700 150 0 0 0 0 0 0 0 0 0 0 984 352 240 92 0 0 0 0 0 0 0 0
+node "D" 21 5.32907e-14 50 56 m1 140 48 280 68 0 0 0 0 0 0 0 0 0 0 492 176 0 0 0 0 0 0 0 0 0 0
+node "CLK_BAR" 503 9.13047e-12 25 12 ndif 160 52 320 72 0 0 0 0 0 0 344 296 0 0 1092 424 2232 768 0 0 0 0 0 0 0 0
+node "M_BAR" 408 2.4869e-13 85 12 ndif 140 48 280 68 0 0 0 0 0 0 232 220 0 0 576 216 216 84 0 0 0 0 0 0 0 0
+node "M_IN" 476 -4.16556e-13 64 12 ndif 270 94 540 134 0 0 0 0 0 0 232 220 0 0 1068 392 456 164 0 0 0 0 0 0 0 0
+node "CLK" 883 31.32 -6 67 m2 0 0 0 0 0 0 0 0 0 0 576 516 0 0 672 296 2682 918 0 0 0 0 0 0 0 0
+node "Q_BAR" 501 2.30038e-13 194 12 ndif 240 64 480 104 0 0 0 0 0 0 272 260 0 0 552 208 294 110 0 0 0 0 0 0 0 0
+node "S_IN" 553 3.5083e-13 177 12 ndif 290 98 580 138 0 0 0 0 0 0 272 260 0 0 1068 392 522 186 0 0 0 0 0 0 0 0
+node "GND" 111 16.032 96 -4 m1 760 188 128 64 0 0 0 0 25256 750 0 0 0 0 2584 686 0 0 0 0 0 0 0 0 0 0
+node "VDD" 4095 19329.6 96 134 m1 128 64 1520 268 19229 708 0 0 0 0 0 0 0 0 2788 754 0 0 0 0 0 0 0 0 0 0
+cap "S_IN" "Q_BAR" 833.977
+cap "M_BAR" "CLK" 425.587
+cap "S_IN" "CLK" 747.537
+cap "CLK_BAR" "GND" 3881.04
+cap "M_IN" "CLK" 1067.97
+cap "CLK_BAR" "Q" 273.137
+cap "GND" "M" 720.127
+cap "Q" "VDD" 66.2898
+cap "GND" "Q_BAR" 696.974
+cap "CLK_BAR" "D" 510.926
+cap "Q_BAR" "Q" 152.636
+cap "GND" "CLK" 4503.1
+cap "D" "VDD" 31.1952
+cap "M_BAR" "M_IN" 291.01
+cap "CLK" "Q" 328.805
+cap "CLK_BAR" "VDD" 252.075
+cap "D" "CLK" 428.45
+cap "CLK_BAR" "M" 920.132
+cap "CLK_BAR" "Q_BAR" 149.653
+cap "M_BAR" "GND" 1015
+cap "GND" "S_IN" 1102.97
+cap "M" "VDD" 62.3904
+cap "GND" "M_IN" 1134.2
+cap "Q_BAR" "VDD" 113.395
+cap "CLK_BAR" "CLK" 1517.09
+cap "S_IN" "Q" 263.761
+cap "CLK" "VDD" 320.712
+cap "M" "CLK" 900.27
+cap "CLK" "Q_BAR" 139.213
+cap "CLK_BAR" "M_BAR" 278.426
+cap "GND" "Q" 187.171
+cap "CLK_BAR" "S_IN" 605.203
+cap "CLK_BAR" "M_IN" 1057.4
+cap "M_BAR" "VDD" 113.395
+cap "S_IN" "VDD" 553.613
+cap "M_IN" "VDD" 501.554
+cap "GND" "D" 226.165
+cap "M_BAR" "M" 159.993
+cap "M" "M_IN" 746.572
+fet nfet 255 12 256 13 20 24 "GND" "CLK_BAR" 4 0 "Q" 10 0 "S_IN" 10 0
+fet nfet 230 12 231 13 40 44 "GND" "Q_BAR" 4 0 "GND" 20 0 "Q" 20 0
+fet nfet 206 12 207 13 40 44 "GND" "S_IN" 4 0 "Q_BAR" 20 0 "GND" 20 0
+fet nfet 175 12 176 13 20 24 "GND" "CLK" 4 0 "M" 10 0 "S_IN" 10 0
+fet nfet 152 12 153 13 20 24 "GND" "CLK" 4 0 "M_IN" 10 0 "M" 10 0
+fet nfet 119 12 120 13 20 24 "GND" "M_BAR" 4 0 "GND" 10 0 "M" 10 0
+fet nfet 99 12 100 13 20 24 "GND" "M_IN" 4 0 "M_BAR" 10 0 "GND" 10 0
+fet nfet 62 12 63 13 20 24 "GND" "CLK_BAR" 4 0 "D" 10 0 "M_IN" 10 0
+fet nfet 23 12 24 13 20 24 "GND" "CLK" 4 0 "GND" 10 0 "CLK_BAR" 10 0
+fet pfet 255 88 256 89 40 44 "VDD" "CLK" 4 0 "Q" 20 0 "S_IN" 20 0
+fet pfet 230 88 231 89 80 84 "VDD" "Q_BAR" 4 0 "VDD" 40 0 "Q" 40 0
+fet pfet 206 88 207 89 80 84 "VDD" "S_IN" 4 0 "Q_BAR" 40 0 "VDD" 40 0
+fet pfet 175 88 176 89 40 44 "VDD" "CLK_BAR" 4 0 "M" 20 0 "S_IN" 20 0
+fet pfet 152 88 153 89 40 44 "VDD" "CLK_BAR" 4 0 "M_IN" 20 0 "M" 20 0
+fet pfet 119 88 120 89 40 44 "VDD" "M_BAR" 4 0 "VDD" 20 0 "M" 20 0
+fet pfet 99 88 100 89 40 44 "VDD" "M_IN" 4 0 "M_BAR" 20 0 "VDD" 20 0
+fet pfet 62 88 63 89 40 44 "VDD" "CLK" 4 0 "D" 20 0 "M_IN" 20 0
+fet pfet 23 88 24 89 40 44 "VDD" "CLK" 4 0 "VDD" 20 0 "CLK_BAR" 20 0
+subcap "VDD" -19289.6
